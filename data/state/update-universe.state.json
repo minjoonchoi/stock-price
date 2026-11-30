@@ -1,14 +1,14 @@
 {
   "jobName": "update-universe",
-  "runId": "2026-11-23",
+  "runId": "2026-11-30",
   "minMarketCap": 300000000,
-  "totalTickers": 10399,
-  "processedTickers": 2000,
-  "lastProcessedTicker": "CISO",
-  "cursorIndex": 2000,
+  "totalTickers": 10400,
+  "processedTickers": 1000,
+  "lastProcessedTicker": "BANC-PF",
+  "cursorIndex": 1000,
   "completed": false,
-  "secTickerHash": "sha256:fc4fab1c9982e66786e244dbad3cdbae71bb3224a3bf3a9ccd141d0570abc3ad",
+  "secTickerHash": "sha256:92c9131c756348cd5ec46ef329aeeda110fe33a1deac46999d1287cd78a1428a",
   "shardCount": 1,
-  "startedAt": "2026-11-23T08:56:09Z",
-  "updatedAt": "2026-11-23T22:49:56Z"
+  "startedAt": "2026-11-30T09:48:11Z",
+  "updatedAt": "2026-11-30T11:28:11Z"
 }
