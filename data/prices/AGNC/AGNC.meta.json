@@ -2,14 +2,14 @@
   "ticker": "AGNC",
   "source": "yahoo",
   "firstDate": "2008-05-15",
-  "lastDate": "2026-11-25",
-  "records": 4644,
+  "lastDate": "2026-11-30",
+  "records": 4646,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-10-30",
+  "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:6f6593f1791c15c6d18350a7289189d337a6d2d0cd549f12812802fc6e8743a1",
-  "priceDataHash": "sha256:ea0c09661ad889ec43635031522661ea21207d807ee7fd88477d1cc7de06ba1c",
+  "corporateActionHash": "sha256:ad8d13193d6af02c98f3145b7b6121fe285c1052e27869395ca7c1f5d4d0fb14",
+  "priceDataHash": "sha256:8a6c4b0c52b0399264ba93203a2b33f218b81c50b2c0f8e7f98369c8bcd740d8",
   "lastFullValidationAt": "2026-11-24T21:15:39Z",
-  "updatedAt": "2026-11-27T09:45:18Z"
+  "updatedAt": "2026-12-01T17:22:32Z"
 }

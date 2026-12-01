@@ -2,14 +2,14 @@
   "ticker": "ECPG",
   "source": "yahoo",
   "firstDate": "1999-07-09",
-  "lastDate": "2026-11-25",
-  "records": 6889,
+  "lastDate": "2026-11-30",
+  "records": 6891,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:35201a61427648129b857441a554bfdc0c1ebee4b082817b6e978f73bfb10dcb",
+  "priceDataHash": "sha256:33ae6399747b2d0128128bd9a7bb4d60d2ddbedec559208b502094934c975888",
   "lastFullValidationAt": "2026-11-24T21:44:04Z",
-  "updatedAt": "2026-11-27T09:59:40Z"
+  "updatedAt": "2026-12-01T17:36:56Z"
 }

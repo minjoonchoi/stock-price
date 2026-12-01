@@ -2,14 +2,14 @@
   "ticker": "ALLE",
   "source": "yahoo",
   "firstDate": "2013-11-18",
-  "lastDate": "2026-11-25",
-  "records": 3275,
+  "lastDate": "2026-11-30",
+  "records": 3277,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-15",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:f396fa0d26dc8919d89a7ee16068fc1d80256c9e99ab1cf2c08884b4cd6fbdc8",
-  "priceDataHash": "sha256:f4c38145898ab286f816869ce1dd8140d2103e934bc4f1c731d108970fd7e5d1",
+  "priceDataHash": "sha256:5332be87323314437329c5575b4af27536e78b1e1fa4d494d1a0cb33e029b987",
   "lastFullValidationAt": "2026-11-24T21:17:13Z",
-  "updatedAt": "2026-11-27T09:46:08Z"
+  "updatedAt": "2026-12-01T17:23:20Z"
 }

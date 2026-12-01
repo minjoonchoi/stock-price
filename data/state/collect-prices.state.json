@@ -1,14 +1,14 @@
 {
   "jobName": "collect-prices",
-  "runId": "2026-11-27",
-  "totalTargets": 1637,
-  "processedTargets": 1637,
-  "lastProcessedTicker": "ZYME",
-  "cursorIndex": 1637,
-  "completed": true,
-  "secTickerHash": "sha256:92c9131c756348cd5ec46ef329aeeda110fe33a1deac46999d1287cd78a1428a",
-  "universeHash": "sha256:e0500d715ef89b84559201832dab8a6372425d60bc3f4a8af0fb5be3b7688dcc",
+  "runId": "2026-12-01",
+  "totalTargets": 1635,
+  "processedTargets": 500,
+  "lastProcessedTicker": "EOG",
+  "cursorIndex": 500,
+  "completed": false,
+  "secTickerHash": "sha256:36713ef2149ce43ec9e4325299932e015701cda3dcd2c7eb5812d7a91e1ba73d",
+  "universeHash": "sha256:5d20c1341a4a72475ddabe9431dc861d38753cd15737863549675e8b89e0a1f0",
   "shardCount": 1,
-  "startedAt": "2026-11-27T09:43:38Z",
-  "updatedAt": "2026-11-28T17:41:19Z"
+  "startedAt": "2026-12-01T17:20:48Z",
+  "updatedAt": "2026-12-01T17:37:40Z"
 }

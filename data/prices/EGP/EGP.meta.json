@@ -2,14 +2,14 @@
   "ticker": "EGP",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-11-25",
-  "records": 13331,
+  "lastDate": "2026-11-30",
+  "records": 13333,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-30",
   "lastSplitDate": "1997-04-08",
   "corporateActionHash": "sha256:d4922910607176abf52a3704c74a4bb49de02efae70eb573b857f17e710f1b22",
-  "priceDataHash": "sha256:54df6862b19d93e9e77fade40238a0c3298ed61a790334e78d32b646fda6589a",
+  "priceDataHash": "sha256:6ff9b163b2601f411bffe91aa0bc784166ec1be6de37b13bb8287bd7a414ec1e",
   "lastFullValidationAt": "2026-11-24T21:44:24Z",
-  "updatedAt": "2026-11-27T09:59:50Z"
+  "updatedAt": "2026-12-01T17:37:06Z"
 }

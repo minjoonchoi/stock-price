@@ -2,14 +2,14 @@
   "ticker": "DHC",
   "source": "yahoo",
   "firstDate": "2000-02-23",
-  "lastDate": "2026-11-25",
-  "records": 6697,
+  "lastDate": "2026-11-30",
+  "records": 6699,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-19",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:ff489ab7a8794519b057f9374d6b40f0ad013e3740d6f4f32fbe56cdf08d0728",
-  "priceDataHash": "sha256:0152430766c1f20aa632238d0514699a91e358325332562f09f025dc042216c5",
+  "priceDataHash": "sha256:0cc156b92b4e984ac113183970187f552d1cc02ae4beae0833ce508601ca1cee",
   "lastFullValidationAt": "2026-11-24T21:41:00Z",
-  "updatedAt": "2026-11-27T09:58:08Z"
+  "updatedAt": "2026-12-01T17:35:24Z"
 }

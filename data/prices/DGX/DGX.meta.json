@@ -2,14 +2,14 @@
   "ticker": "DGX",
   "source": "yahoo",
   "firstDate": "1996-12-17",
-  "lastDate": "2026-11-25",
-  "records": 7519,
+  "lastDate": "2026-11-30",
+  "records": 7521,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-06",
   "lastSplitDate": "2005-06-21",
   "corporateActionHash": "sha256:472ccd6c9a4437d1ff642f79c1e14164041973966ab23ae282c36d02d70a3ec4",
-  "priceDataHash": "sha256:83da6af7f5839a25eabb677410949c66bd19849c5f155684a691f6fa04213319",
+  "priceDataHash": "sha256:7137e5f583e17c9c9efb4adb4bb452b192107e048727fa55d31a5a1ebb6e71e3",
   "lastFullValidationAt": "2026-11-24T21:40:56Z",
-  "updatedAt": "2026-11-27T09:58:06Z"
+  "updatedAt": "2026-12-01T17:35:22Z"
 }

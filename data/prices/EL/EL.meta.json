@@ -2,14 +2,14 @@
   "ticker": "EL",
   "source": "yahoo",
   "firstDate": "1995-11-17",
-  "lastDate": "2026-11-25",
-  "records": 7797,
+  "lastDate": "2026-11-30",
+  "records": 7799,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-08-31",
+  "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "2012-01-23",
-  "corporateActionHash": "sha256:e7d2eb59e01d5387946aa9d502ecf6938679c511ed805e54739b72dfe4abe71c",
-  "priceDataHash": "sha256:ddcb00793f066d21543df1f083e520150c3dc92e7cf6230de2eb2ec255af1ae5",
+  "corporateActionHash": "sha256:f0ef924ba57778a819570e1ce2d0fcf6e2b46cd58f9b925ed638a95ae29db2d8",
+  "priceDataHash": "sha256:0b3d6b66b80a15af079cd34f4b0ed320de60e8a5b94b47bb0bb90374e29bc7de",
   "lastFullValidationAt": "2026-11-24T21:44:36Z",
-  "updatedAt": "2026-11-27T09:59:56Z"
+  "updatedAt": "2026-12-01T17:37:12Z"
 }

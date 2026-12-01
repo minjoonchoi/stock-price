@@ -2,14 +2,14 @@
   "ticker": "EFSC",
   "source": "yahoo",
   "firstDate": "2003-07-15",
-  "lastDate": "2026-11-25",
-  "records": 5872,
+  "lastDate": "2026-11-30",
+  "records": 5874,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-15",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:1def16957b434631c3b359ab44a02bd7f6aa41d9e515c1eb94a5efffd8ce388a",
-  "priceDataHash": "sha256:c042c37c3858de64548f6698ff9a19672a2703b6469759eebfe6118c16b8cc4d",
+  "priceDataHash": "sha256:3f69625a0b4c156dc2b6c912ca4d95ac26cafff93d2f7f2aed34b3c61cd50000",
   "lastFullValidationAt": "2026-11-24T21:44:16Z",
-  "updatedAt": "2026-11-27T09:59:46Z"
+  "updatedAt": "2026-12-01T17:37:02Z"
 }

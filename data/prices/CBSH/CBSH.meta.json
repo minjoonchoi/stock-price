@@ -2,14 +2,14 @@
   "ticker": "CBSH",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-11-25",
-  "records": 11578,
+  "lastDate": "2026-11-30",
+  "records": 11580,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-04",
   "lastSplitDate": "2025-12-02",
   "corporateActionHash": "sha256:24afca7dab1ecad64e40383ce5297a7579d1e309e55f6ccbc8eaf1d39241884a",
-  "priceDataHash": "sha256:3a163547f34f34ecde6b2ae93ce38d275365dd5cf920b351a198404afba92367",
+  "priceDataHash": "sha256:024f1a18ec92453ddee0f6369f07bcf1b38031d5a836042b52bcf17db7174a5c",
   "lastFullValidationAt": "2026-11-24T21:30:54Z",
-  "updatedAt": "2026-11-27T09:53:04Z"
+  "updatedAt": "2026-12-01T17:30:18Z"
 }

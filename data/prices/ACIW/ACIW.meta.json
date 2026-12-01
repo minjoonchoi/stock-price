@@ -2,14 +2,14 @@
   "ticker": "ACIW",
   "source": "yahoo",
   "firstDate": "1995-02-24",
-  "lastDate": "2026-11-25",
-  "records": 7992,
+  "lastDate": "2026-11-30",
+  "records": 7994,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2014-07-11",
   "lastSplitDate": "2014-07-11",
   "corporateActionHash": "sha256:84c278926d6e1a87f3c33303a17570e19327fde99911218a814c470e080556e9",
-  "priceDataHash": "sha256:fc9b4907ac2a605c7966cb874f2a96ea1bef6516c70dbb577dfc4004696e49b0",
+  "priceDataHash": "sha256:9e0aff5f7e7b9de734269f85e55411ccca78c787b082df6ec96e2615592bd7e3",
   "lastFullValidationAt": "2026-11-24T21:13:47Z",
-  "updatedAt": "2026-11-27T09:44:22Z"
+  "updatedAt": "2026-12-01T17:21:36Z"
 }

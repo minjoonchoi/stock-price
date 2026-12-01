@@ -2,14 +2,14 @@
   "ticker": "CWT",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-11-25",
-  "records": 13374,
+  "lastDate": "2026-11-30",
+  "records": 13376,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-09",
   "lastSplitDate": "2011-06-13",
   "corporateActionHash": "sha256:b41663a32991af204240341e48a0e287bd1b149dbb0682f10760bc25cd629603",
-  "priceDataHash": "sha256:d0a1dc53e5d56a9484906c135331e36fdce6990abf2515ec26f17fd05742e5e4",
+  "priceDataHash": "sha256:1a1d4b05e9e7f673a3d2aeed68d09ce61fb97ca6bd110f9c22e92bcfd3eb3e66",
   "lastFullValidationAt": "2026-11-24T21:39:24Z",
-  "updatedAt": "2026-11-27T09:57:20Z"
+  "updatedAt": "2026-12-01T17:34:36Z"
 }

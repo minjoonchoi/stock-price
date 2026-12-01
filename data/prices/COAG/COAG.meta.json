@@ -2,14 +2,14 @@
   "ticker": "COAG",
   "source": "yahoo",
   "firstDate": "2026-05-01",
-  "lastDate": "2026-11-25",
-  "records": 145,
+  "lastDate": "2026-11-30",
+  "records": 147,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:b901f2a8b795fa22c274adbc06af5e5bb3f2e4af12f2905b4c82d0bee9abd080",
+  "priceDataHash": "sha256:27286057510f935177f130c34cb03a5b4fd0d6e2759c0c8c760a3ff732d44176",
   "lastFullValidationAt": "2026-11-24T21:35:16Z",
-  "updatedAt": "2026-11-27T09:55:16Z"
+  "updatedAt": "2026-12-01T17:32:32Z"
 }

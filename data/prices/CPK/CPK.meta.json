@@ -2,14 +2,14 @@
   "ticker": "CPK",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-11-25",
-  "records": 11574,
+  "lastDate": "2026-11-30",
+  "records": 11576,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-14",
   "lastSplitDate": "2014-09-09",
   "corporateActionHash": "sha256:b7d6867898e356a59a569b7f67e43986236d82712812d818be46394d69938ea5",
-  "priceDataHash": "sha256:a2f0fa6abf958f15a9f39086817b28ba2b968e61f3c6ecfba9d0b796c89b3993",
+  "priceDataHash": "sha256:9146708cb923cad378c021c4c3f73ac45e9196d064d374dcad328e620c991f4e",
   "lastFullValidationAt": "2026-11-24T21:36:32Z",
-  "updatedAt": "2026-11-27T09:55:54Z"
+  "updatedAt": "2026-12-01T17:33:10Z"
 }
