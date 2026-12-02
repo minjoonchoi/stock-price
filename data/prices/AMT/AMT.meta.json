@@ -2,14 +2,14 @@
   "ticker": "AMT",
   "source": "yahoo",
   "firstDate": "1998-02-27",
-  "lastDate": "2026-11-30",
-  "records": 7222,
+  "lastDate": "2026-12-01",
+  "records": 7220,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-30",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:86fb6c397699f8ab592168e253d76ec3958b49740229cea965f39df837ec4a97",
-  "priceDataHash": "sha256:363c5f1f5a8347acb08af64e23bbc98e42fdd77b70cd0ff9aa98c7dd026da437",
-  "lastFullValidationAt": "2026-11-24T21:18:35Z",
-  "updatedAt": "2026-12-01T17:24:04Z"
+  "priceDataHash": "sha256:086a5b46ec397f5967b3ebc933fa3fbb9c8527d8594e9efcb5aedfa8a1358e5e",
+  "lastFullValidationAt": "2026-12-02T22:45:13Z",
+  "updatedAt": "2026-12-02T22:45:13Z"
 }

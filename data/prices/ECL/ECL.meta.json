@@ -2,14 +2,14 @@
   "ticker": "ECL",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-11-30",
-  "records": 13055,
+  "lastDate": "2026-12-01",
+  "records": 13020,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-15",
   "lastSplitDate": "2003-06-09",
   "corporateActionHash": "sha256:aa1ea48ffa63da65b28363d4394389d59da2bc982caf8051569cb1a004569348",
-  "priceDataHash": "sha256:d2f35dd0f8a883cd57f5c1d06b04aef1379a8b54cde053d54bf660aa050fdb56",
-  "lastFullValidationAt": "2026-11-24T21:44:00Z",
-  "updatedAt": "2026-12-01T17:36:54Z"
+  "priceDataHash": "sha256:d7da036902a16cf8a5954dec7be6285ce3b2f0679ab301bbbf7a933991af0c12",
+  "lastFullValidationAt": "2026-12-02T23:10:33Z",
+  "updatedAt": "2026-12-02T23:10:33Z"
 }

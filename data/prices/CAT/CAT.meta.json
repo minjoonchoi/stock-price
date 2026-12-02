@@ -2,14 +2,14 @@
   "ticker": "CAT",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-11-30",
-  "records": 16239,
+  "lastDate": "2026-12-01",
+  "records": 16253,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-26",
   "lastSplitDate": "2005-07-14",
   "corporateActionHash": "sha256:5a466dab76b922dc85c2972c2c23152408c57384e05c4b8e574f3bfd55d46923",
-  "priceDataHash": "sha256:8ce21f7b0cebbac4181b9a0587f932d84e4d41c1cec5120c89b43b19ee112dfa",
-  "lastFullValidationAt": "2026-11-24T21:30:31Z",
-  "updatedAt": "2026-12-01T17:30:06Z"
+  "priceDataHash": "sha256:de6632c6b7ff0704975b1a091285fb51bb4c71c55e7cb5eb8bc2ae3f50631b68",
+  "lastFullValidationAt": "2026-12-02T22:57:03Z",
+  "updatedAt": "2026-12-02T22:57:03Z"
 }

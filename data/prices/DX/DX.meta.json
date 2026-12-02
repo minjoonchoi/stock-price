@@ -2,14 +2,14 @@
   "ticker": "DX",
   "source": "yahoo",
   "firstDate": "1988-02-10",
-  "lastDate": "2026-11-30",
-  "records": 9641,
+  "lastDate": "2026-12-01",
+  "records": 9685,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-23",
   "lastSplitDate": "2019-06-21",
   "corporateActionHash": "sha256:d9ea83dd8ce4196686a4e23d9de58b4b5dbbac3d1b6ac0c6552e2215f0ad71d3",
-  "priceDataHash": "sha256:e85131fd768491c036d275e7c0eb77501a7bc1b644b891f5de35af0bb3b3ed5e",
-  "lastFullValidationAt": "2026-11-24T21:43:20Z",
-  "updatedAt": "2026-12-01T17:36:35Z"
+  "priceDataHash": "sha256:a50fad24f574c5c633c669e30348a7217c4a54ce5203f952a674954e61866ef2",
+  "lastFullValidationAt": "2026-12-02T23:09:53Z",
+  "updatedAt": "2026-12-02T23:09:53Z"
 }

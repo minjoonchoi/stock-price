@@ -2,14 +2,14 @@
   "ticker": "ELS",
   "source": "yahoo",
   "firstDate": "1993-02-25",
-  "lastDate": "2026-11-30",
-  "records": 8437,
+  "lastDate": "2026-12-01",
+  "records": 8424,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-25",
   "lastSplitDate": "2019-10-16",
   "corporateActionHash": "sha256:c5d58c1005cef0ba1fb81ea605fa557572491cb2611747eecd46df4233d932d5",
-  "priceDataHash": "sha256:6bc8be5f26820a0a52cbb6c270d9a0dd8dd6bbe099780a2ad558419f75484243",
-  "lastFullValidationAt": "2026-11-24T21:44:48Z",
-  "updatedAt": "2026-12-01T17:37:18Z"
+  "priceDataHash": "sha256:bcc75356e10338d5db380f606825568d253fa7ccf4578bb598a50dd6bcae4927",
+  "lastFullValidationAt": "2026-12-02T23:11:21Z",
+  "updatedAt": "2026-12-02T23:11:21Z"
 }

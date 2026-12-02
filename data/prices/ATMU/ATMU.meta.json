@@ -2,14 +2,14 @@
   "ticker": "ATMU",
   "source": "yahoo",
   "firstDate": "2023-05-26",
-  "lastDate": "2026-11-30",
-  "records": 881,
+  "lastDate": "2026-12-01",
+  "records": 882,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-08-27",
+  "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:5aefe0c4d861c8d12ee640c68842b09e41519848c1456eac135f53a079d8cc6b",
-  "priceDataHash": "sha256:1c84ebda1538da11fa325e050936e68e950f4de59f5b6033d02c43a8039e7561",
-  "lastFullValidationAt": "2026-11-24T21:21:43Z",
-  "updatedAt": "2026-12-01T17:25:44Z"
+  "corporateActionHash": "sha256:905f1e7e365a7265ff0ead58ae0ab26ca3234a8a78b11b4fec704ee37da43e21",
+  "priceDataHash": "sha256:0bc76b8afb0c4dd9fcdf87690f0f7569157c29fc4cbea4077d865afaead4ffe2",
+  "lastFullValidationAt": "2026-12-02T22:48:21Z",
+  "updatedAt": "2026-12-02T22:48:21Z"
 }

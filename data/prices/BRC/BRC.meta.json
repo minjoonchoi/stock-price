@@ -2,14 +2,14 @@
   "ticker": "BRC",
   "source": "yahoo",
   "firstDate": "1986-10-31",
-  "lastDate": "2026-11-30",
-  "records": 9952,
+  "lastDate": "2026-12-01",
+  "records": 9910,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-09",
   "lastSplitDate": "2005-01-03",
   "corporateActionHash": "sha256:ec057c07e81f86f1aa7e235b7e4c441e32c825c73c906fc970316a2422980e40",
-  "priceDataHash": "sha256:34b9f415f7c55aa2769f4b37764dff90a14bd499e7175f8cf2d86406ccb41282",
-  "lastFullValidationAt": "2026-11-24T21:28:01Z",
-  "updatedAt": "2026-12-01T17:28:52Z"
+  "priceDataHash": "sha256:42c4b04789d20497ede4c0481f3641ec90839202036420eaf25443153a4e01e1",
+  "lastFullValidationAt": "2026-12-02T22:54:35Z",
+  "updatedAt": "2026-12-02T22:54:35Z"
 }

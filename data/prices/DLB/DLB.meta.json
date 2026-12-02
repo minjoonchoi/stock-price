@@ -2,14 +2,14 @@
   "ticker": "DLB",
   "source": "yahoo",
   "firstDate": "2005-02-17",
-  "lastDate": "2026-11-30",
-  "records": 5480,
+  "lastDate": "2026-12-01",
+  "records": 5481,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-08-11",
+  "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:fd441c898d7edfe852301616a2d826429432cc1c6c1151173a22224251b4bf16",
-  "priceDataHash": "sha256:16200e9fe0003c5de62ff834b21402d7521cda7f76938413f17bd8139271ecdc",
-  "lastFullValidationAt": "2026-11-24T21:41:40Z",
-  "updatedAt": "2026-12-01T17:35:44Z"
+  "corporateActionHash": "sha256:eb90b6ab7b0f819c4982d1e9ecbcc34c410708dc7e65fd2b53d7139d4a39e15e",
+  "priceDataHash": "sha256:95d022db6eae75624388ac8f21915d70db7f522ee984e6aba1bbf21df45fba93",
+  "lastFullValidationAt": "2026-12-02T23:08:13Z",
+  "updatedAt": "2026-12-02T23:08:13Z"
 }

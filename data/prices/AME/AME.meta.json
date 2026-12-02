@@ -2,14 +2,14 @@
   "ticker": "AME",
   "source": "yahoo",
   "firstDate": "1984-07-19",
-  "lastDate": "2026-11-30",
-  "records": 10605,
+  "lastDate": "2026-12-01",
+  "records": 10590,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-15",
   "lastSplitDate": "2012-07-02",
   "corporateActionHash": "sha256:4b469a73f9f616e689983b06a4fdc91b898f021431e10326c811fffe2893983b",
-  "priceDataHash": "sha256:075ba17564aaf5395e34872f84542aacda004b491c06d384b8b23050524235f5",
-  "lastFullValidationAt": "2026-11-24T21:17:59Z",
-  "updatedAt": "2026-12-01T17:23:46Z"
+  "priceDataHash": "sha256:e858f41eb89ded3f2b27bdac015625070a0719c84499665a3b62efc6b7cc9356",
+  "lastFullValidationAt": "2026-12-02T22:44:37Z",
+  "updatedAt": "2026-12-02T22:44:37Z"
 }

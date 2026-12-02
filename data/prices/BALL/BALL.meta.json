@@ -2,14 +2,14 @@
   "ticker": "BALL",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-11-30",
-  "records": 13509,
+  "lastDate": "2026-12-01",
+  "records": 13506,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-01",
+  "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2017-05-17",
-  "corporateActionHash": "sha256:20d585d48e5630db6821903c4b321616614d11774eb43dec00a0430c3186ce9b",
-  "priceDataHash": "sha256:8cd5818e70365d88fa74fbd8ce28c039228020afbdaf94437332f5949111d31c",
-  "lastFullValidationAt": "2026-11-24T21:23:53Z",
-  "updatedAt": "2026-12-01T17:26:50Z"
+  "corporateActionHash": "sha256:0ba006a4a62f8f013b532cbd845f89c5a9eea54958743fa018ee89d6b780acb5",
+  "priceDataHash": "sha256:11ce00ac016443ab807a7965f7abcc61307166bf96c9507e5c29009000fd5c86",
+  "lastFullValidationAt": "2026-12-02T22:50:31Z",
+  "updatedAt": "2026-12-02T22:50:31Z"
 }

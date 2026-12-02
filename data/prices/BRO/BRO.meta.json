@@ -1,15 +1,15 @@
 {
   "ticker": "BRO",
   "source": "yahoo",
-  "firstDate": "1981-02-11",
-  "lastDate": "2026-11-30",
-  "records": 11177,
+  "firstDate": "1981-03-02",
+  "lastDate": "2026-12-01",
+  "records": 11035,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-04",
   "lastSplitDate": "2018-03-29",
   "corporateActionHash": "sha256:6aea7a5051e5dcd2aef4fe69f6ef14bb3ec35cc48c4cfb3c8ad9a4fa780bbd7c",
-  "priceDataHash": "sha256:d1fd335718047c1edbf5544c29ebe8566eaab1d1f6b7acaf7937edf8ab0a5c27",
-  "lastFullValidationAt": "2026-11-24T21:28:13Z",
-  "updatedAt": "2026-12-01T17:28:58Z"
+  "priceDataHash": "sha256:e421ce2f3bcbc4b572369eedcb162204e23404228ff6eeaf1d2b9d0a4f36ab0c",
+  "lastFullValidationAt": "2026-12-02T22:54:47Z",
+  "updatedAt": "2026-12-02T22:54:47Z"
 }

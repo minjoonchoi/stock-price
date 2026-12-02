@@ -2,14 +2,14 @@
   "ticker": "AMKR",
   "source": "yahoo",
   "firstDate": "1998-05-01",
-  "lastDate": "2026-11-30",
-  "records": 7190,
+  "lastDate": "2026-12-01",
+  "records": 7188,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-02",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:8f50b3c38607bf77ac47de15b58d7abbe2f69215a1d432a0cb8d3cd53318badc",
-  "priceDataHash": "sha256:9e24aa0481646a0dd3dff8072c3a3262ae195acb6005151f47dca827fcbfb948",
-  "lastFullValidationAt": "2026-11-24T21:18:15Z",
-  "updatedAt": "2026-12-01T17:23:54Z"
+  "priceDataHash": "sha256:a36c50735410fb56ffc3e1b4a3aaee3aa9cb8739b6e528df6613d92f68a3461e",
+  "lastFullValidationAt": "2026-12-02T22:44:53Z",
+  "updatedAt": "2026-12-02T22:44:53Z"
 }

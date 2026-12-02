@@ -2,14 +2,14 @@
   "ticker": "CSCO",
   "source": "yahoo",
   "firstDate": "1990-02-16",
-  "lastDate": "2026-11-30",
-  "records": 9233,
+  "lastDate": "2026-12-01",
+  "records": 9238,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-02",
   "lastSplitDate": "2000-03-23",
   "corporateActionHash": "sha256:60872d1c196effe35f7d63ba0c0d2777c0debdfd003be4e81d8382355faf783b",
-  "priceDataHash": "sha256:3d381457f240aa5536dfcd6c63089e8573e86d3297228e5a7fb217e4c8f778a3",
-  "lastFullValidationAt": "2026-11-24T21:37:44Z",
-  "updatedAt": "2026-12-01T17:33:46Z"
+  "priceDataHash": "sha256:b3efb05c89e2913602f0851945b5210e781640648331e80cae82d48d9d2e72da",
+  "lastFullValidationAt": "2026-12-02T23:04:17Z",
+  "updatedAt": "2026-12-02T23:04:17Z"
 }
