@@ -2,14 +2,14 @@
   "ticker": "HUM",
   "source": "yahoo",
   "firstDate": "1981-12-31",
-  "lastDate": "2026-11-25",
-  "records": 11294,
+  "lastDate": "2026-12-02",
+  "records": 11298,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-30",
   "lastSplitDate": "1991-08-01",
   "corporateActionHash": "sha256:f9156d3dfc10b997f70b44979f108682d41fcbfe7ea098ab84050b3cebffcdcb",
-  "priceDataHash": "sha256:37c5b2078edf0c154977fb6efc87bd598c28bb83a22ae182999dcf6c19826294",
+  "priceDataHash": "sha256:2916a1324f06bd01c9b02a83667d3082f37ed3a1b23a4404191be726daa23bb7",
   "lastFullValidationAt": "2026-11-27T20:11:42Z",
-  "updatedAt": "2026-11-27T20:11:42Z"
+  "updatedAt": "2026-12-04T02:08:12Z"
 }

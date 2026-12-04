@@ -2,14 +2,14 @@
   "ticker": "FCPT",
   "source": "yahoo",
   "firstDate": "2015-11-10",
-  "lastDate": "2026-11-25",
-  "records": 2775,
+  "lastDate": "2026-12-02",
+  "records": 2779,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-10-30",
+  "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:4ce3c39c60557e6a68ff13bc27a1fc9826a530e2888525ccb9de069512acd895",
-  "priceDataHash": "sha256:4cb9891af442dabe34fab37d41992e50956e1b56b1a3b94c1ee5a38075a3e711",
+  "corporateActionHash": "sha256:9850b2a92b43f7e4184d11092fdb5deb3decc8d73150a72751ec29c9f543bdf2",
+  "priceDataHash": "sha256:4a2a54a7ba434f2e46d981b969b9f3b7a095550423d04c182427999f6fd5939b",
   "lastFullValidationAt": "2026-11-27T20:00:30Z",
-  "updatedAt": "2026-11-27T20:00:30Z"
+  "updatedAt": "2026-12-04T02:02:30Z"
 }

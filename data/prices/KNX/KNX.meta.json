@@ -2,14 +2,14 @@
   "ticker": "KNX",
   "source": "yahoo",
   "firstDate": "1994-10-25",
-  "lastDate": "2026-11-25",
-  "records": 8048,
+  "lastDate": "2026-12-02",
+  "records": 8052,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-04",
   "lastSplitDate": "2005-12-27",
   "corporateActionHash": "sha256:25f2ea9b0ca5097ac6ce1d4ec0938d502cdeb06778e62667dc02b7cdb2ac6d69",
-  "priceDataHash": "sha256:c16f418e40f98da99de0bc8fd903e71e9d327cf5a375fa9444ad84f4fd190dcb",
+  "priceDataHash": "sha256:883449c32c405dfebf4be76f346892853b0e675fc4f9d35d8142fd5de272ac37",
   "lastFullValidationAt": "2026-11-27T20:18:14Z",
-  "updatedAt": "2026-11-27T20:18:14Z"
+  "updatedAt": "2026-12-04T02:11:32Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "GSAT",
   "source": "yahoo",
   "firstDate": "2006-11-02",
-  "lastDate": "2026-11-25",
-  "records": 5047,
+  "lastDate": "2026-12-02",
+  "records": 5051,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2025-02-11",
   "lastSplitDate": "2025-02-11",
   "corporateActionHash": "sha256:6004ee695262bc82a60d66d2a267141d7b8ec2df439901fff9d28bb5074bd43d",
-  "priceDataHash": "sha256:57edcbb9b3d809394a6c138fa45550fd512a522792107a702ac3f64fcd7120ea",
+  "priceDataHash": "sha256:e61a41a347c16c11b56b5c7e2785eaa0031cb3bd6626a980070f4bdc3c0e1b84",
   "lastFullValidationAt": "2026-11-27T20:07:34Z",
-  "updatedAt": "2026-11-27T20:07:34Z"
+  "updatedAt": "2026-12-04T02:06:08Z"
 }

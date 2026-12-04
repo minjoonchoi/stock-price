@@ -2,14 +2,14 @@
   "ticker": "LMAT",
   "source": "yahoo",
   "firstDate": "2006-10-19",
-  "lastDate": "2026-11-25",
-  "records": 5051,
+  "lastDate": "2026-12-02",
+  "records": 5055,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-19",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:66dbd2d72da1891aba5d537d1c3a7235ee75cbfb7aa8b883ed86d37f8cba2a70",
-  "priceDataHash": "sha256:886a79c1e796883536a1db3a5cfe90a0fbe6fac1703261bd7e55285e302712f7",
+  "priceDataHash": "sha256:b21c33b9684743caf03e0c011633124f1c954367c5ff0a7562fc1cac438f46f4",
   "lastFullValidationAt": "2026-11-27T20:21:10Z",
-  "updatedAt": "2026-11-27T20:21:10Z"
+  "updatedAt": "2026-12-04T02:13:00Z"
 }

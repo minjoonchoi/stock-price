@@ -2,14 +2,14 @@
   "ticker": "HLI",
   "source": "yahoo",
   "firstDate": "2015-08-13",
-  "lastDate": "2026-11-25",
-  "records": 2839,
+  "lastDate": "2026-12-02",
+  "records": 2843,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-01",
+  "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:4b9a80280f2272983101cb242855fcc777f39c820083244d5c18dae029dba579",
-  "priceDataHash": "sha256:7267d4f48cea45bf5f63b5703ffed32ee1c71bf19e24f29a4aa7128d0d587a7f",
+  "corporateActionHash": "sha256:918558b21ab0ef538a56f2945c30fc1587c28271b74a5f71af17a01af118e057",
+  "priceDataHash": "sha256:1bd0fc753aad66dbd742d077789468977c800e22e63d14671d359d9645b64939",
   "lastFullValidationAt": "2026-11-27T20:09:42Z",
-  "updatedAt": "2026-11-27T20:09:42Z"
+  "updatedAt": "2026-12-04T02:07:12Z"
 }

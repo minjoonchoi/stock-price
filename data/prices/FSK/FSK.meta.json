@@ -2,14 +2,14 @@
   "ticker": "FSK",
   "source": "yahoo",
   "firstDate": "2014-04-16",
-  "lastDate": "2026-11-25",
-  "records": 3167,
+  "lastDate": "2026-12-02",
+  "records": 3171,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-16",
+  "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2020-06-16",
-  "corporateActionHash": "sha256:1225b0563522ae89feff6ff5ee93bd245e5f358f42e8e2fbe8edd3836d968a38",
-  "priceDataHash": "sha256:45a3cdb8a88b5c8dbb1092854b47117aaa011615eb8f7c08315c8cfa0117d9d3",
+  "corporateActionHash": "sha256:916f21f6148a6cbc0c9e4e245d181e891e1db90ca16e1fe4b33ffcab98965998",
+  "priceDataHash": "sha256:9834a8d7a0c3de3bdd812114e213ce46e0e55f15c37fe21a5b954869c22ff167",
   "lastFullValidationAt": "2026-11-27T20:03:26Z",
-  "updatedAt": "2026-11-27T20:03:26Z"
+  "updatedAt": "2026-12-04T02:03:58Z"
 }

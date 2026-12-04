@@ -2,14 +2,14 @@
   "ticker": "EXTR",
   "source": "yahoo",
   "firstDate": "1999-04-09",
-  "lastDate": "2026-11-25",
-  "records": 6952,
+  "lastDate": "2026-12-02",
+  "records": 6956,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2000-08-25",
   "lastSplitDate": "2000-08-25",
   "corporateActionHash": "sha256:f9abda93c8f99add068a7d57ae085ce301a3754348da1bb0f6c1e4094d087495",
-  "priceDataHash": "sha256:bff8d8a37f99550bdeeea6631a734c9dad52bba745dc74fcedabeff0ca5c4967",
+  "priceDataHash": "sha256:b2422215b3ed8497ae754eda1118629814d8492e778217289f5d9ce231717763",
   "lastFullValidationAt": "2026-11-27T19:59:30Z",
-  "updatedAt": "2026-11-27T19:59:30Z"
+  "updatedAt": "2026-12-04T02:02:00Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "LSTR",
   "source": "yahoo",
   "firstDate": "1993-03-05",
-  "lastDate": "2026-11-25",
-  "records": 8479,
+  "lastDate": "2026-12-02",
+  "records": 8483,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-17",
   "lastSplitDate": "2005-01-10",
   "corporateActionHash": "sha256:826c15a712455336d413854087ae1a7128bbbc3958104c6d0f45c47108fc48d5",
-  "priceDataHash": "sha256:b1a065ac88123a30d03e1d5a55f18da9be1cd14802cb37bee7574bdbfe6a22d0",
+  "priceDataHash": "sha256:971f6f6c442132256685e4050de5ff2480e491e878ec18bc226ee83fd09a7c4f",
   "lastFullValidationAt": "2026-11-27T20:22:26Z",
-  "updatedAt": "2026-11-27T20:22:26Z"
+  "updatedAt": "2026-12-04T02:13:38Z"
 }

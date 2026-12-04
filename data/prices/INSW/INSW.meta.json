@@ -2,14 +2,14 @@
   "ticker": "INSW",
   "source": "yahoo",
   "firstDate": "2016-11-16",
-  "lastDate": "2026-11-25",
-  "records": 2516,
+  "lastDate": "2026-12-02",
+  "records": 2520,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-10",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:cf608491bedc7db40731a7b1dec8c16b6651cf90850bf4e0d0c2a1394b7fd9f7",
-  "priceDataHash": "sha256:1750aa19320b3db97bf79a2c93ff5d5fc0aafdb6111b86b80e80522f77950b06",
+  "priceDataHash": "sha256:aab060e5f4fd4ab16061bbfd4bf0c672c4b18dd96cf23ffc802fd2edb5c1faa9",
   "lastFullValidationAt": "2026-11-27T20:14:12Z",
-  "updatedAt": "2026-11-27T20:14:12Z"
+  "updatedAt": "2026-12-04T02:09:30Z"
 }

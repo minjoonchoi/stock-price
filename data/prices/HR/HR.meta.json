@@ -2,14 +2,14 @@
   "ticker": "HR",
   "source": "yahoo",
   "firstDate": "1993-05-27",
-  "lastDate": "2026-11-25",
-  "records": 8334,
+  "lastDate": "2026-12-02",
+  "records": 8338,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-10",
   "lastSplitDate": "2014-12-16",
   "corporateActionHash": "sha256:491487dcbe7ec5b39583a143a3c731c84322a924341045c044c7dec48457ecc3",
-  "priceDataHash": "sha256:475226318d03c8c20cf34ce12605154ea90311bee486a96b1aee85aeca9e8539",
+  "priceDataHash": "sha256:30b3a5c6897b1010851c9dbe0f4c0566d78376854b75c13ffc634542062fa4ee",
   "lastFullValidationAt": "2026-11-27T20:10:42Z",
-  "updatedAt": "2026-11-27T20:10:42Z"
+  "updatedAt": "2026-12-04T02:07:42Z"
 }

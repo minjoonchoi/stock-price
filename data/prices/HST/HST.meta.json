@@ -2,14 +2,14 @@
   "ticker": "HST",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-11-25",
-  "records": 11678,
+  "lastDate": "2026-12-02",
+  "records": 11682,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-30",
   "lastSplitDate": "2009-11-04",
   "corporateActionHash": "sha256:ca41daff91f6463d8bf11e793aaaddca5a67765ff5e0934a14ac03e55a6f1114",
-  "priceDataHash": "sha256:72b2afbf3ee4562381560d99fdafd4ef43ca66e0e5b50fac7aa84af1802752ac",
+  "priceDataHash": "sha256:64c48d9db66c0239b699188d910e94fc4d274eec8d1128e10b2762f49463e3cd",
   "lastFullValidationAt": "2026-11-27T20:11:06Z",
-  "updatedAt": "2026-11-27T20:11:06Z"
+  "updatedAt": "2026-12-04T02:07:54Z"
 }

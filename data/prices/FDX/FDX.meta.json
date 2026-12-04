@@ -2,14 +2,14 @@
   "ticker": "FDX",
   "source": "yahoo",
   "firstDate": "1978-04-12",
-  "lastDate": "2026-11-25",
-  "records": 12220,
+  "lastDate": "2026-12-02",
+  "records": 12224,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-14",
   "lastSplitDate": "2026-06-01",
   "corporateActionHash": "sha256:32d070a238cd98eb6f16e2328403a60084ddd6bdec3118e621b9c6b7461fe659",
-  "priceDataHash": "sha256:90c5119ed08ed8354c9deb557afcf9bf9c11a954d5cb28e8ab8f4547c13b3063",
+  "priceDataHash": "sha256:9853bf523707838883e526e2994590a17b7626485818644a7cccfb06e007a20a",
   "lastFullValidationAt": "2026-11-27T20:00:38Z",
-  "updatedAt": "2026-11-27T20:00:38Z"
+  "updatedAt": "2026-12-04T02:02:34Z"
 }

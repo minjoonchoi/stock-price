@@ -2,14 +2,14 @@
   "ticker": "MIDD",
   "source": "yahoo",
   "firstDate": "1987-08-10",
-  "lastDate": "2026-11-25",
-  "records": 9900,
+  "lastDate": "2026-12-02",
+  "records": 9904,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-07-07",
   "lastSplitDate": "2026-07-07",
   "corporateActionHash": "sha256:75486964b712fbcb01c2d0dc773bc9b39e4a39bccced8f0ef6f76033e787f922",
-  "priceDataHash": "sha256:b3454d764ccbe96ee949d6de282b7577406e69e68c1e3ec7361b0c88dcd132a7",
+  "priceDataHash": "sha256:268e28d9e03ea3361c6a52e13ff9134020364107d9fc0ed438e2ce215630dbfc",
   "lastFullValidationAt": "2026-11-27T20:25:58Z",
-  "updatedAt": "2026-11-27T20:25:58Z"
+  "updatedAt": "2026-12-04T02:15:30Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "LTC",
   "source": "yahoo",
   "firstDate": "1992-08-18",
-  "lastDate": "2026-11-25",
-  "records": 8560,
+  "lastDate": "2026-12-02",
+  "records": 8564,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-20",
   "lastSplitDate": "1998-10-01",
   "corporateActionHash": "sha256:e83a220fb8d9d1f54112007e83054d42a8041837ab8617f4e1d58252adc0a724",
-  "priceDataHash": "sha256:6088746dd5519b0082d93154103120c3dae9ddcb8fe7246c4a2dc5a764982b10",
+  "priceDataHash": "sha256:415bcd5c3131cb1cf82a467301b2f17f23f9cc74dc06bea6aff69e276a4fe589",
   "lastFullValidationAt": "2026-11-27T20:22:30Z",
-  "updatedAt": "2026-11-27T20:22:30Z"
+  "updatedAt": "2026-12-04T02:13:40Z"
 }

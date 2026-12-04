@@ -2,14 +2,14 @@
   "ticker": "MAN",
   "source": "yahoo",
   "firstDate": "1988-10-05",
-  "lastDate": "2026-11-25",
-  "records": 9502,
+  "lastDate": "2026-12-02",
+  "records": 9506,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-06-01",
+  "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:55e1b2705b921a4122d62db2719f09e0d6bfae8ad236d3d2d92d8543da7ed84b",
-  "priceDataHash": "sha256:80859e5678b8c734c6ae00e25bcdc5d8a03fed631d1559621f16970fb380c5bd",
+  "corporateActionHash": "sha256:c333bde7c52857585417051353bf1fee58af29d9abd5f21c46f0a69cc6afc161",
+  "priceDataHash": "sha256:f8a3d149b2fdab8e3b91e58641f11d99e0b66103a73e7d2824bceb80027ec265",
   "lastFullValidationAt": "2026-11-27T20:23:24Z",
-  "updatedAt": "2026-11-27T20:23:24Z"
+  "updatedAt": "2026-12-04T02:14:10Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "ESI",
   "source": "yahoo",
   "firstDate": "2013-10-22",
-  "lastDate": "2026-11-25",
-  "records": 3294,
+  "lastDate": "2026-12-02",
+  "records": 3298,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-01",
+  "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:5db4c69a8d237eb961412b9ef6b691cef35f41b6354b715965cdb80ceaa397b4",
-  "priceDataHash": "sha256:c867123a827c7d8907ee347342e24af30f4311e034291f2c614a3d09343c4fd5",
+  "corporateActionHash": "sha256:f97849c4b73780c4d587a8738aa1e38e3dabcc60ddbda795170b55b2b9955805",
+  "priceDataHash": "sha256:efaf6388e393e998268d50c6bede4d06dff1bb0d5d28416830473b1719b89d8f",
   "lastFullValidationAt": "2026-11-27T19:58:06Z",
-  "updatedAt": "2026-11-27T19:58:06Z"
+  "updatedAt": "2026-12-04T02:01:18Z"
 }

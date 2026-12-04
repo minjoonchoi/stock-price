@@ -2,14 +2,14 @@
   "ticker": "FCNCA",
   "source": "yahoo",
   "firstDate": "1986-10-22",
-  "lastDate": "2026-11-25",
-  "records": 10066,
+  "lastDate": "2026-12-02",
+  "records": 10070,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-08-31",
+  "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:9c3831e21f40a8c1891b17f0c4fb002450ba238ce7cc713de54defaa9c0caade",
-  "priceDataHash": "sha256:0089da9c96eca0c5fa6372a6f190fde68b88aee9312aa5e3ed59da721c24e033",
+  "corporateActionHash": "sha256:6db0d85ec82e2e461ee283649186446bda581c760731bedac49fb73d9d71bd5b",
+  "priceDataHash": "sha256:5dc196eda82ac6f85932555400def43526ad0db5e54b94999ba495a591e435bf",
   "lastFullValidationAt": "2026-11-27T20:00:26Z",
-  "updatedAt": "2026-11-27T20:00:26Z"
+  "updatedAt": "2026-12-04T02:02:28Z"
 }

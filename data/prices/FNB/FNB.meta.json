@@ -2,14 +2,14 @@
   "ticker": "FNB",
   "source": "yahoo",
   "firstDate": "1986-09-02",
-  "lastDate": "2026-11-25",
-  "records": 9791,
+  "lastDate": "2026-12-02",
+  "records": 9795,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-01",
+  "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2003-05-13",
-  "corporateActionHash": "sha256:69a7666e896f75d95f33573b0245f3b2e0c51d9fa592ac3bfaf22665071306d7",
-  "priceDataHash": "sha256:14a7ba316965278c0378d420400bbae9fd8cabcfa38332c73bbf4ef4ff926a29",
+  "corporateActionHash": "sha256:bca2ce5cb5d1c2d19dc4b2f25fb6cc168272154c08bd1ad09815569bc8e8d1e8",
+  "priceDataHash": "sha256:35d2109038cd18295b485948b0d1613e4c91ddc87093984dac7f31df6e555651",
   "lastFullValidationAt": "2026-11-27T20:02:22Z",
-  "updatedAt": "2026-11-27T20:02:22Z"
+  "updatedAt": "2026-12-04T02:03:26Z"
 }

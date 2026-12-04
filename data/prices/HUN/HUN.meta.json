@@ -2,14 +2,14 @@
   "ticker": "HUN",
   "source": "yahoo",
   "firstDate": "2005-02-14",
-  "lastDate": "2026-11-25",
-  "records": 5467,
+  "lastDate": "2026-12-02",
+  "records": 5471,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-11-27",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:e0319843b43e517fa5d7ffb2050a62701c7b3ed57f105a2ee6e2634ee58c9db6",
-  "priceDataHash": "sha256:cbde04ecb760b7779ca8f884fea59ec124a41f4abfa87ceba0bd09ac3ccb3d48",
+  "corporateActionHash": "sha256:9f2bedc21f5959f19a40c5fb9a8f61745705e61ad12bf79fbd61280eef2cfad5",
+  "priceDataHash": "sha256:c36ffec2aec4e2a96660d9663f70e5f772a4d6fd5658f35bf901423ad5f0d064",
   "lastFullValidationAt": "2026-11-27T20:11:46Z",
-  "updatedAt": "2026-11-27T20:11:46Z"
+  "updatedAt": "2026-12-04T02:08:14Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "GOSS",
   "source": "yahoo",
   "firstDate": "2019-02-08",
-  "lastDate": "2026-11-25",
-  "records": 1961,
+  "lastDate": "2026-12-02",
+  "records": 1965,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-11",
   "lastSplitDate": "2026-09-11",
   "corporateActionHash": "sha256:a82e3e305cf2496770bc5375596bd549455efb9ec9cba080b2b094a29d292152",
-  "priceDataHash": "sha256:d05bca31f6f2a33487e52ca7d4188a025d5b89a9cd0a4ec62e96299f5d5cb948",
+  "priceDataHash": "sha256:0064a2130128dbeba159801fd29bd1531802076c07b4eb37fda8eb7a73e4c2b0",
   "lastFullValidationAt": "2026-11-27T20:06:48Z",
-  "updatedAt": "2026-11-27T20:06:48Z"
+  "updatedAt": "2026-12-04T02:05:42Z"
 }

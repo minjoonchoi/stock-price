@@ -2,14 +2,14 @@
   "ticker": "MAIR",
   "source": "yahoo",
   "firstDate": "2026-04-16",
-  "lastDate": "2026-11-25",
-  "records": 156,
+  "lastDate": "2026-12-02",
+  "records": 160,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:13ba9aa58894105346b308ad25ea084b28e677f50043182d35646489b2cad58f",
-  "lastFullValidationAt": "2026-11-21T17:08:54Z",
-  "updatedAt": "2026-11-27T20:23:20Z"
+  "priceDataHash": "sha256:c32eeb47389ec3771a1b075e67d0b914e158615d51f279263f6d58de71818690",
+  "lastFullValidationAt": "2026-12-04T02:14:08Z",
+  "updatedAt": "2026-12-04T02:14:08Z"
 }

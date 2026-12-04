@@ -2,14 +2,14 @@
   "ticker": "IEP",
   "source": "yahoo",
   "firstDate": "1987-07-23",
-  "lastDate": "2026-11-25",
-  "records": 9861,
+  "lastDate": "2026-12-02",
+  "records": 9865,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-16",
   "lastSplitDate": "2012-11-13",
   "corporateActionHash": "sha256:ee7f69d82ce8b5301bd3d69916f84090061cfa3221b07ceaae1301ea3b866075",
-  "priceDataHash": "sha256:f040fbd56a498b818caa23f8ea4f9785b0fbc133c6912f36e39a4763142b015c",
+  "priceDataHash": "sha256:9b71e8a67115c461441b0514426be1e9671bf4cdc658f1a5cc30fd50d985948e",
   "lastFullValidationAt": "2026-11-27T20:13:14Z",
-  "updatedAt": "2026-11-27T20:13:14Z"
+  "updatedAt": "2026-12-04T02:08:58Z"
 }

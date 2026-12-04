@@ -2,14 +2,14 @@
   "ticker": "MCK",
   "source": "yahoo",
   "firstDate": "1994-11-10",
-  "lastDate": "2026-11-25",
-  "records": 8055,
+  "lastDate": "2026-12-02",
+  "records": 8059,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-01",
+  "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "1998-01-05",
-  "corporateActionHash": "sha256:a6f5a86c139702684b017e103fb68f46a960428336e5bd8231d049e5c315ff6d",
-  "priceDataHash": "sha256:11657c55e583420cddb4b37ca757d5768754aaf3464a8729905ed2e76bfba16a",
+  "corporateActionHash": "sha256:5ec457567d062a2cd0713ba9f4d13e504abe0a482be20a517948af6c3b1a4cdb",
+  "priceDataHash": "sha256:c5b2a203512a1336278908a4a494ace92cfaf5759e730760a0fcfbfb4bb78ad6",
   "lastFullValidationAt": "2026-11-27T20:24:26Z",
-  "updatedAt": "2026-11-27T20:24:26Z"
+  "updatedAt": "2026-12-04T02:14:44Z"
 }

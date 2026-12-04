@@ -2,14 +2,14 @@
   "ticker": "LOW",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-11-25",
-  "records": 11606,
+  "lastDate": "2026-12-02",
+  "records": 11610,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-21",
   "lastSplitDate": "2006-07-03",
   "corporateActionHash": "sha256:f3964eb6137afd52389a5e10ef9c702c927d1589df4ab9d5c711bb2b714cded6",
-  "priceDataHash": "sha256:b2760d51aa2f7bbfc7d093d44b580265e0efcd1541bad8aed9e7d479ffb2a964",
+  "priceDataHash": "sha256:19ba8aed100064603e4b9942f444e439817895a298dfea21e3616f3f55668adf",
   "lastFullValidationAt": "2026-11-27T20:21:54Z",
-  "updatedAt": "2026-11-27T20:21:54Z"
+  "updatedAt": "2026-12-04T02:13:22Z"
 }

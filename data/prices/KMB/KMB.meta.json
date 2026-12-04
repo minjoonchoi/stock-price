@@ -2,14 +2,14 @@
   "ticker": "KMB",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-11-25",
-  "records": 11662,
+  "lastDate": "2026-12-02",
+  "records": 11666,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-04",
   "lastSplitDate": "2014-11-03",
   "corporateActionHash": "sha256:6ff2d68e05206f0008fb074c34abf34478b4ef54704eff9da7e5c346b45b6e96",
-  "priceDataHash": "sha256:6f24a2c644790044a5fe9c2541c5ecfe5074ade9e3fe1b8883aa33225d41ecf6",
+  "priceDataHash": "sha256:740d09ef868b39c8bb8b9a64516aed65235806a47887600321acedcd427a79f9",
   "lastFullValidationAt": "2026-11-27T20:17:46Z",
-  "updatedAt": "2026-11-27T20:17:46Z"
+  "updatedAt": "2026-12-04T02:11:18Z"
 }
