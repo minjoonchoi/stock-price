@@ -2,14 +2,14 @@
   "ticker": "BMI",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-01",
-  "records": 13301,
+  "lastDate": "2026-12-03",
+  "records": 13303,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "2016-09-16",
   "corporateActionHash": "sha256:24425012ea811da12191325f2b47a0968ad9a42e6b65d57b729581bec183c7dd",
-  "priceDataHash": "sha256:316fa89f5fa8a1553d2f94bcc965f14161030a9dd45019d95c81303729a3b7bc",
+  "priceDataHash": "sha256:5fedb54c2745dae425f4d5ee5ac7d549b21f443c268a97919156af9a48b9dceb",
   "lastFullValidationAt": "2026-12-02T22:53:43Z",
-  "updatedAt": "2026-12-02T22:53:43Z"
+  "updatedAt": "2026-12-04T22:42:32Z"
 }

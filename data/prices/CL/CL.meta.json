@@ -2,14 +2,14 @@
   "ticker": "CL",
   "source": "yahoo",
   "firstDate": "1973-05-02",
-  "lastDate": "2026-12-01",
-  "records": 13427,
+  "lastDate": "2026-12-03",
+  "records": 13429,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-20",
   "lastSplitDate": "2013-05-16",
   "corporateActionHash": "sha256:e225643eee47e3a07923aaad90fe5d7a5cdabc55b18c8534fdeb39747104c634",
-  "priceDataHash": "sha256:57b0e2fdb7af552337f21cc9885503576f408cbabc9b024debf9da2dcc1bf4f6",
+  "priceDataHash": "sha256:c7680a46c304c271d0320c7c5367c1639c5c710c64670a5e472b7e58fd91c417",
   "lastFullValidationAt": "2026-12-02T23:00:19Z",
-  "updatedAt": "2026-12-02T23:00:19Z"
+  "updatedAt": "2026-12-04T22:45:50Z"
 }

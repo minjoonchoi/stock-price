@@ -2,14 +2,14 @@
   "ticker": "BCO",
   "source": "yahoo",
   "firstDate": "1996-01-03",
-  "lastDate": "2026-12-01",
-  "records": 7776,
+  "lastDate": "2026-12-03",
+  "records": 7778,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-02",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:a3b87f44589386dcf62336c076a0c0e090752892b3c37b455285cbce92567fae",
-  "priceDataHash": "sha256:f2d878a75c0a859df47e7ab60673265fce085dd79a2111046d550d683a41446e",
+  "priceDataHash": "sha256:f690e1724697aae85b405d9c988cbc44979995cf410de987380cf18db8bc457f",
   "lastFullValidationAt": "2026-12-02T22:51:27Z",
-  "updatedAt": "2026-12-02T22:51:27Z"
+  "updatedAt": "2026-12-04T22:41:24Z"
 }

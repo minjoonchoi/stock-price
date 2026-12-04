@@ -2,14 +2,14 @@
   "ticker": "COF",
   "source": "yahoo",
   "firstDate": "1994-11-16",
-  "lastDate": "2026-12-01",
-  "records": 8034,
+  "lastDate": "2026-12-03",
+  "records": 8036,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-16",
   "lastSplitDate": "1999-06-02",
   "corporateActionHash": "sha256:70e426daeb968ebebe18f6873109f30922f545bdd322f0d3e55ebbbc88d826f8",
-  "priceDataHash": "sha256:c6877bcca3e5cc5e9ce4dc54bf48be6f9df68035349baa59e345e508f971f28a",
+  "priceDataHash": "sha256:105aa2444d2e136ebb5f67caf9fe9a6c6e3323520f60d6480f08642d914f84f8",
   "lastFullValidationAt": "2026-12-02T23:01:57Z",
-  "updatedAt": "2026-12-02T23:01:57Z"
+  "updatedAt": "2026-12-04T22:46:40Z"
 }

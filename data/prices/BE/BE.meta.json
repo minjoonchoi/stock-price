@@ -2,14 +2,14 @@
   "ticker": "BE",
   "source": "yahoo",
   "firstDate": "2018-07-25",
-  "lastDate": "2026-12-01",
-  "records": 2100,
+  "lastDate": "2026-12-03",
+  "records": 2102,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:31392ad689d3499ccf4dfe75c67cd946b0b57818128f20560515b7f40e8bc731",
+  "priceDataHash": "sha256:846966d41ba09a5fba4c1a0e7f599470441a45cda7d8bb6c1d2ca1f12926f2ff",
   "lastFullValidationAt": "2026-12-02T22:51:47Z",
-  "updatedAt": "2026-12-02T22:51:47Z"
+  "updatedAt": "2026-12-04T22:41:34Z"
 }

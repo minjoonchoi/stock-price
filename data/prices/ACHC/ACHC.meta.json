@@ -2,14 +2,14 @@
   "ticker": "ACHC",
   "source": "yahoo",
   "firstDate": "1994-03-04",
-  "lastDate": "2026-12-01",
-  "records": 8241,
+  "lastDate": "2026-12-03",
+  "records": 8243,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2011-11-01",
   "lastSplitDate": "2011-11-01",
   "corporateActionHash": "sha256:8e231bee9e22a6b37f0b22b89949f0903805ada6119070a46bea13c9d851af2a",
-  "priceDataHash": "sha256:624d751d2886af4c6efb60e4409bf8a49face078d51d2ff9b5c8cb75e1473ac6",
+  "priceDataHash": "sha256:cbc1f3aa56ec6265da20ce78c6827bbed9ff1e03e360669df72d854424d3146f",
   "lastFullValidationAt": "2026-12-02T22:40:09Z",
-  "updatedAt": "2026-12-02T22:40:09Z"
+  "updatedAt": "2026-12-04T22:35:36Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "DOV",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-01",
-  "records": 11646,
+  "lastDate": "2026-12-03",
+  "records": 11648,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "2018-05-09",
   "corporateActionHash": "sha256:8c8625dd18015761dd29684d8cb82ea7582aad303a0bc7226d0f275c7470a6d3",
-  "priceDataHash": "sha256:91773b6180727afa1e2a03ebed164bd1c3ca2df772ee89c61691c47454675317",
+  "priceDataHash": "sha256:d90eec70655dd92528e207b3ffa62c8eca9ec3aa25ea47802c8c9a58437fce16",
   "lastFullValidationAt": "2026-12-02T23:08:57Z",
-  "updatedAt": "2026-12-02T23:08:57Z"
+  "updatedAt": "2026-12-04T22:50:10Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "CNC",
   "source": "yahoo",
   "firstDate": "2001-12-13",
-  "lastDate": "2026-12-01",
-  "records": 6281,
+  "lastDate": "2026-12-03",
+  "records": 6283,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2019-02-07",
   "lastSplitDate": "2019-02-07",
   "corporateActionHash": "sha256:7146f1bc8dfd329eaadbd5b8b2c93ede59750afc5f95b5d41c0ba7b82e049515",
-  "priceDataHash": "sha256:9e8d38ac541e26b73f3898eb587ed4b7f7b38a42be98850a07945366da64df57",
+  "priceDataHash": "sha256:37dedba2ed42552ba64dfdc97945eaab5d41be2750613672357cc2bd3805c067",
   "lastFullValidationAt": "2026-12-02T23:01:13Z",
-  "updatedAt": "2026-12-02T23:01:13Z"
+  "updatedAt": "2026-12-04T22:46:18Z"
 }

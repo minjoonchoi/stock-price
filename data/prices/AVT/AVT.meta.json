@@ -2,14 +2,14 @@
   "ticker": "AVT",
   "source": "yahoo",
   "firstDate": "1973-05-03",
-  "lastDate": "2026-12-01",
-  "records": 13297,
+  "lastDate": "2026-12-03",
+  "records": 13299,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-09",
+  "lastCorporateActionDate": "2026-12-02",
   "lastSplitDate": "2000-09-29",
-  "corporateActionHash": "sha256:ae0d8b5e297b9f34477762b787c4d2870746b5bb4dd2ceea04d3d487ffc8e9e5",
-  "priceDataHash": "sha256:ce8745289ec205351d7979e4ae36596cf2b6369fa01dd17f9b03cdd7326dac3c",
+  "corporateActionHash": "sha256:496e837452107fa80693216010513de58d4544d34c4980808b91438ebd98a833",
+  "priceDataHash": "sha256:26b9d48fd87892106c648efaedce21dc9e0db83437e9771a59d230810e396753",
   "lastFullValidationAt": "2026-12-02T22:49:13Z",
-  "updatedAt": "2026-12-02T22:49:13Z"
+  "updatedAt": "2026-12-04T22:40:14Z"
 }

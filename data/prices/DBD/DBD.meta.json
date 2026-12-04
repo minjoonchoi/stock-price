@@ -2,14 +2,14 @@
   "ticker": "DBD",
   "source": "yahoo",
   "firstDate": "2023-08-14",
-  "lastDate": "2026-12-01",
-  "records": 829,
+  "lastDate": "2026-12-03",
+  "records": 831,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:b1dbd662ade02f2ba3ae0d7bf9c23bb261c8359a4ee4d6d05777924a0f8e79e0",
+  "priceDataHash": "sha256:d66c3eead917c0f5a1ef11b05d1fa0c7c0f8f45a5ee12f51a1e1eda71c67d445",
   "lastFullValidationAt": "2026-12-02T23:06:41Z",
-  "updatedAt": "2026-12-02T23:06:41Z"
+  "updatedAt": "2026-12-04T22:49:02Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "ARMK",
   "source": "yahoo",
   "firstDate": "2013-12-12",
-  "lastDate": "2026-12-01",
-  "records": 3260,
+  "lastDate": "2026-12-03",
+  "records": 3262,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-08-19",
   "lastSplitDate": "2023-10-02",
   "corporateActionHash": "sha256:e746c2ce86abac9f8cc08c76fbdae53b056e9f7140f928cdf12852e870a32cb1",
-  "priceDataHash": "sha256:4b35dc6b0a400b3a54f668be814f07265977dcf66ca7f1b2b094907cf8aa199b",
+  "priceDataHash": "sha256:cd1d13b2b5afdd5723afc328458d01141c35490997305c7ba59de7d9192ea832",
   "lastFullValidationAt": "2026-12-02T22:47:13Z",
-  "updatedAt": "2026-12-02T22:47:13Z"
+  "updatedAt": "2026-12-04T22:39:14Z"
 }

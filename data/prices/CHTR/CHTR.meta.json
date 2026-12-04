@@ -2,14 +2,14 @@
   "ticker": "CHTR",
   "source": "yahoo",
   "firstDate": "2010-01-05",
-  "lastDate": "2026-12-01",
-  "records": 4253,
+  "lastDate": "2026-12-03",
+  "records": 4255,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:43d17303b9e4a3bd2a7c28bafc717b3db8a0ae3c798986d87710718eb51f93a8",
+  "priceDataHash": "sha256:2014cbad52ed71c541bceec895e385832a1185780684859b5773540804392539",
   "lastFullValidationAt": "2026-12-02T22:59:51Z",
-  "updatedAt": "2026-12-02T22:59:51Z"
+  "updatedAt": "2026-12-04T22:45:36Z"
 }

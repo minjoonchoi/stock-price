@@ -2,14 +2,14 @@
   "ticker": "APP",
   "source": "yahoo",
   "firstDate": "2021-04-15",
-  "lastDate": "2026-12-01",
-  "records": 1415,
+  "lastDate": "2026-12-03",
+  "records": 1417,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:e4c5ab882c35a0d4ab098520550e96b1f3a1c40f53aae572cd4423cdd8b12b02",
+  "priceDataHash": "sha256:d1d11f0aa56e5b0af0e7cf0c26bf5c28f60a066acc15c22b7042b0d78b72b6a2",
   "lastFullValidationAt": "2026-12-02T22:46:25Z",
-  "updatedAt": "2026-12-02T22:46:25Z"
+  "updatedAt": "2026-12-04T22:38:50Z"
 }

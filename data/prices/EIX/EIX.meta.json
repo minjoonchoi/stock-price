@@ -2,14 +2,14 @@
   "ticker": "EIX",
   "source": "yahoo",
   "firstDate": "1973-05-03",
-  "lastDate": "2026-12-01",
-  "records": 13393,
+  "lastDate": "2026-12-03",
+  "records": 13395,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-07",
   "lastSplitDate": "1993-06-22",
   "corporateActionHash": "sha256:12f3a5c7f7404061ed9f34b0a7c3fa01847fdc56e0b5cc546b325cae5b862e58",
-  "priceDataHash": "sha256:2d1a5b90be4d601993080c17e9e37082cbc863ed327adf3f4e9d49d28e9aef8f",
+  "priceDataHash": "sha256:2e0bed004cf45bb5c2a4ebb65e623656d7d4e2dc012d4f4c9af01e5654d290d3",
   "lastFullValidationAt": "2026-12-02T23:11:05Z",
-  "updatedAt": "2026-12-02T23:11:05Z"
+  "updatedAt": "2026-12-04T22:51:16Z"
 }

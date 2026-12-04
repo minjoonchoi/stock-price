@@ -2,14 +2,14 @@
   "ticker": "CTAS",
   "source": "yahoo",
   "firstDate": "1983-08-19",
-  "lastDate": "2026-12-01",
-  "records": 10742,
+  "lastDate": "2026-12-03",
+  "records": 10744,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "2024-09-12",
   "corporateActionHash": "sha256:6cf68fdd9b82d649b952a54c6bb07fb295ad4feda2f8f8ff4a37d7ded106b3f4",
-  "priceDataHash": "sha256:e2621dbc61912bf768196ba379596d2566243b8d3ce7c4b4743a89891622bb75",
+  "priceDataHash": "sha256:17dad1e8280a7a81408bee09197695c3700d35b85ac9397e9db9ad40bc3baa37",
   "lastFullValidationAt": "2026-12-02T23:04:37Z",
-  "updatedAt": "2026-12-02T23:04:37Z"
+  "updatedAt": "2026-12-04T22:48:00Z"
 }

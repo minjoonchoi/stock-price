@@ -2,14 +2,14 @@
   "ticker": "BLK",
   "source": "yahoo",
   "firstDate": "1999-10-01",
-  "lastDate": "2026-12-01",
-  "records": 6802,
+  "lastDate": "2026-12-03",
+  "records": 6804,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-08",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:8b6d1f41d5d395a9f495516fa81a1692aa2b57cdeee01daa0b4cf752fb7c5895",
-  "priceDataHash": "sha256:80b265b91ac268a7be72b681b003e0f22262c2b210e2439070aefc5f56e68f76",
+  "priceDataHash": "sha256:f219ff27d9430c447438d88984a2c54302f66bc629bd6fac9f00e89b71b86951",
   "lastFullValidationAt": "2026-12-02T22:53:27Z",
-  "updatedAt": "2026-12-02T22:53:27Z"
+  "updatedAt": "2026-12-04T22:42:24Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "DASH",
   "source": "yahoo",
   "firstDate": "2020-12-09",
-  "lastDate": "2026-12-01",
-  "records": 1501,
+  "lastDate": "2026-12-03",
+  "records": 1503,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:55f5b93c8572803b7af96a8b76c2ac3398f71f78b5ee87a5f509d40582a9de74",
+  "priceDataHash": "sha256:fee3d45e88b373eea17baea0588b778ef0d17da654f9a0552d526636750b59b2",
   "lastFullValidationAt": "2026-12-02T23:06:33Z",
-  "updatedAt": "2026-12-02T23:06:33Z"
+  "updatedAt": "2026-12-04T22:48:58Z"
 }

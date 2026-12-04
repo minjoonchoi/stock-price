@@ -2,14 +2,14 @@
   "ticker": "ARHS",
   "source": "yahoo",
   "firstDate": "2021-11-04",
-  "lastDate": "2026-12-01",
-  "records": 1273,
+  "lastDate": "2026-12-03",
+  "records": 1275,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-03-18",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:3dd6dec31aa9bc0768018df17fa63ef72aeb08defb1ae749e73179e351476eda",
-  "priceDataHash": "sha256:1101f662cccb22d6880dd6df27cc5a062e85aa063606d46d7a27bbca195f4e7a",
+  "priceDataHash": "sha256:1f37682fa0bdf326e0580cf0d96f5050c50c8c647fdf938f258643a534e29423",
   "lastFullValidationAt": "2026-12-02T22:47:05Z",
-  "updatedAt": "2026-12-02T22:47:05Z"
+  "updatedAt": "2026-12-04T22:39:10Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "CHYM",
   "source": "yahoo",
   "firstDate": "2025-06-12",
-  "lastDate": "2026-12-01",
-  "records": 370,
+  "lastDate": "2026-12-03",
+  "records": 372,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:36a329169bf1d279e28662db0e0c56dfe2f5d3056eee18343541483e2169d09c",
+  "priceDataHash": "sha256:e4c4bbb7239e59669084490d4d7627374a3412a0fa8466f1a2c772c842bb9c94",
   "lastFullValidationAt": "2026-12-02T22:59:59Z",
-  "updatedAt": "2026-12-02T22:59:59Z"
+  "updatedAt": "2026-12-04T22:45:40Z"
 }

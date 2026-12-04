@@ -2,14 +2,14 @@
   "ticker": "AXON",
   "source": "yahoo",
   "firstDate": "2001-06-19",
-  "lastDate": "2026-12-01",
-  "records": 6401,
+  "lastDate": "2026-12-03",
+  "records": 6403,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2004-11-30",
   "lastSplitDate": "2004-11-30",
   "corporateActionHash": "sha256:d6aa2b05385d37654838fcaddf938d1d77dd71f06b27df6f9786961401432c29",
-  "priceDataHash": "sha256:70688cbe25a069f2b74e37719b3cc034be0b4231534a84b5b70202d76850c8e8",
+  "priceDataHash": "sha256:5c9118010c497d00b2dd41acd249229bb726d12d95878a6fd15267eaecb36508",
   "lastFullValidationAt": "2026-12-02T22:49:45Z",
-  "updatedAt": "2026-12-02T22:49:45Z"
+  "updatedAt": "2026-12-04T22:40:30Z"
 }

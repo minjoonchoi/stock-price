@@ -2,14 +2,14 @@
   "ticker": "DGII",
   "source": "yahoo",
   "firstDate": "1989-10-06",
-  "lastDate": "2026-12-01",
-  "records": 9356,
+  "lastDate": "2026-12-03",
+  "records": 9358,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "1992-04-01",
   "lastSplitDate": "1992-04-01",
   "corporateActionHash": "sha256:4ffbb7e5be92c175292186081c0b5b2c5c52ffdaf846f3d561dcfae55e825178",
-  "priceDataHash": "sha256:265d53db706c47205223b77a6cada3f93c4c80abbe740594a36b309bbce232d8",
+  "priceDataHash": "sha256:8eff13a3f8218d18c63af74cc5216cfdcc6288a44076d3b53a5170b0298b3ccc",
   "lastFullValidationAt": "2026-12-02T23:07:25Z",
-  "updatedAt": "2026-12-02T23:07:25Z"
+  "updatedAt": "2026-12-04T22:49:24Z"
 }

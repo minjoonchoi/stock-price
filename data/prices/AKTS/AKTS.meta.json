@@ -2,14 +2,14 @@
   "ticker": "AKTS",
   "source": "yahoo",
   "firstDate": "2026-01-09",
-  "lastDate": "2026-12-01",
-  "records": 225,
+  "lastDate": "2026-12-03",
+  "records": 227,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:e23f39a8023261283955d1679d5262c166cfba17c693c7b5b75f51e64bab5116",
+  "priceDataHash": "sha256:edc5c4549b61c5bdf61981a3bd0c9c5adbbf509bc5056fac503fc4383f9402ed",
   "lastFullValidationAt": "2026-12-02T22:43:03Z",
-  "updatedAt": "2026-12-02T22:43:03Z"
+  "updatedAt": "2026-12-04T22:37:06Z"
 }

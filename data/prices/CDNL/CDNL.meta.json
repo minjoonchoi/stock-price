@@ -2,14 +2,14 @@
   "ticker": "CDNL",
   "source": "yahoo",
   "firstDate": "2025-12-10",
-  "lastDate": "2026-12-01",
-  "records": 245,
+  "lastDate": "2026-12-03",
+  "records": 247,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:602754d35cf9c4207e43ebedb5a98a81c7426bd49ac89461203fc1cd4b218fd4",
+  "priceDataHash": "sha256:c7867c2c2973b8862dfd6f32acec13bb65725c96045e3837c1282bc3f2a0f6e9",
   "lastFullValidationAt": "2026-12-02T22:58:11Z",
-  "updatedAt": "2026-12-02T22:58:11Z"
+  "updatedAt": "2026-12-04T22:44:46Z"
 }

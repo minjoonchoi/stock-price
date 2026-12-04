@@ -2,14 +2,14 @@
   "ticker": "BTU",
   "source": "yahoo",
   "firstDate": "2017-04-03",
-  "lastDate": "2026-12-01",
-  "records": 2429,
+  "lastDate": "2026-12-03",
+  "records": 2431,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-19",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:3bcea213cba3aa2345fbc35a331ac5b4e440a04243b78506fdd45150f6b1ecd9",
-  "priceDataHash": "sha256:a189e8f1d6f50f08c902c8a59dcfae4f8fb00cd5f6748be64fea42e181b7c1ae",
+  "priceDataHash": "sha256:93676ddb8021e3b9d8a262d452df69c12f1b2617d3fbb3e99dbadf4fc81fa008",
   "lastFullValidationAt": "2026-12-02T22:55:27Z",
-  "updatedAt": "2026-12-02T22:55:27Z"
+  "updatedAt": "2026-12-04T22:43:24Z"
 }

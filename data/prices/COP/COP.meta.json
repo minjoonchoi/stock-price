@@ -2,14 +2,14 @@
   "ticker": "COP",
   "source": "yahoo",
   "firstDate": "1981-12-31",
-  "lastDate": "2026-12-01",
-  "records": 11244,
+  "lastDate": "2026-12-03",
+  "records": 11246,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-16",
   "lastSplitDate": "2012-05-01",
   "corporateActionHash": "sha256:6e439820a251744914b8f19701e23529ab47c38cba707b4705fa962fe3e006f2",
-  "priceDataHash": "sha256:a99ad8a0a640e1ecfcf702937ea8dad0ce205a994324a1365c2d2e2cc886653c",
+  "priceDataHash": "sha256:c1dc66e2344b8d83ff82f4fa67024548fd8625cd075d2671123ba9577fac2f2a",
   "lastFullValidationAt": "2026-12-02T23:02:41Z",
-  "updatedAt": "2026-12-02T23:02:41Z"
+  "updatedAt": "2026-12-04T22:47:02Z"
 }

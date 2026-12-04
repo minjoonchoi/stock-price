@@ -2,14 +2,14 @@
   "ticker": "AMC",
   "source": "yahoo",
   "firstDate": "2013-12-18",
-  "lastDate": "2026-12-01",
-  "records": 3257,
+  "lastDate": "2026-12-03",
+  "records": 3259,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2023-08-24",
   "lastSplitDate": "2023-08-24",
   "corporateActionHash": "sha256:29efa88448760ee367847607c7bd47acdc018757d1e429ddd1804b2dc0d7021c",
-  "priceDataHash": "sha256:a8aedea22cec8d8d0b510d01f77f2d12557ad147cb398ee854cf0e60a42c006b",
+  "priceDataHash": "sha256:808204a09c866cd34ff43645c1fa08812cdae38b4dd2cd38aa9a3984b6503256",
   "lastFullValidationAt": "2026-12-02T22:44:29Z",
-  "updatedAt": "2026-12-02T22:44:29Z"
+  "updatedAt": "2026-12-04T22:37:50Z"
 }

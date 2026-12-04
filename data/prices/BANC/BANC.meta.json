@@ -2,14 +2,14 @@
   "ticker": "BANC",
   "source": "yahoo",
   "firstDate": "2002-08-23",
-  "lastDate": "2026-12-01",
-  "records": 5836,
+  "lastDate": "2026-12-03",
+  "records": 5838,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-15",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:42683abae0246c437f613de6d1e19127f1fbafe8fb896b938a0672bf2ddd4b82",
-  "priceDataHash": "sha256:143fdf990ec71bd59ca3f8d9ca2702b105037056b36885963745f80bfbac9440",
+  "priceDataHash": "sha256:6b1751173f84a5a57ae80ddbd5db5e81f3297a5732a872f8b8b4f6108c9121c6",
   "lastFullValidationAt": "2026-12-02T22:50:35Z",
-  "updatedAt": "2026-12-02T22:50:35Z"
+  "updatedAt": "2026-12-04T22:40:58Z"
 }

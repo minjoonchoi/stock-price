@@ -2,14 +2,14 @@
   "ticker": "ASTS",
   "source": "yahoo",
   "firstDate": "2019-11-01",
-  "lastDate": "2026-12-01",
-  "records": 1779,
+  "lastDate": "2026-12-03",
+  "records": 1781,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:eafc32f04a1fbe6f45ed33786283e045965f70bf261d30c3028e68c4dd876e43",
+  "priceDataHash": "sha256:bfca4557fff29efc1460928462927e2b8c02712223b7f897eef8662da1c01675",
   "lastFullValidationAt": "2026-12-02T22:48:05Z",
-  "updatedAt": "2026-12-02T22:48:05Z"
+  "updatedAt": "2026-12-04T22:39:40Z"
 }

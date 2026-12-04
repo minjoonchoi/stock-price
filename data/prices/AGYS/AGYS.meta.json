@@ -2,14 +2,14 @@
   "ticker": "AGYS",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-01",
-  "records": 11619,
+  "lastDate": "2026-12-03",
+  "records": 11621,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2009-07-16",
   "lastSplitDate": "1995-09-07",
   "corporateActionHash": "sha256:37cc836d244194e8ab945de6eb78a154ff47d4c5cab2c87d229aa356105cb815",
-  "priceDataHash": "sha256:fde96cbd72195838f088174dc58c9dd3d85f1010cca9ec9eb5f329c9b794099e",
+  "priceDataHash": "sha256:cf03a4b4c74bb5cbf584f3bcb25e8b5e3b0f189adada2cccb687991a93e946fe",
   "lastFullValidationAt": "2026-12-02T22:42:25Z",
-  "updatedAt": "2026-12-02T22:42:25Z"
+  "updatedAt": "2026-12-04T22:36:44Z"
 }

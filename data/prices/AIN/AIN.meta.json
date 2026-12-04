@@ -2,14 +2,14 @@
   "ticker": "AIN",
   "source": "yahoo",
   "firstDate": "1987-09-30",
-  "lastDate": "2026-12-01",
-  "records": 9746,
+  "lastDate": "2026-12-03",
+  "records": 9731,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-01",
   "lastSplitDate": "1999-12-08",
   "corporateActionHash": "sha256:a58eac2576c2fc1a02da64a9fff509a857ec77953683b160b40fa6953e4f07ee",
-  "priceDataHash": "sha256:4ae9835bf2e15bb6dd57eeea1dae7303b799967d7a6d27e575f74c2d10fa0083",
-  "lastFullValidationAt": "2026-11-27T09:45:30Z",
-  "updatedAt": "2026-12-02T22:42:35Z"
+  "priceDataHash": "sha256:9bd9fa67ff7e7e00df3d1923add35746231a2f89950ead5af4047d61fe156a1b",
+  "lastFullValidationAt": "2026-12-04T22:36:52Z",
+  "updatedAt": "2026-12-04T22:36:52Z"
 }

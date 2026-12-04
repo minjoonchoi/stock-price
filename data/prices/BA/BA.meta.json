@@ -2,14 +2,14 @@
   "ticker": "BA",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-01",
-  "records": 16166,
+  "lastDate": "2026-12-03",
+  "records": 16168,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2020-02-13",
   "lastSplitDate": "1997-06-09",
   "corporateActionHash": "sha256:c39615cb7243a0a46bae333270519596eb0c77985e8edfa2dd990db8de617a6b",
-  "priceDataHash": "sha256:3bbc7f1a5bdf6c5e86c2f66e39975882b6092191298f59b0410603e705f903fc",
+  "priceDataHash": "sha256:7d9031f428a74ac87f85fdca925c55441975c3dce5165fd27442405dc47c163f",
   "lastFullValidationAt": "2026-12-02T22:50:19Z",
-  "updatedAt": "2026-12-02T22:50:19Z"
+  "updatedAt": "2026-12-04T22:40:50Z"
 }

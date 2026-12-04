@@ -2,14 +2,14 @@
   "ticker": "BCPC",
   "source": "yahoo",
   "firstDate": "1986-06-03",
-  "lastDate": "2026-12-01",
-  "records": 10174,
+  "lastDate": "2026-12-03",
+  "records": 10176,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2025-12-23",
   "lastSplitDate": "2010-01-21",
   "corporateActionHash": "sha256:6371889b92615979152c039a62c200b60dea0624014da7cba756b7a8cef851d8",
-  "priceDataHash": "sha256:adc6329e64578712dd4263ae66a6d07a30d37edae8f98b0d65e308077d00758e",
+  "priceDataHash": "sha256:dcc206fb593992350763301b8745b10f2d957330f7b8a2371cfd7864dbc0b87f",
   "lastFullValidationAt": "2026-12-02T22:51:31Z",
-  "updatedAt": "2026-12-02T22:51:31Z"
+  "updatedAt": "2026-12-04T22:41:26Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "BRVE",
   "source": "yahoo",
   "firstDate": "2026-08-06",
-  "lastDate": "2026-12-01",
-  "records": 82,
+  "lastDate": "2026-12-03",
+  "records": 84,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:b7d6c8bb0b77c24a52f51ffa74c1e8b6d10dccb262708aa580a018ce84ae30d5",
+  "priceDataHash": "sha256:70aff43b3b8d17a7952e2c53d8962dbe81030c0a89945a7927adf9abeb134af8",
   "lastFullValidationAt": "2026-12-02T22:54:59Z",
-  "updatedAt": "2026-12-02T22:54:59Z"
+  "updatedAt": "2026-12-04T22:43:10Z"
 }

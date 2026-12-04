@@ -2,14 +2,14 @@
   "ticker": "ARW",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-01",
-  "records": 11773,
+  "lastDate": "2026-12-03",
+  "records": 11775,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "1997-10-16",
   "lastSplitDate": "1997-10-16",
   "corporateActionHash": "sha256:71c9ad818cf6767f869d5a83bc7f03a2c82828e89f8630a0955bed5f7ff05f50",
-  "priceDataHash": "sha256:995b37d20e6c3a5774fec4e9e9b5ecbdbd09cfa312de049add391a218f3118d6",
+  "priceDataHash": "sha256:7be10600de8b6967b9e09a11493faaf335fd17e0d4d68e267aa653673189e232",
   "lastFullValidationAt": "2026-12-02T22:47:29Z",
-  "updatedAt": "2026-12-02T22:47:29Z"
+  "updatedAt": "2026-12-04T22:39:22Z"
 }

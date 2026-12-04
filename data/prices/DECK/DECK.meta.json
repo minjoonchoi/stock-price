@@ -2,14 +2,14 @@
   "ticker": "DECK",
   "source": "yahoo",
   "firstDate": "1993-10-15",
-  "lastDate": "2026-12-01",
-  "records": 8338,
+  "lastDate": "2026-12-03",
+  "records": 8340,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2024-09-17",
   "lastSplitDate": "2024-09-17",
   "corporateActionHash": "sha256:440c383ee5f9f2094e8778fbc3292bf0f53b0af5a07c23b2aceda6322ee9feca",
-  "priceDataHash": "sha256:54d5dbe278f83e0d0433f256ab1aabc8b11c1608b66fa6100279197766b0ce10",
+  "priceDataHash": "sha256:ab4407812e74758ba46342b5a0bf740efb367b02c29730621c3387593c4ae2b8",
   "lastFullValidationAt": "2026-12-02T23:07:05Z",
-  "updatedAt": "2026-12-02T23:07:05Z"
+  "updatedAt": "2026-12-04T22:49:14Z"
 }

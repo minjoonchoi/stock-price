@@ -2,14 +2,14 @@
   "ticker": "ABM",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-01",
-  "records": 11574,
+  "lastDate": "2026-12-03",
+  "records": 11576,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-01",
   "lastSplitDate": "2002-05-07",
   "corporateActionHash": "sha256:523f2dbde107b12e1bbe77ce9d1d5dd9145d7a12e122f749365c812b0389deec",
-  "priceDataHash": "sha256:b352d82f59b626753d1a34d490e4eb15634930190896c71016e36881e17b339a",
+  "priceDataHash": "sha256:a56f65fc72844613a783ce779d2dcc103bab9137bee72ba436a13209cf3f53bf",
   "lastFullValidationAt": "2026-12-02T22:39:45Z",
-  "updatedAt": "2026-12-02T22:39:45Z"
+  "updatedAt": "2026-12-04T22:35:22Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "ATRC",
   "source": "yahoo",
   "firstDate": "2005-08-05",
-  "lastDate": "2026-12-01",
-  "records": 5364,
+  "lastDate": "2026-12-03",
+  "records": 5366,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:e90e8c515fd49784d11f3df164b5ba26b1d9a980c5fdb86a76b936be73b5e7cf",
+  "priceDataHash": "sha256:b1a5256abd7170daebc2f074840063c3d2f9ab965f1c60a75870871f4b5e65e8",
   "lastFullValidationAt": "2026-12-02T22:48:33Z",
-  "updatedAt": "2026-12-02T22:48:33Z"
+  "updatedAt": "2026-12-04T22:39:54Z"
 }

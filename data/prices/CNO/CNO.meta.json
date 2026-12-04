@@ -2,14 +2,14 @@
   "ticker": "CNO",
   "source": "yahoo",
   "firstDate": "2003-09-10",
-  "lastDate": "2026-12-01",
-  "records": 5837,
+  "lastDate": "2026-12-03",
+  "records": 5839,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-10",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:1f0df8370155fe77eb839d26fa2cf86a38976d353fa1f8d1c4ebedc0f6fe2c2e",
-  "priceDataHash": "sha256:356654f6a5b5b256dc4f830a70ea9e6a0a050d9f511096c135ee19623d7fc9a8",
+  "priceDataHash": "sha256:020e34c1c011162f30ada1f04e8bc844a9b5e0f68132add8c78e4cf70db43007",
   "lastFullValidationAt": "2026-12-02T23:01:25Z",
-  "updatedAt": "2026-12-02T23:01:25Z"
+  "updatedAt": "2026-12-04T22:46:24Z"
 }

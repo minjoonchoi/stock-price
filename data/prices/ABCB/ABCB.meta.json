@@ -2,14 +2,14 @@
   "ticker": "ABCB",
   "source": "yahoo",
   "firstDate": "1994-05-19",
-  "lastDate": "2026-12-01",
-  "records": 7999,
+  "lastDate": "2026-12-03",
+  "records": 8001,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-30",
   "lastSplitDate": "2010-06-28",
   "corporateActionHash": "sha256:50e7b5baf81f8487b41dd52414eab09713c03c71e8bb85a3eae4fb18d45828b1",
-  "priceDataHash": "sha256:434d185f9fd60aa09406bea6c86b820f7266d8d0d8aa723a797aecfd446f303f",
+  "priceDataHash": "sha256:a40e54e12214718660e38446bf66fed4af37b0f7792495aa3116b8acbb2611b0",
   "lastFullValidationAt": "2026-12-02T22:39:37Z",
-  "updatedAt": "2026-12-02T22:39:37Z"
+  "updatedAt": "2026-12-04T22:35:18Z"
 }

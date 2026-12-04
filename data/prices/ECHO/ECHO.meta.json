@@ -2,14 +2,14 @@
   "ticker": "ECHO",
   "source": "yahoo",
   "firstDate": "2008-01-02",
-  "lastDate": "2026-12-01",
-  "records": 4759,
+  "lastDate": "2026-12-03",
+  "records": 4761,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2019-09-11",
   "lastSplitDate": "2019-09-11",
   "corporateActionHash": "sha256:8a286ee2071936ab8999817abb3a244614b69052d45f9ad5c060cd593891945e",
-  "priceDataHash": "sha256:d72cbbeeac05f9b810a81b7ef355c4c599fbcee6121d11ca24c6391955196188",
+  "priceDataHash": "sha256:fe4c56368d4925be5e9ea3d08df4675264ac8393d1f41afecef0e5caf482decf",
   "lastFullValidationAt": "2026-12-02T23:10:29Z",
-  "updatedAt": "2026-12-02T23:10:29Z"
+  "updatedAt": "2026-12-04T22:50:58Z"
 }

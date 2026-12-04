@@ -2,14 +2,14 @@
   "ticker": "CALM",
   "source": "yahoo",
   "firstDate": "1996-12-12",
-  "lastDate": "2026-12-01",
-  "records": 7379,
+  "lastDate": "2026-12-03",
+  "records": 7381,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-04-29",
   "lastSplitDate": "2014-11-03",
   "corporateActionHash": "sha256:4857e593252f64bf5987cd73eef4d96a088bd0716ca2a9401f41730f6fb00be7",
-  "priceDataHash": "sha256:cc18043b70191ae1ac82b62b683c00eb2265550acac5e3671d1d5242e697342b",
+  "priceDataHash": "sha256:63b18ab25f8afe960f19718010074c320975a36356449b47100f73c3a3a27ead",
   "lastFullValidationAt": "2026-12-02T22:56:35Z",
-  "updatedAt": "2026-12-02T22:56:35Z"
+  "updatedAt": "2026-12-04T22:43:58Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "ECG",
   "source": "yahoo",
   "firstDate": "2024-10-28",
-  "lastDate": "2026-12-01",
-  "records": 525,
+  "lastDate": "2026-12-03",
+  "records": 527,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:25b0711b534eadbcbef1a92f545b09b987066c5430a64f8a9cbf0eeb822efddb",
+  "priceDataHash": "sha256:14421cf1a932c58c98c5461d3dbc697bec1f684567e6868d0fe2c34673e09361",
   "lastFullValidationAt": "2026-12-02T23:10:25Z",
-  "updatedAt": "2026-12-02T23:10:25Z"
+  "updatedAt": "2026-12-04T22:50:56Z"
 }

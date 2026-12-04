@@ -2,14 +2,14 @@
   "ticker": "BCC",
   "source": "yahoo",
   "firstDate": "2013-02-06",
-  "lastDate": "2026-12-01",
-  "records": 3474,
+  "lastDate": "2026-12-03",
+  "records": 3476,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:03f646d7881c39e53c8aef1e28319d538f626fd908ace0aee53667e0476d567a",
-  "priceDataHash": "sha256:ab3ae4970722adcaf8e329ebb08238ebcdfc59267e9a138f6f3d53f3ef68cba4",
+  "priceDataHash": "sha256:7fc26d7a25794de23cfefe2ce9b67ab052b74bde0ca3f231a12c39fd36b0e20a",
   "lastFullValidationAt": "2026-12-02T22:51:23Z",
-  "updatedAt": "2026-12-02T22:51:23Z"
+  "updatedAt": "2026-12-04T22:41:22Z"
 }

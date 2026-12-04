@@ -2,14 +2,14 @@
   "ticker": "BANR",
   "source": "yahoo",
   "firstDate": "1995-11-01",
-  "lastDate": "2026-12-01",
-  "records": 7757,
+  "lastDate": "2026-12-03",
+  "records": 7759,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-05",
   "lastSplitDate": "2011-06-01",
   "corporateActionHash": "sha256:fe83603b5ed3a4b34b3b0dab14f74286b9bbdd93a997cbbc6a21c49254c22088",
-  "priceDataHash": "sha256:7b35b738ff8f656a9ed93e826e305bbbb709c8798f1259606e232cf3bcb30495",
+  "priceDataHash": "sha256:eb75cccc63489debc8d3207574297536cf7cbd9df26e8cdf72545ab4d065a2d9",
   "lastFullValidationAt": "2026-12-02T22:50:47Z",
-  "updatedAt": "2026-12-02T22:50:47Z"
+  "updatedAt": "2026-12-04T22:41:04Z"
 }

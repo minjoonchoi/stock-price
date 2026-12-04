@@ -2,14 +2,14 @@
   "ticker": "AMD",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-01",
-  "records": 11773,
+  "lastDate": "2026-12-03",
+  "records": 11775,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2000-08-22",
   "lastSplitDate": "2000-08-22",
   "corporateActionHash": "sha256:de6e59a89f614cde425f067359ef74235812e7e653bd2f8ade26b2681616238d",
-  "priceDataHash": "sha256:aa8e06dfc87cc95bb0cd9c5d41cb6fe4e6bcefa297118bfcad3f19c679bbdca4",
+  "priceDataHash": "sha256:e1453f79dddc32e46baed4fdb59c400d4dd43be69ce9737fa78a4a28748577bf",
   "lastFullValidationAt": "2026-12-02T22:44:33Z",
-  "updatedAt": "2026-12-02T22:44:33Z"
+  "updatedAt": "2026-12-04T22:37:52Z"
 }

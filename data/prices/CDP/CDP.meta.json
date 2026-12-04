@@ -2,14 +2,14 @@
   "ticker": "CDP",
   "source": "yahoo",
   "firstDate": "1991-12-31",
-  "lastDate": "2026-12-01",
-  "records": 8674,
+  "lastDate": "2026-12-03",
+  "records": 8676,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-30",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:9d91218f21c987e4dad96a5f035bbb7eb364928016956d58e5297adccdfb09ef",
-  "priceDataHash": "sha256:8e1d02b8d30ae0b58bace233aaceb9e7c699b86b073d6d8eb21a40bd04f02e31",
+  "priceDataHash": "sha256:1e127d49ca0d59f7cadbe31ddb4b4514c49b08cd556fbfeb1394b87e4a49d673",
   "lastFullValidationAt": "2026-12-02T22:58:19Z",
-  "updatedAt": "2026-12-02T22:58:19Z"
+  "updatedAt": "2026-12-04T22:44:50Z"
 }

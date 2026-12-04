@@ -2,14 +2,14 @@
   "ticker": "AVY",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-01",
-  "records": 13490,
+  "lastDate": "2026-12-03",
+  "records": 13492,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-02",
+  "lastCorporateActionDate": "2026-12-02",
   "lastSplitDate": "1996-12-23",
-  "corporateActionHash": "sha256:858ebad2991162752ed0762ef1eeb496816affd7038780d4c26c40d8a312dd10",
-  "priceDataHash": "sha256:747c50cdbe6b917a5ead513430ed24a57ced580b0a901710786b38a8b7e630a7",
+  "corporateActionHash": "sha256:cbac0a02fdb36746734b77b9e5a28bff8bf61e750a088ce95a7ade9136524732",
+  "priceDataHash": "sha256:2d648d30d8f1271602bd20e4192e154ceb0d05e025a4ffa5829de34902416cbb",
   "lastFullValidationAt": "2026-12-02T22:49:21Z",
-  "updatedAt": "2026-12-02T22:49:21Z"
+  "updatedAt": "2026-12-04T22:40:18Z"
 }

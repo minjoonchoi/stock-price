@@ -2,14 +2,14 @@
   "ticker": "CAH",
   "source": "yahoo",
   "firstDate": "1983-08-04",
-  "lastDate": "2026-12-01",
-  "records": 10898,
+  "lastDate": "2026-12-03",
+  "records": 10900,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-01",
   "lastSplitDate": "2001-04-23",
   "corporateActionHash": "sha256:6e2cba7b5635338d595afea5c985124385fbb1781e4adadc4829d79ed2264a69",
-  "priceDataHash": "sha256:4b42c3632eda651e2d710fb5b211ae114b9883ef882e72f2f10a5b108c2b88be",
+  "priceDataHash": "sha256:fab18567e6492850a955d3107c3df48039c2db722dc23731bbd68e73c394984d",
   "lastFullValidationAt": "2026-12-02T22:56:23Z",
-  "updatedAt": "2026-12-02T22:56:23Z"
+  "updatedAt": "2026-12-04T22:43:52Z"
 }

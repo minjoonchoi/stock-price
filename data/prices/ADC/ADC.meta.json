@@ -2,14 +2,14 @@
   "ticker": "ADC",
   "source": "yahoo",
   "firstDate": "1994-04-15",
-  "lastDate": "2026-12-01",
-  "records": 8122,
+  "lastDate": "2026-12-03",
+  "records": 8124,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:1c441165a541473aaa3cab9e18337b50bfe5583f36273bd7b8ab51e96ae7ce87",
-  "priceDataHash": "sha256:76d7c8886ea9a844793459fb1b7b95defae73de3a3f59eab496d77cf9c8503cb",
+  "priceDataHash": "sha256:2e9d723b64d7850c25b9e81ad073fe0840f1a94d3c7d7e2a50ebf21c8d18c032",
   "lastFullValidationAt": "2026-12-02T22:40:49Z",
-  "updatedAt": "2026-12-02T22:40:49Z"
+  "updatedAt": "2026-12-04T22:35:56Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "DORM",
   "source": "yahoo",
   "firstDate": "1991-03-12",
-  "lastDate": "2026-12-01",
-  "records": 8996,
+  "lastDate": "2026-12-03",
+  "records": 8998,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2012-12-13",
   "lastSplitDate": "2012-06-18",
   "corporateActionHash": "sha256:c309478429a3e801d8806b089a8bba3cba31ac817a1b076f5ac4cd93bcc04877",
-  "priceDataHash": "sha256:c555104d7805b96845c6c8bb82c94286e41d27278110ac21140ecbf9bb6bdf61",
+  "priceDataHash": "sha256:1da5ba465b966984abf3402302774f471aef29c2f0a9db47ca78ff02d865c0e9",
   "lastFullValidationAt": "2026-12-02T23:08:53Z",
-  "updatedAt": "2026-12-02T23:08:53Z"
+  "updatedAt": "2026-12-04T22:50:08Z"
 }

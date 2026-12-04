@@ -2,14 +2,14 @@
   "ticker": "ABBV",
   "source": "yahoo",
   "firstDate": "2013-01-02",
-  "lastDate": "2026-12-01",
-  "records": 3500,
+  "lastDate": "2026-12-03",
+  "records": 3502,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-15",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:33ddf6eb84701e91e0baf9d320dde860edd0541c875671a4eb8b9489ff8fbb69",
-  "priceDataHash": "sha256:36c08e3205a1eaf2b72d2c43ade7283bc182df16e783d7f7dc9d81b293ff7730",
+  "priceDataHash": "sha256:2d7d0ca5218d235177807bee7593f048f6668f07686a9f5c049097940cef3fa6",
   "lastFullValidationAt": "2026-12-02T22:39:33Z",
-  "updatedAt": "2026-12-02T22:39:33Z"
+  "updatedAt": "2026-12-04T22:35:16Z"
 }

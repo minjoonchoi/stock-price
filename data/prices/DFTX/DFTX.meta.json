@@ -2,14 +2,14 @@
   "ticker": "DFTX",
   "source": "yahoo",
   "firstDate": "2016-11-15",
-  "lastDate": "2026-12-01",
-  "records": 2524,
+  "lastDate": "2026-12-03",
+  "records": 2526,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2022-08-29",
   "lastSplitDate": "2022-08-29",
   "corporateActionHash": "sha256:049638c0a53785f627802bfb7891565c282fe7a82aad1c617d0194196b571f94",
-  "priceDataHash": "sha256:a33514cb8628951acf248a154e50b0f4a355de6ae3d4f7d842cfd9a522ae74f3",
+  "priceDataHash": "sha256:99182f887bfee37ae4912825db9b7860a4c61e42973ba6c0a35a808983094b71",
   "lastFullValidationAt": "2026-12-02T23:07:17Z",
-  "updatedAt": "2026-12-02T23:07:17Z"
+  "updatedAt": "2026-12-04T22:49:20Z"
 }
