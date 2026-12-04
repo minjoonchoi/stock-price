@@ -2,13 +2,13 @@
   "jobName": "collect-prices",
   "runId": "2026-12-02",
   "totalTargets": 1635,
-  "processedTargets": 1000,
-  "lastProcessedTicker": "NBTB",
-  "cursorIndex": 1000,
+  "processedTargets": 1500,
+  "lastProcessedTicker": "USAC",
+  "cursorIndex": 1500,
   "completed": false,
   "secTickerHash": "sha256:b0c296660098da607720e7f0206b1c822e78e6457f171283d0e6c88e127338d7",
   "universeHash": "sha256:805a172602904aee0f10966ed1b818369294c0c0500564ec32f452a9a6626501",
   "shardCount": 1,
   "startedAt": "2026-12-02T22:38:57Z",
-  "updatedAt": "2026-12-04T02:17:46Z"
+  "updatedAt": "2026-12-04T14:31:31Z"
 }

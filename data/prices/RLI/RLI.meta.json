@@ -2,14 +2,14 @@
   "ticker": "RLI",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-11-27",
-  "records": 11243,
+  "lastDate": "2026-12-03",
+  "records": 11547,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-08-31",
+  "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "2025-01-16",
-  "corporateActionHash": "sha256:bf690db89595cc3066d359802615c12df9a62986b5dbd0d97bbb286260069f18",
-  "priceDataHash": "sha256:f89c4a04918a420e089399ade84a02a886d70c77b5afe30fe8a6bb86cbd2df8c",
-  "lastFullValidationAt": "2026-11-21T22:28:56Z",
-  "updatedAt": "2026-11-28T09:06:54Z"
+  "corporateActionHash": "sha256:c54dd88f4c5faf0ddd7f87cf5cefa27bd68e58422c4f4a5bef71699c9f335c97",
+  "priceDataHash": "sha256:e1ce9dbc8e9eb74ad40864cb0bed5acf23ff5f2954744af6875bd3ca40053f9f",
+  "lastFullValidationAt": "2026-12-04T14:14:51Z",
+  "updatedAt": "2026-12-04T14:14:51Z"
 }

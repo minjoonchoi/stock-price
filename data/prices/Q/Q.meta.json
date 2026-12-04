@@ -2,14 +2,14 @@
   "ticker": "Q",
   "source": "yahoo",
   "firstDate": "2025-10-27",
-  "lastDate": "2026-11-27",
-  "records": 274,
+  "lastDate": "2026-12-03",
+  "records": 278,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-08-31",
+  "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:18ff8ae0f00732783be52173edbd21b6522d779399ae9ccf9af76473b5071d19",
-  "priceDataHash": "sha256:720d4542fffdf097961c2ec7c28362ef7f9c275d820d26d2d2642fceeb19d9e4",
-  "lastFullValidationAt": "2026-11-21T22:26:06Z",
-  "updatedAt": "2026-11-28T09:05:26Z"
+  "corporateActionHash": "sha256:2a4e39b8afbb2f2901fa3a306422b81a16bf6b5f8cafb94291fcde99c70d8483",
+  "priceDataHash": "sha256:a648f96f545b7c8aac7b169e0b495a82f27249fe6cd4ce8d2a251e10c3a62e73",
+  "lastFullValidationAt": "2026-12-04T14:11:55Z",
+  "updatedAt": "2026-12-04T14:11:55Z"
 }

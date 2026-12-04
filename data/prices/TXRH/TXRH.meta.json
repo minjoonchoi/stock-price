@@ -2,14 +2,14 @@
   "ticker": "TXRH",
   "source": "yahoo",
   "firstDate": "2004-10-05",
-  "lastDate": "2026-11-27",
-  "records": 5572,
+  "lastDate": "2026-12-03",
+  "records": 5575,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-01",
+  "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2005-09-26",
-  "corporateActionHash": "sha256:074ab0e54c77195b5df772a76bf7a923682cb60c879a9a2468fb6a4c54860552",
-  "priceDataHash": "sha256:05c72a7da0f3baf4b5c9228e0d2c56e60e6660eec71a7c6e5e517bca008dde5f",
-  "lastFullValidationAt": "2026-11-21T22:43:06Z",
-  "updatedAt": "2026-11-28T09:14:14Z"
+  "corporateActionHash": "sha256:1f98d7b81bc914f8c410741afe30f2d0361750116657b16eecaca4d017e71bdb",
+  "priceDataHash": "sha256:3273c4139d96e060fda7ca6c76a9e621e722026652de8d96d5b19185d3e096fa",
+  "lastFullValidationAt": "2026-12-04T14:29:31Z",
+  "updatedAt": "2026-12-04T14:29:31Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "NPO",
   "source": "yahoo",
   "firstDate": "2002-05-24",
-  "lastDate": "2026-11-27",
-  "records": 6165,
+  "lastDate": "2026-12-03",
+  "records": 6170,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-02",
+  "lastCorporateActionDate": "2026-12-02",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:581f8602a242d7404fdbc38d3ccd0553b6de78e98fa54eb61fc93480846f8b05",
-  "priceDataHash": "sha256:222fd662c656e5686fb37e09514cdd8b8cce3d6cebcc43adda6d12449a0ff042",
-  "lastFullValidationAt": "2026-11-26T09:31:23Z",
-  "updatedAt": "2026-11-28T08:59:48Z"
+  "corporateActionHash": "sha256:d20bddca68e23247a399b79655a585637abf9b43ca922f75fa155c4d5489b4b2",
+  "priceDataHash": "sha256:244aa9cc52cbf74fd440d187e1171ed541a02a0dea7dd4fbf2db8bcb096de6c1",
+  "lastFullValidationAt": "2026-12-04T14:00:39Z",
+  "updatedAt": "2026-12-04T14:00:39Z"
 }

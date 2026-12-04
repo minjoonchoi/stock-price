@@ -2,14 +2,14 @@
   "ticker": "SMA",
   "source": "yahoo",
   "firstDate": "2025-04-02",
-  "lastDate": "2026-11-27",
-  "records": 417,
+  "lastDate": "2026-12-03",
+  "records": 421,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-10-30",
+  "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:1299470a569cb450f9ac8d23dc460daf38467f0d5c6651d39639f229a44b248c",
-  "priceDataHash": "sha256:f4635653704decb1f2bbb077af4853e02990e1eb411dd1a49f272acc31dc0301",
-  "lastFullValidationAt": "2026-11-21T22:34:14Z",
-  "updatedAt": "2026-11-28T09:09:40Z"
+  "corporateActionHash": "sha256:3321b865df18374c5a105c1a50095b8acdac7b8cdb927f8d27383a0c40772f5e",
+  "priceDataHash": "sha256:10e1ab5576a90543299f82bee4a4e2a8be23d268b2f677a14403588300bf3017",
+  "lastFullValidationAt": "2026-12-04T14:20:23Z",
+  "updatedAt": "2026-12-04T14:20:23Z"
 }

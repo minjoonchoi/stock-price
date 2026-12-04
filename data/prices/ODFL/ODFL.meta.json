@@ -2,14 +2,14 @@
   "ticker": "ODFL",
   "source": "yahoo",
   "firstDate": "1991-10-24",
-  "lastDate": "2026-11-27",
-  "records": 8836,
+  "lastDate": "2026-12-03",
+  "records": 8840,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-02",
+  "lastCorporateActionDate": "2026-12-02",
   "lastSplitDate": "2024-03-28",
-  "corporateActionHash": "sha256:8d16c1401c2efaff3fcf68bda72bcb60edff37739e843ccecd0a6da94a98cd10",
-  "priceDataHash": "sha256:e90b814d2610af8c0be2d1e4c27bd455e2b1e8a7dacb83bde63b000679dc2a5a",
-  "lastFullValidationAt": "2026-11-21T22:17:18Z",
-  "updatedAt": "2026-11-28T09:00:58Z"
+  "corporateActionHash": "sha256:b65b6406da4be7a56bda294c6ece2d2edba6fcbb241230f9a5ba92bc8174ac2a",
+  "priceDataHash": "sha256:a48502e89bce636994dd8f3a19f2fa54dc80b45d50063588e88edccd7d3dda14",
+  "lastFullValidationAt": "2026-12-04T14:02:55Z",
+  "updatedAt": "2026-12-04T14:02:55Z"
 }

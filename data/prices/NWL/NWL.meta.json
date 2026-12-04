@@ -2,14 +2,14 @@
   "ticker": "NWL",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-11-27",
-  "records": 11665,
+  "lastDate": "2026-12-03",
+  "records": 11653,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-08-31",
+  "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "1994-09-02",
-  "corporateActionHash": "sha256:7dd04e1590147bcb0c9d4749fe21468ef3a0e05140800b59a2f8c6e5ec1235cd",
-  "priceDataHash": "sha256:ad7e73de86cf1b2e6a21ab9147e8a31be88251d26afc0b285c53c0e6bdd4061d",
-  "lastFullValidationAt": "2026-11-21T22:16:26Z",
-  "updatedAt": "2026-11-28T09:00:32Z"
+  "corporateActionHash": "sha256:9d61bc3fc76cb280f0b848cedd8689e068b48e5944b4a058d7990b2f73045493",
+  "priceDataHash": "sha256:58ae4e01257b5fb0dac09dae3b806d459006385d49861d5719251098e8b13ff7",
+  "lastFullValidationAt": "2026-12-04T14:02:03Z",
+  "updatedAt": "2026-12-04T14:02:03Z"
 }

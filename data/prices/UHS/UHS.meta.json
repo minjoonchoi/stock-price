@@ -2,14 +2,14 @@
   "ticker": "UHS",
   "source": "yahoo",
   "firstDate": "1981-07-09",
-  "lastDate": "2026-11-27",
-  "records": 11439,
+  "lastDate": "2026-12-03",
+  "records": 11443,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-01",
+  "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2009-12-16",
-  "corporateActionHash": "sha256:55f9a652a8e5289cc1ad046565a7a43f4774ce918a134fc3189944912a769715",
-  "priceDataHash": "sha256:1ed4f8faea41cc4519d7067b4c2a72a7ae5c6f0a5f4ed1f1ef347ae5984955d2",
-  "lastFullValidationAt": "2026-11-21T22:44:06Z",
-  "updatedAt": "2026-11-28T09:14:44Z"
+  "corporateActionHash": "sha256:acd3e123e58f1e8d4367485ef4bc7d1d3914b733cef72bf2631aad8945a9c9ad",
+  "priceDataHash": "sha256:01b59454d868206278f8b7ef60e6e3ac2096e55fe8b007ce88cf36a21da16786",
+  "lastFullValidationAt": "2026-12-04T14:30:31Z",
+  "updatedAt": "2026-12-04T14:30:31Z"
 }

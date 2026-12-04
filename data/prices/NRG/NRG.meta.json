@@ -1,15 +1,15 @@
 {
   "ticker": "NRG",
   "source": "yahoo",
-  "firstDate": "2003-12-03",
-  "lastDate": "2026-11-27",
-  "records": 5773,
+  "firstDate": "2003-12-02",
+  "lastDate": "2026-12-03",
+  "records": 5779,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-02",
   "lastSplitDate": "2007-06-01",
   "corporateActionHash": "sha256:0d74323a9f6a6d1bec9a9566a42b3d1efe3100e318bac15ddb91f6e02ec1a001",
-  "priceDataHash": "sha256:bbf20d17cf4d7f3a388cc19d9d26d03ec03f3ac1741a0ba089cd9b04ed180cef",
-  "lastFullValidationAt": "2026-11-26T09:31:27Z",
-  "updatedAt": "2026-11-28T08:59:50Z"
+  "priceDataHash": "sha256:177f5b0a38824d7f9ae5e9e310896456036940293f302b873239f55350a433c9",
+  "lastFullValidationAt": "2026-12-04T14:00:43Z",
+  "updatedAt": "2026-12-04T14:00:43Z"
 }

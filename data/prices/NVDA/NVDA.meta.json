@@ -2,14 +2,14 @@
   "ticker": "NVDA",
   "source": "yahoo",
   "firstDate": "1999-01-22",
-  "lastDate": "2026-11-27",
-  "records": 7006,
+  "lastDate": "2026-12-03",
+  "records": 7010,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-10",
+  "lastCorporateActionDate": "2026-12-02",
   "lastSplitDate": "2024-06-10",
-  "corporateActionHash": "sha256:5ab1cc2ba053768382bf091ba831ccdeee811e4802c0cf3ebd088eb3ed44c801",
-  "priceDataHash": "sha256:aae112216405c4e06f79010e1d5ec953b274fa16ee4670d69ca9f73a713123bb",
-  "lastFullValidationAt": "2026-11-21T22:16:02Z",
-  "updatedAt": "2026-11-28T09:00:20Z"
+  "corporateActionHash": "sha256:a5770a63bd4967eb814b2585e094ab0db5265e00afaaa63aaf9b6b426ea8493c",
+  "priceDataHash": "sha256:c8c3346c54211460ace8c13334b409669099792f2533d1204d2e4c386e64b2b3",
+  "lastFullValidationAt": "2026-12-04T14:01:43Z",
+  "updatedAt": "2026-12-04T14:01:43Z"
 }

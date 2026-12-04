@@ -1,15 +1,15 @@
 {
   "ticker": "NHC",
   "source": "yahoo",
-  "firstDate": "1987-01-02",
-  "lastDate": "2026-11-27",
-  "records": 9866,
+  "firstDate": "1987-01-05",
+  "lastDate": "2026-12-03",
+  "records": 9823,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-30",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e88055dd6589e0f220e3729429e15defa8b38d804bbd61da46a9aafed9e4f0d4",
-  "priceDataHash": "sha256:6c6802a04a9973ac12c30c9aef7c526aafc58e8a9f4ffc28f456d6b554ef05c8",
-  "lastFullValidationAt": "2026-11-21T22:14:34Z",
-  "updatedAt": "2026-11-28T08:59:08Z"
+  "priceDataHash": "sha256:dac68f2c1454b2950925c05fd766afbd6b945b4cb0476caf0ff23ca7e5047622",
+  "lastFullValidationAt": "2026-12-04T13:59:19Z",
+  "updatedAt": "2026-12-04T13:59:19Z"
 }
