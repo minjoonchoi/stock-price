@@ -2,14 +2,14 @@
   "ticker": "MKTX",
   "source": "yahoo",
   "firstDate": "2004-11-05",
-  "lastDate": "2026-12-02",
-  "records": 5552,
+  "lastDate": "2026-12-04",
+  "records": 5555,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-10",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:aff7565cac26fe996fd60c18734b6af2c8cfff0864dd45438243922af2e7099d",
-  "priceDataHash": "sha256:61c2da3f84dc885771609e269aeec042c11f193a01dd9ac37d0c4c18c36a0ace",
-  "lastFullValidationAt": "2026-11-27T20:26:18Z",
-  "updatedAt": "2026-12-04T02:15:40Z"
+  "priceDataHash": "sha256:84e0fd3ab8fc432a95dab6012e8b01ad925723614952e4cf560f861dda2101ad",
+  "lastFullValidationAt": "2026-12-05T09:29:06Z",
+  "updatedAt": "2026-12-05T09:29:06Z"
 }

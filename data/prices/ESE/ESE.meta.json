@@ -2,14 +2,14 @@
   "ticker": "ESE",
   "source": "yahoo",
   "firstDate": "1990-10-01",
-  "lastDate": "2026-12-02",
-  "records": 9071,
+  "lastDate": "2026-12-04",
+  "records": 9098,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-01",
   "lastSplitDate": "2005-09-26",
   "corporateActionHash": "sha256:6f03953ce66eddd43b8fdfe1c04df5f61704e0377902e6bcc1c66ff425144027",
-  "priceDataHash": "sha256:1a2521ad1723ad5a3d226f814288f0c993c399b8a79d826202989ca8923396d2",
-  "lastFullValidationAt": "2026-11-27T19:58:02Z",
-  "updatedAt": "2026-12-04T02:01:16Z"
+  "priceDataHash": "sha256:8e17183eb0d0f4228b4191af9b8b088dba4a44af1744d4438ea7915ae4f056f8",
+  "lastFullValidationAt": "2026-12-05T09:00:54Z",
+  "updatedAt": "2026-12-05T09:00:54Z"
 }

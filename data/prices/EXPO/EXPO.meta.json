@@ -2,14 +2,14 @@
   "ticker": "EXPO",
   "source": "yahoo",
   "firstDate": "1990-08-17",
-  "lastDate": "2026-12-02",
-  "records": 9108,
+  "lastDate": "2026-12-04",
+  "records": 9137,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-04",
+  "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2018-06-08",
-  "corporateActionHash": "sha256:f5f9ec10952ee399bf4ba2e3d9b3af43ff4dd42449ad30cc6b285302b85a33cc",
-  "priceDataHash": "sha256:e9a8915220e14ccfe25c5a822861232f001531206e4715d3e880eb2f48caeada",
-  "lastFullValidationAt": "2026-11-27T19:59:22Z",
-  "updatedAt": "2026-12-04T02:01:56Z"
+  "corporateActionHash": "sha256:434bc6a943d70f461593d06f0fe67796257e99c08a9b4ee3d5ccd43c6866dea3",
+  "priceDataHash": "sha256:96b06f1a0c1f7b8884454074cf3c63102fbd5e6ea1123bce750ed5a0fc9f15e9",
+  "lastFullValidationAt": "2026-12-05T09:02:15Z",
+  "updatedAt": "2026-12-05T09:02:15Z"
 }

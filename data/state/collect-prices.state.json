@@ -2,13 +2,13 @@
   "jobName": "collect-prices",
   "runId": "2026-12-04",
   "totalTargets": 1635,
-  "processedTargets": 500,
-  "lastProcessedTicker": "ENVA",
-  "cursorIndex": 500,
+  "processedTargets": 1000,
+  "lastProcessedTicker": "NBTB",
+  "cursorIndex": 1000,
   "completed": false,
   "secTickerHash": "sha256:302659a849578d4cfa791264367452eeb7e15a9f47ad09bdc207aa3fe066c990",
   "universeHash": "sha256:805a172602904aee0f10966ed1b818369294c0c0500564ec32f452a9a6626501",
   "shardCount": 1,
   "startedAt": "2026-12-04T22:34:57Z",
-  "updatedAt": "2026-12-04T22:51:44Z"
+  "updatedAt": "2026-12-05T09:32:54Z"
 }

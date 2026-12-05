@@ -2,14 +2,14 @@
   "ticker": "MLI",
   "source": "yahoo",
   "firstDate": "1991-02-25",
-  "lastDate": "2026-12-02",
-  "records": 9002,
+  "lastDate": "2026-12-04",
+  "records": 9008,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-04",
+  "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2026-07-01",
-  "corporateActionHash": "sha256:0d66d170af61ba7f6581f87252e18f298f58704cea2a3b66a3d4217b007e8ca2",
-  "priceDataHash": "sha256:b2404a0d157b774334393789831fa3ee30fbd44f067b44c39f9b634115d5ae63",
-  "lastFullValidationAt": "2026-11-27T20:26:22Z",
-  "updatedAt": "2026-12-04T02:15:42Z"
+  "corporateActionHash": "sha256:3fd504c7744c43b31cf0c35abc249d7e20ef0d991d59c817d9054637dcd21884",
+  "priceDataHash": "sha256:4f594cbde099c8ee951717e09c1a3963556e4b7847ec70e7e89bcf29262523d3",
+  "lastFullValidationAt": "2026-12-05T09:29:11Z",
+  "updatedAt": "2026-12-05T09:29:11Z"
 }

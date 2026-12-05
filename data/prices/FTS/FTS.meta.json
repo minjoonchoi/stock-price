@@ -2,14 +2,14 @@
   "ticker": "FTS",
   "source": "yahoo",
   "firstDate": "2010-01-05",
-  "lastDate": "2026-12-02",
-  "records": 4233,
+  "lastDate": "2026-12-04",
+  "records": 4211,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-17",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:874230d4cfb5ac81fd4f7ce0f824bb77fe0d1ed6fa7e6bf14f7e37fa547d923b",
-  "priceDataHash": "sha256:13dde0a22f480e240119ca4d9175f2fe94d50e5493211c255a36cac73a069337",
-  "lastFullValidationAt": "2026-11-27T20:03:56Z",
-  "updatedAt": "2026-12-04T02:04:16Z"
+  "priceDataHash": "sha256:a12b1b0c02fcbee198cd2970ae8b29208d1b52b15b7de0a4798cf0fd59ef82b0",
+  "lastFullValidationAt": "2026-12-05T09:06:48Z",
+  "updatedAt": "2026-12-05T09:06:48Z"
 }

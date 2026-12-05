@@ -2,14 +2,14 @@
   "ticker": "GLPI",
   "source": "yahoo",
   "firstDate": "2013-10-14",
-  "lastDate": "2026-12-02",
-  "records": 3302,
+  "lastDate": "2026-12-04",
+  "records": 3303,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-11",
+  "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:ebcaff5ebe53794e4a467b67498dfb20b146f981d0a728decd8e62d291c79bd7",
-  "priceDataHash": "sha256:f6f1e00e0a33204074d897720dc7099c83076c552b23a5913f241cd3254b169f",
-  "lastFullValidationAt": "2026-11-27T20:05:56Z",
-  "updatedAt": "2026-12-04T02:05:16Z"
+  "corporateActionHash": "sha256:f0057afe4541f4ff1608bd2a818585723dbd037f3f39d59dc3904adcacce7f64",
+  "priceDataHash": "sha256:c67c7c92e60a86fb9db5946aa58fa5c7c07501c469355bccb4c40b2ad86abf05",
+  "lastFullValidationAt": "2026-12-05T09:08:48Z",
+  "updatedAt": "2026-12-05T09:08:48Z"
 }

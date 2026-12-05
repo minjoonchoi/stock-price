@@ -2,14 +2,14 @@
   "ticker": "HOG",
   "source": "yahoo",
   "firstDate": "1986-07-08",
-  "lastDate": "2026-12-02",
-  "records": 10080,
+  "lastDate": "2026-12-04",
+  "records": 10073,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-15",
   "lastSplitDate": "2000-04-10",
   "corporateActionHash": "sha256:bbbf24eebcf02b2293a3ed985a9a468807af9d51e935cef2aea802c6db27cf25",
-  "priceDataHash": "sha256:4fd9baa9f3a257dc90113fbc7180aff7a74dc7c69386863d18976d539bf0f126",
-  "lastFullValidationAt": "2026-11-27T20:10:10Z",
-  "updatedAt": "2026-12-04T02:07:26Z"
+  "priceDataHash": "sha256:8dcbc0474e0cd9b3bcb62762e2e78be5b925be440ff0693b0473f87a00f00f15",
+  "lastFullValidationAt": "2026-12-05T09:13:03Z",
+  "updatedAt": "2026-12-05T09:13:03Z"
 }

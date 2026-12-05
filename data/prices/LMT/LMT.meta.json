@@ -2,14 +2,14 @@
   "ticker": "LMT",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-02",
-  "records": 16123,
+  "lastDate": "2026-12-04",
+  "records": 16167,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "1999-01-04",
   "corporateActionHash": "sha256:71f51da5c0119b252f74b87132c581fb5e225ec1fa443ce3ca945951aa9cf9b4",
-  "priceDataHash": "sha256:1909e396cbe326ba86711fbcadf1621eed67f10f9e5d89c3cb21d77c58932128",
-  "lastFullValidationAt": "2026-11-27T20:21:18Z",
-  "updatedAt": "2026-12-04T02:13:04Z"
+  "priceDataHash": "sha256:2c411a2c3760d788d759f4f8e576d55c60123c4f59c257d4e35dd82823b21b3a",
+  "lastFullValidationAt": "2026-12-05T09:24:07Z",
+  "updatedAt": "2026-12-05T09:24:07Z"
 }

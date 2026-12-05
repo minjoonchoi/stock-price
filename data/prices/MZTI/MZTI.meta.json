@@ -2,14 +2,14 @@
   "ticker": "MZTI",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-02",
-  "records": 11664,
+  "lastDate": "2026-12-04",
+  "records": 11727,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-08",
+  "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "1998-01-28",
-  "corporateActionHash": "sha256:6299ee148b525e95b777d0eca930236c33d5d35635efc343ff576e0f2f2c17bc",
-  "priceDataHash": "sha256:2eaec2cb798091a60dc16cdc9996b03737708ffb7d32e35567c0d1136f480d73",
-  "lastFullValidationAt": "2026-11-27T20:29:54Z",
-  "updatedAt": "2026-12-04T02:17:34Z"
+  "corporateActionHash": "sha256:ada678c9198d6df602685f6c727daf7c5bb6c15007586473e63efb11dcc663d4",
+  "priceDataHash": "sha256:567c5475f57cb526ed98eb6e225554402fc7ce3da895aee22215f9ec0b30fc2f",
+  "lastFullValidationAt": "2026-12-05T09:32:43Z",
+  "updatedAt": "2026-12-05T09:32:43Z"
 }

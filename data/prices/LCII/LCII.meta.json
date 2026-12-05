@@ -1,15 +1,15 @@
 {
   "ticker": "LCII",
   "source": "yahoo",
-  "firstDate": "1985-05-29",
-  "lastDate": "2026-12-02",
-  "records": 10145,
+  "firstDate": "1985-06-04",
+  "lastDate": "2026-12-04",
+  "records": 10054,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-27",
   "lastSplitDate": "2005-09-08",
   "corporateActionHash": "sha256:219206137cc660d59c6fef705e58ef2a0c0a591b8d7008c5cb33a3e0ea4b9b94",
-  "priceDataHash": "sha256:27bea62e6907449a5f1ad82da9025bc8ae0843a0358cfa90058cbf1e3d6eb65b",
-  "lastFullValidationAt": "2026-11-27T20:19:26Z",
-  "updatedAt": "2026-12-04T02:12:08Z"
+  "priceDataHash": "sha256:920c19c993ecbb6bc75a9ea16c68e84ff3f62c356a7264708b0ef22d5c317c1c",
+  "lastFullValidationAt": "2026-12-05T09:22:15Z",
+  "updatedAt": "2026-12-05T09:22:15Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "IVT",
   "source": "yahoo",
   "firstDate": "2014-02-27",
-  "lastDate": "2026-12-02",
-  "records": 3211,
+  "lastDate": "2026-12-04",
+  "records": 3175,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-30",
   "lastSplitDate": "2021-08-06",
   "corporateActionHash": "sha256:75057cea9717230e73068173c0a8f217489acfd40ef2de04de20697d0e1f7d38",
-  "priceDataHash": "sha256:46ddb76dd4fcd0512ad7090748a51c43064cfa134cbe7fa2177fcae1294f6375",
-  "lastFullValidationAt": "2026-11-27T20:16:00Z",
-  "updatedAt": "2026-12-04T02:10:22Z"
+  "priceDataHash": "sha256:e6da1b3c351d29317a85678245b53f34853e0b51db4fb9dae5c0fdf6ce467669",
+  "lastFullValidationAt": "2026-12-05T09:18:48Z",
+  "updatedAt": "2026-12-05T09:18:48Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "KR",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-02",
-  "records": 16140,
+  "lastDate": "2026-12-04",
+  "records": 16111,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-16",
   "lastSplitDate": "2015-07-14",
   "corporateActionHash": "sha256:6ccf989fbe5ef28014695214910cab94d2049f17702e85664c1dadd135e94bd7",
-  "priceDataHash": "sha256:a80f27b12f1b7685fcdec1eed2eda9d639e47bcb1c9908ed4d8a61ec0597ad10",
-  "lastFullValidationAt": "2026-11-27T20:18:26Z",
-  "updatedAt": "2026-12-04T02:11:38Z"
+  "priceDataHash": "sha256:b626de481fc9bfd7a8ff85f360853e60ed3e407d1f1d99982c9043a181603ec1",
+  "lastFullValidationAt": "2026-12-05T09:21:15Z",
+  "updatedAt": "2026-12-05T09:21:15Z"
 }

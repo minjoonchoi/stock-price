@@ -2,14 +2,14 @@
   "ticker": "HAWK",
   "source": "yahoo",
   "firstDate": "2026-05-07",
-  "lastDate": "2026-12-02",
-  "records": 145,
+  "lastDate": "2026-12-04",
+  "records": 147,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:3d841abf5cf116ebb444a0e26a7a3d4849147b6b6f15ee9225c7c766530f0fd6",
-  "lastFullValidationAt": "2026-11-27T20:08:38Z",
-  "updatedAt": "2026-12-04T02:06:40Z"
+  "priceDataHash": "sha256:df4d3c1233b1492a532b9fdc893810246c3e3fd3092166c638b22146b9d90125",
+  "lastFullValidationAt": "2026-12-05T09:11:30Z",
+  "updatedAt": "2026-12-05T09:11:30Z"
 }

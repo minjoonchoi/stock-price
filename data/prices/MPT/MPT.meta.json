@@ -2,14 +2,14 @@
   "ticker": "MPT",
   "source": "yahoo",
   "firstDate": "2005-07-08",
-  "lastDate": "2026-12-02",
-  "records": 5361,
+  "lastDate": "2026-12-04",
+  "records": 5363,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-10",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:4e393f60fc49bd4cbc8f679e94b8682f1509b7bb986ddf81bc93b9ebaa5e6d38",
-  "priceDataHash": "sha256:b525389aec73b64b85e148bb4781c4bd87def38f90d33e33f9c8eb80f7ecb01e",
+  "priceDataHash": "sha256:5bad6c02bbb930f9784b7860442c6fcb8a45934b65b55095426f1ef3c89c30e4",
   "lastFullValidationAt": "2026-12-04T02:16:18Z",
-  "updatedAt": "2026-12-04T02:16:18Z"
+  "updatedAt": "2026-12-05T09:30:16Z"
 }

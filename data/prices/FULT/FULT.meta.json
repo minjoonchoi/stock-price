@@ -1,15 +1,15 @@
 {
   "ticker": "FULT",
   "source": "yahoo",
-  "firstDate": "1985-09-03",
-  "lastDate": "2026-12-02",
-  "records": 10083,
+  "firstDate": "1985-09-06",
+  "lastDate": "2026-12-04",
+  "records": 9998,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-01",
   "lastSplitDate": "2006-05-17",
   "corporateActionHash": "sha256:6748abc7153aff973457794a4e65d0be5aea331a5aec64190f4c0c5c43e4abeb",
-  "priceDataHash": "sha256:998f8484dcae2d6bafbd12fe40d6137b5cf3eb7f2e0633c96cad6ae71cd43d72",
-  "lastFullValidationAt": "2026-11-27T20:04:08Z",
-  "updatedAt": "2026-12-04T02:04:22Z"
+  "priceDataHash": "sha256:6e2f50ba1417aa0ff483d256cf5b38bbcc22772a386eacf4852b8612705ed29f",
+  "lastFullValidationAt": "2026-12-05T09:07:01Z",
+  "updatedAt": "2026-12-05T09:07:01Z"
 }

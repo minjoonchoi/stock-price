@@ -2,14 +2,14 @@
   "ticker": "ITT",
   "source": "yahoo",
   "firstDate": "1995-12-15",
-  "lastDate": "2026-12-02",
-  "records": 7776,
+  "lastDate": "2026-12-04",
+  "records": 7783,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-08",
+  "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2011-11-01",
-  "corporateActionHash": "sha256:2eea272ea2870252029fa5507377cfea696c39c28c6f946e7cbe9c774c0c6375",
-  "priceDataHash": "sha256:115d2e773eee8d484d992a9979e11e129d4a8c489f7cad9c4f66e7a9c5910ef7",
-  "lastFullValidationAt": "2026-11-27T20:15:56Z",
-  "updatedAt": "2026-12-04T02:10:20Z"
+  "corporateActionHash": "sha256:75faa59b68bc0337c3d3a3138d9b3acd3990b37fdfdbcc29c45348a181a3b60b",
+  "priceDataHash": "sha256:b577210da25ec9bbf86277a69d70064526067bd39b50c91063966b83de7085ee",
+  "lastFullValidationAt": "2026-12-05T09:18:45Z",
+  "updatedAt": "2026-12-05T09:18:45Z"
 }

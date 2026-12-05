@@ -2,14 +2,14 @@
   "ticker": "ICE",
   "source": "yahoo",
   "firstDate": "2005-11-16",
-  "lastDate": "2026-12-02",
-  "records": 5293,
+  "lastDate": "2026-12-04",
+  "records": 5295,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-16",
   "lastSplitDate": "2016-11-04",
   "corporateActionHash": "sha256:75c4d74b5587315786d9db4a78b9080056cedfb108999305eb638e31d5f41dbb",
-  "priceDataHash": "sha256:f0f9d731b1ec72172756f7057f6771b85c8355e26743566de4f9ed64775ffdff",
-  "lastFullValidationAt": "2026-11-27T20:12:42Z",
-  "updatedAt": "2026-12-04T02:08:42Z"
+  "priceDataHash": "sha256:5e3e905f6e92e1e8ad0264ec685de8a3e346f752e5939513465a42b95485730a",
+  "lastFullValidationAt": "2026-12-05T09:15:34Z",
+  "updatedAt": "2026-12-05T09:15:34Z"
 }

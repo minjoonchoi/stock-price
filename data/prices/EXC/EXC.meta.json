@@ -2,14 +2,14 @@
   "ticker": "EXC",
   "source": "yahoo",
   "firstDate": "1973-05-02",
-  "lastDate": "2026-12-02",
-  "records": 13352,
+  "lastDate": "2026-12-04",
+  "records": 13399,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-04",
+  "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2022-02-02",
-  "corporateActionHash": "sha256:0ccd4a86e6fc55ae49d79a24f735b3a90dab1a348c9f1911b50d16821d5dea40",
-  "priceDataHash": "sha256:2fc805644f8ca4fb1b23efff95550cb4708e7ae138ce5786bf7c54fd167de39a",
-  "lastFullValidationAt": "2026-11-27T19:58:54Z",
-  "updatedAt": "2026-12-04T02:01:42Z"
+  "corporateActionHash": "sha256:dcd695fe6de464ae55349f59448bb886233be41ed895b289c692bd8214bdd125",
+  "priceDataHash": "sha256:85a567039b892c0d5f04227d749d850bf470c40fe46f37968dadac81521626b9",
+  "lastFullValidationAt": "2026-12-05T09:01:47Z",
+  "updatedAt": "2026-12-05T09:01:47Z"
 }
