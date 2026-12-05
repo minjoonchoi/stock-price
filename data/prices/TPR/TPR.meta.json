@@ -2,14 +2,14 @@
   "ticker": "TPR",
   "source": "yahoo",
   "firstDate": "2000-10-06",
-  "lastDate": "2026-12-03",
-  "records": 6567,
+  "lastDate": "2026-12-04",
+  "records": 6568,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-04",
+  "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2005-04-05",
-  "corporateActionHash": "sha256:849603dccb0972ea2e1177eeb504b5302c4f9db594a1f03a85e407bdea05b03f",
-  "priceDataHash": "sha256:357121ef41490fa5603280ccbc3956247517cbd9d0c546681d299c0f1c168e05",
+  "corporateActionHash": "sha256:b5c05dfd5254a1be60d2c97c42a9d9ccfbd68a75aa60e5e89dd3cf4c8bd1098f",
+  "priceDataHash": "sha256:a7e47ef93a598930f68843725a42c8a652d0aa51d94123510d98248a3078b403",
   "lastFullValidationAt": "2026-12-04T14:27:35Z",
-  "updatedAt": "2026-12-04T14:27:35Z"
+  "updatedAt": "2026-12-05T18:20:27Z"
 }

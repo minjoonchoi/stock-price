@@ -2,14 +2,14 @@
   "ticker": "PEP",
   "source": "yahoo",
   "firstDate": "1972-06-01",
-  "lastDate": "2026-12-03",
-  "records": 13624,
+  "lastDate": "2026-12-04",
+  "records": 13625,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-04",
+  "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "1996-05-29",
-  "corporateActionHash": "sha256:691f3a8123826bcf449994ddb843f1f4ed99ba7a6beab04fa7c05a1f1d36c66c",
-  "priceDataHash": "sha256:193514ec1f58e8d4987da3cb964b6450e71e739e4623d0da953164353ab0c2f1",
+  "corporateActionHash": "sha256:5456e9f243c2618ceb2e006091aaa096aff5c6189eb27c0f2e81b7fa7950fc5b",
+  "priceDataHash": "sha256:4a5a8b8c6a84ad305a5541cbb2f3369dd8e7bba01ea914cf7d238eac230dcbf2",
   "lastFullValidationAt": "2026-12-04T14:07:19Z",
-  "updatedAt": "2026-12-04T14:07:19Z"
+  "updatedAt": "2026-12-05T18:10:19Z"
 }

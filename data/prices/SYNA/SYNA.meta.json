@@ -2,14 +2,14 @@
   "ticker": "SYNA",
   "source": "yahoo",
   "firstDate": "2002-01-29",
-  "lastDate": "2026-12-03",
-  "records": 6253,
+  "lastDate": "2026-12-04",
+  "records": 6254,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2008-09-02",
   "lastSplitDate": "2008-09-02",
   "corporateActionHash": "sha256:5f00f4329aa0a7eb670a8cb1dcd52aad08ec372849ca7672ec77edcb5f5a9bbf",
-  "priceDataHash": "sha256:d55bab0f0bf26aab242a966fe5b0ce4d8edc17894b5b730455c12738390221f6",
+  "priceDataHash": "sha256:bad22cf36525edf1c85bbf0088a6382ec7ec23505024745cb813eb4864d51d10",
   "lastFullValidationAt": "2026-12-04T14:24:43Z",
-  "updatedAt": "2026-12-04T14:24:43Z"
+  "updatedAt": "2026-12-05T18:19:01Z"
 }

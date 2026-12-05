@@ -2,14 +2,14 @@
   "ticker": "NOW",
   "source": "yahoo",
   "firstDate": "2012-06-29",
-  "lastDate": "2026-12-03",
-  "records": 3628,
+  "lastDate": "2026-12-04",
+  "records": 3629,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2025-12-18",
   "lastSplitDate": "2025-12-18",
   "corporateActionHash": "sha256:a5afdb8dca9020fa9f4dae53cb17ca59b0e712b38b791327e8b2b6f81dc4e2a2",
-  "priceDataHash": "sha256:61372914a4ade1f050a079ec676319fbdda5178cf6461536042da6dbde40fb0b",
+  "priceDataHash": "sha256:bb83f78689f020103c58d780f4a1472c4bd68c895ed381855e3bd25caf05e3f7",
   "lastFullValidationAt": "2026-12-04T14:00:31Z",
-  "updatedAt": "2026-12-04T14:00:31Z"
+  "updatedAt": "2026-12-05T18:06:55Z"
 }

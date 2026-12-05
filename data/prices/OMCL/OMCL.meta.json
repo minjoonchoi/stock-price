@@ -2,14 +2,14 @@
   "ticker": "OMCL",
   "source": "yahoo",
   "firstDate": "2001-08-09",
-  "lastDate": "2026-12-03",
-  "records": 6367,
+  "lastDate": "2026-12-04",
+  "records": 6368,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:443f545a4c2f3f15ac8dbb6563213b0ba75b0cb3a84ada2166facb15f2caa371",
+  "priceDataHash": "sha256:285bc9478bb91b076f9741af451ac843bef3e7bcb8786d6b72085cea3c924eef",
   "lastFullValidationAt": "2026-12-04T14:03:43Z",
-  "updatedAt": "2026-12-04T14:03:43Z"
+  "updatedAt": "2026-12-05T18:08:31Z"
 }

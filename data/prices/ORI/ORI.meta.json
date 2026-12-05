@@ -2,14 +2,14 @@
   "ticker": "ORI",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-03",
-  "records": 11670,
+  "lastDate": "2026-12-04",
+  "records": 11671,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-04",
+  "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2006-01-03",
-  "corporateActionHash": "sha256:0f0bdcd2b3fc751d81219637c2929f8d20d3650a843e53e80d40c141c4cbc468",
-  "priceDataHash": "sha256:0d2a8d6d05fac42e8ca8a16fa852e815b6f824336d322f835ff54ec56446749f",
+  "corporateActionHash": "sha256:633fcc88521588585048b54e0cbbc823290af0471812c1be476a40e2327fe64d",
+  "priceDataHash": "sha256:a0bf44de2eceebd6c3ee0c83d9bf6a0d41d24d53781bb27b4bd3ef6cb0ba2282",
   "lastFullValidationAt": "2026-12-04T14:04:23Z",
-  "updatedAt": "2026-12-04T14:04:23Z"
+  "updatedAt": "2026-12-05T18:08:51Z"
 }

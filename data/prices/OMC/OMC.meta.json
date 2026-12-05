@@ -2,14 +2,14 @@
   "ticker": "OMC",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-03",
-  "records": 11702,
+  "lastDate": "2026-12-04",
+  "records": 11703,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-18",
   "lastSplitDate": "2007-06-26",
   "corporateActionHash": "sha256:59fbfc5300e14b40c6cb0f3e2979aa728128c348ec050f43835edd468ba9cd65",
-  "priceDataHash": "sha256:d36f19977f6f693ec0812a051ccfdf36e476ebdbf1d85995f9adf814252469bc",
+  "priceDataHash": "sha256:240682c1385bdfcb0fadff58842de5a6488ef673db08d9db80ef3c35e1d28ec4",
   "lastFullValidationAt": "2026-12-04T14:03:39Z",
-  "updatedAt": "2026-12-04T14:03:39Z"
+  "updatedAt": "2026-12-05T18:08:29Z"
 }

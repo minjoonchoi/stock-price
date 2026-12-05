@@ -2,14 +2,14 @@
   "ticker": "TTD",
   "source": "yahoo",
   "firstDate": "2016-09-21",
-  "lastDate": "2026-12-03",
-  "records": 2565,
+  "lastDate": "2026-12-04",
+  "records": 2566,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2021-06-17",
   "lastSplitDate": "2021-06-17",
   "corporateActionHash": "sha256:fb0763addad1cc7c29852d8c9cfbbb09c21cb0ce2c8ec34d4c72f1b470daf32d",
-  "priceDataHash": "sha256:6fea728b069c0d737cf73ddb90adb0ab8bd1b07bf761d3108f42ce86c18b848f",
+  "priceDataHash": "sha256:17e61cd15c44557b6939f07a29257139b551e54238576da01bea842eecc4f8ad",
   "lastFullValidationAt": "2026-12-04T14:28:47Z",
-  "updatedAt": "2026-12-04T14:28:47Z"
+  "updatedAt": "2026-12-05T18:21:03Z"
 }

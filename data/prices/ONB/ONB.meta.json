@@ -2,14 +2,14 @@
   "ticker": "ONB",
   "source": "yahoo",
   "firstDate": "1984-06-20",
-  "lastDate": "2026-12-03",
-  "records": 10135,
+  "lastDate": "2026-12-04",
+  "records": 10136,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-04",
+  "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2005-01-03",
-  "corporateActionHash": "sha256:39dd7aadd9cd6df61e35e106c633c02c4a81afe93e2620de552ad77f3bed4c2f",
-  "priceDataHash": "sha256:d832d3ad7d601bb7a64e9da59d556ff816cb042f003bc04fae0f3688d2057226",
+  "corporateActionHash": "sha256:b10b561aaa74b9a2fb4d44a8a5921571854234c842f9492b960321715722f087",
+  "priceDataHash": "sha256:cc0ce998fc6b26d0c054867ce84904e67eabd27c948254db856fa04fcb4b2546",
   "lastFullValidationAt": "2026-12-04T14:03:55Z",
-  "updatedAt": "2026-12-04T14:03:55Z"
+  "updatedAt": "2026-12-05T18:08:37Z"
 }

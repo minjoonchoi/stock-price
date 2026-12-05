@@ -2,14 +2,14 @@
   "ticker": "OMF",
   "source": "yahoo",
   "firstDate": "2013-10-16",
-  "lastDate": "2026-12-03",
-  "records": 3302,
+  "lastDate": "2026-12-04",
+  "records": 3303,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-09",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:8b8c6a7237057f7315ffd1e89a3acaaec8bdbd059d87028384c7803854121bfb",
-  "priceDataHash": "sha256:9b24b32554887937d54c7da421cdf8e68ed47937eaa5c62ee1f42a2a3358b9c6",
+  "priceDataHash": "sha256:33b9c4814b32559f0679b216f6b81682cdbeebe70469ff6c5e5e4f7bd7e6e564",
   "lastFullValidationAt": "2026-12-04T14:03:47Z",
-  "updatedAt": "2026-12-04T14:03:47Z"
+  "updatedAt": "2026-12-05T18:08:33Z"
 }
