@@ -1,14 +1,14 @@
 {
   "jobName": "update-universe",
-  "runId": "2026-12-01",
+  "runId": "2026-12-07",
   "minMarketCap": 300000000,
-  "totalTickers": 10358,
+  "totalTickers": 10341,
   "processedTickers": 1000,
-  "lastProcessedTicker": "BANX",
+  "lastProcessedTicker": "BANR",
   "cursorIndex": 1000,
   "completed": false,
-  "secTickerHash": "sha256:36713ef2149ce43ec9e4325299932e015701cda3dcd2c7eb5812d7a91e1ba73d",
+  "secTickerHash": "sha256:302659a849578d4cfa791264367452eeb7e15a9f47ad09bdc207aa3fe066c990",
   "shardCount": 1,
-  "startedAt": "2026-12-01T00:07:50Z",
-  "updatedAt": "2026-12-01T01:47:50Z"
+  "startedAt": "2026-12-07T09:46:52Z",
+  "updatedAt": "2026-12-07T11:26:52Z"
 }
