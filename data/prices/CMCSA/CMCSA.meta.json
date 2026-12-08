@@ -2,14 +2,14 @@
   "ticker": "CMCSA",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-03",
-  "records": 11574,
+  "lastDate": "2026-12-07",
+  "records": 11576,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-07",
   "lastSplitDate": "2026-01-05",
   "corporateActionHash": "sha256:4105bd3eeb16dc1e8df3a2af23f92e437fa0473e723e32fa790dd4c85777a555",
-  "priceDataHash": "sha256:dca557c1a60870219cb300e1639ddcfe299f0d1538d116c93ee68b56ca5c932b",
+  "priceDataHash": "sha256:92a4db513c3df8df4c5d435c997176f3e34c334ee80bb736bb2ce5efd17a92c6",
   "lastFullValidationAt": "2026-12-02T23:00:53Z",
-  "updatedAt": "2026-12-04T22:46:08Z"
+  "updatedAt": "2026-12-08T12:05:33Z"
 }

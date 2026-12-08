@@ -2,14 +2,14 @@
   "ticker": "ELV",
   "source": "yahoo",
   "firstDate": "2001-10-30",
-  "lastDate": "2026-12-03",
-  "records": 6311,
+  "lastDate": "2026-12-07",
+  "records": 6313,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-10",
+  "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2005-06-01",
-  "corporateActionHash": "sha256:20a9a56668e475c35d9613d14872f4d13a12c229f85fc7cde7fb712c24768d2e",
-  "priceDataHash": "sha256:13a32675905c88e35ae081a9640f46da7b56e03971b4c7242820d232986aa537",
+  "corporateActionHash": "sha256:aeb9042805675756fd56b3865e8f5054adfe8b688b0ad5005314499340f7a41d",
+  "priceDataHash": "sha256:23b7161134d1aea4010f12c87c2229bbb5e18f1b0516f5a4c1b22115f2a7aa88",
   "lastFullValidationAt": "2026-12-02T23:11:25Z",
-  "updatedAt": "2026-12-04T22:51:26Z"
+  "updatedAt": "2026-12-08T12:10:51Z"
 }

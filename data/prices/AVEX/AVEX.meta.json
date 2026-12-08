@@ -1,6 +1,15 @@
 {
-  "lastDate": "2026-07-02",
-  "records": 53,
-  "updatedAt": "2026-07-04T17:03:31Z",
-  "source": "yahoo"
+  "ticker": "AVEX",
+  "source": "yahoo",
+  "firstDate": "2026-04-17",
+  "lastDate": "2026-12-07",
+  "records": 162,
+  "backfillCompleted": true,
+  "adjustedSeriesValidated": true,
+  "lastCorporateActionDate": "",
+  "lastSplitDate": "",
+  "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "priceDataHash": "sha256:6e59ffc98266d5f0f8dcfff280efcb1e64cd61737790b3475a68b042d67efe0b",
+  "lastFullValidationAt": "2026-12-08T11:59:33Z",
+  "updatedAt": "2026-12-08T11:59:33Z"
 }

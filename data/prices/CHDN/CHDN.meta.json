@@ -2,14 +2,14 @@
   "ticker": "CHDN",
   "source": "yahoo",
   "firstDate": "1993-03-30",
-  "lastDate": "2026-12-03",
-  "records": 8444,
+  "lastDate": "2026-12-07",
+  "records": 8446,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2025-12-05",
+  "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2023-05-22",
-  "corporateActionHash": "sha256:6cfb861251d5ed421fd0654ae6050cb53ea5106a44a3a4d684e808ef65c8b1bc",
-  "priceDataHash": "sha256:89a0dd8a064e516742d8d3ef5671f747996aa0888c763d001dd49f9b82cfa6e7",
+  "corporateActionHash": "sha256:fe58794fafa3f381130475d76977d4a4091ce740f7cddea7f48b3bcf8baad9dc",
+  "priceDataHash": "sha256:3d8c0bb3bf0bdc9f8cf3d00b9e9d79219c381fa90e0b67264238d41b821e3afb",
   "lastFullValidationAt": "2026-12-02T22:59:27Z",
-  "updatedAt": "2026-12-04T22:45:24Z"
+  "updatedAt": "2026-12-08T12:04:49Z"
 }

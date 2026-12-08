@@ -2,14 +2,14 @@
   "ticker": "CCK",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-03",
-  "records": 11743,
+  "lastDate": "2026-12-07",
+  "records": 11745,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-05",
   "lastSplitDate": "1992-06-01",
   "corporateActionHash": "sha256:20287a3ce12f5e2a25b1ba5bfd55c93268b302956028afc9df0c95050d72c625",
-  "priceDataHash": "sha256:b6b3d91172d09bd5997e1e01e2f7bf0148221817135c88877498739bd62f7c18",
+  "priceDataHash": "sha256:5ffc33d89f596d6d1432976505dfcf78ceba2cce96fde9cb39dde4964aca2de4",
   "lastFullValidationAt": "2026-12-02T22:57:51Z",
-  "updatedAt": "2026-12-04T22:44:36Z"
+  "updatedAt": "2026-12-08T12:04:01Z"
 }

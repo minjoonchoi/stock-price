@@ -2,14 +2,14 @@
   "ticker": "DAL",
   "source": "yahoo",
   "firstDate": "2007-05-03",
-  "lastDate": "2026-12-03",
-  "records": 4929,
+  "lastDate": "2026-12-07",
+  "records": 4931,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-15",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:41edd9601f163e74878c2fcb87669f2db01306eeaee8e8b06ed09b3a1c3cbd36",
-  "priceDataHash": "sha256:311ac9565d2cdcf6d0b2275c396c908a9f40318addf15634eec672af3f72539f",
+  "priceDataHash": "sha256:2dbd8e5fc49a12b6e9e9ce50e47adaa50dc2d0d52b095a3bf781eb9464d8bd54",
   "lastFullValidationAt": "2026-12-02T23:06:21Z",
-  "updatedAt": "2026-12-04T22:48:52Z"
+  "updatedAt": "2026-12-08T12:08:17Z"
 }

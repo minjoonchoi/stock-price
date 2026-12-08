@@ -2,14 +2,14 @@
   "ticker": "BILL",
   "source": "yahoo",
   "firstDate": "2019-12-12",
-  "lastDate": "2026-12-03",
-  "records": 1753,
+  "lastDate": "2026-12-07",
+  "records": 1755,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:e6f88084b4546e87a04737be0eeedf2f2ba88e16d2a0317d30899891c4cb5dbb",
+  "priceDataHash": "sha256:5d168da398b47c6dccf7661dbc81dd38991279628231579a93a181d74ea3065c",
   "lastFullValidationAt": "2026-12-02T22:52:43Z",
-  "updatedAt": "2026-12-04T22:42:02Z"
+  "updatedAt": "2026-12-08T12:01:27Z"
 }

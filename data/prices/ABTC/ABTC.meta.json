@@ -2,14 +2,14 @@
   "ticker": "ABTC",
   "source": "yahoo",
   "firstDate": "2018-02-26",
-  "lastDate": "2026-12-03",
-  "records": 2206,
+  "lastDate": "2026-12-07",
+  "records": 2208,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-07-06",
   "lastSplitDate": "2026-07-06",
   "corporateActionHash": "sha256:c82b1cf00d632649027cb59d62d12394c6d6f630a237e790731d3a5c67558f01",
-  "priceDataHash": "sha256:3e068f46371f34ab1ef1878b666ba0d54285aae5577f1ecac6b7cf1200c2f368",
+  "priceDataHash": "sha256:bca92eea8a1cf33548693a749cbc4e41654027e9b6603414a573bdc1b2ef30ae",
   "lastFullValidationAt": "2026-12-02T22:39:59Z",
-  "updatedAt": "2026-12-04T22:35:30Z"
+  "updatedAt": "2026-12-08T11:54:55Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "CUZ",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-03",
-  "records": 11530,
+  "lastDate": "2026-12-07",
+  "records": 11532,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-05",
   "lastSplitDate": "2019-06-17",
   "corporateActionHash": "sha256:20b6571493e87a8af73ccfe9154136d43e629ba78a9a98dd73b7cb817e2c06e0",
-  "priceDataHash": "sha256:dc28a1d43e0d1cc30e4dd941572ea6cb92982132306bc8b8a5b38e6638c148f2",
+  "priceDataHash": "sha256:615b50158c12b0bd7fc76366a6bdf809add50f43eadc16cfabd05d9eb1588185",
   "lastFullValidationAt": "2026-12-02T23:05:09Z",
-  "updatedAt": "2026-12-04T22:48:16Z"
+  "updatedAt": "2026-12-08T12:07:41Z"
 }

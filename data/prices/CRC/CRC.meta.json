@@ -2,14 +2,14 @@
   "ticker": "CRC",
   "source": "yahoo",
   "firstDate": "2020-10-28",
-  "lastDate": "2026-12-03",
-  "records": 1532,
+  "lastDate": "2026-12-07",
+  "records": 1534,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-04",
+  "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:7b4c758bf88cca1ebb78abde6e4e8b1b6222d1b371de4454f9353bcee74faba8",
-  "priceDataHash": "sha256:a18911d02529eac64404eef5ea38180795ae7155214fc050495732a9624c4549",
+  "corporateActionHash": "sha256:7aa128bf5c2e503f240905e661f6f71d4d2301874c3647f96bcf032d2a23a0c8",
+  "priceDataHash": "sha256:462a4c8376f9065c7c2daf7779f454cc2335ed506f44e1f7fd51b093505ab733",
   "lastFullValidationAt": "2026-12-02T23:03:29Z",
-  "updatedAt": "2026-12-04T22:47:26Z"
+  "updatedAt": "2026-12-08T12:06:51Z"
 }

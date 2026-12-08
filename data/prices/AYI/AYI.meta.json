@@ -2,14 +2,14 @@
   "ticker": "AYI",
   "source": "yahoo",
   "firstDate": "2001-12-03",
-  "lastDate": "2026-12-03",
-  "records": 6286,
+  "lastDate": "2026-12-07",
+  "records": 6288,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-16",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e1648b608972178b5b350d66c132d7ea493686f3656b63d4d3798c0efcad0a52",
-  "priceDataHash": "sha256:dcbb0baf6b6dcd22f301b2b25dda989ae8e4183542cd2cda8401e5e3f625d366",
+  "priceDataHash": "sha256:e0a1d6fb7f4ee508d10fda692518659127a13969aab65419f11fe05e6ea52dcf",
   "lastFullValidationAt": "2026-12-02T22:50:05Z",
-  "updatedAt": "2026-12-04T22:40:40Z"
+  "updatedAt": "2026-12-08T12:00:07Z"
 }

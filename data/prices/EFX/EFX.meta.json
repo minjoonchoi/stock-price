@@ -2,14 +2,14 @@
   "ticker": "EFX",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-03",
-  "records": 11692,
+  "lastDate": "2026-12-07",
+  "records": 11694,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-25",
   "lastSplitDate": "1995-12-18",
   "corporateActionHash": "sha256:9a71786704ba78030c20c31ff00ac78ecc379cae29fe90c5d5b910ba03cdcb34",
-  "priceDataHash": "sha256:9931effa855f1bae53f439da21351c5b8fac2205ec541da2d0d229f7acea0fee",
+  "priceDataHash": "sha256:bc787b9c25af4c978136485a83fbc16ccf1bb2e416394bde219d34ba55104161",
   "lastFullValidationAt": "2026-12-02T23:10:53Z",
-  "updatedAt": "2026-12-04T22:51:10Z"
+  "updatedAt": "2026-12-08T12:10:35Z"
 }

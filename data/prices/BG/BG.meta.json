@@ -2,14 +2,14 @@
   "ticker": "BG",
   "source": "yahoo",
   "firstDate": "2001-08-02",
-  "lastDate": "2026-12-03",
-  "records": 6355,
+  "lastDate": "2026-12-07",
+  "records": 6357,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-17",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:0a1200d4d185d3eba7779e553422af9e7a2fd8de5bae883d440a3d57cc3c5b1b",
-  "priceDataHash": "sha256:79974f5cc1396c749b13357b2693bbd8b59ad1d493a41af6cb55476db826dc02",
+  "priceDataHash": "sha256:56eefc7ea8e5995da3bea161bc5821c837880b8f5a4f8faf8bf3f786b9ac01d1",
   "lastFullValidationAt": "2026-12-02T22:52:23Z",
-  "updatedAt": "2026-12-04T22:41:52Z"
+  "updatedAt": "2026-12-08T12:01:17Z"
 }

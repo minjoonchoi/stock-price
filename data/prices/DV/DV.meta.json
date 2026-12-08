@@ -1,15 +1,15 @@
 {
   "ticker": "DV",
   "source": "yahoo",
-  "firstDate": "2021-04-21",
-  "lastDate": "2026-11-25",
-  "records": 1408,
+  "firstDate": "2026-11-27",
+  "lastDate": "2026-11-27",
+  "records": 1,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:5419ab27a59f4329c44d49a63aad90941517d59e2cc980b3ab591f1f169fc6b2",
-  "lastFullValidationAt": "2026-11-24T21:43:08Z",
-  "updatedAt": "2026-11-27T09:59:12Z"
+  "priceDataHash": "sha256:b146761c73e932c30f2abe9eb4d533e1dc73926233a3605bd486e120b809c41b",
+  "lastFullValidationAt": "2026-12-08T12:09:59Z",
+  "updatedAt": "2026-12-08T12:09:59Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "CNP",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-03",
-  "records": 16101,
+  "lastDate": "2026-12-07",
+  "records": 16103,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-19",
   "lastSplitDate": "2002-10-01",
   "corporateActionHash": "sha256:b7b9c9d0528725b9430fb1101976002057d13dc85cb1fd1d00efcb28d8188e56",
-  "priceDataHash": "sha256:6457c4db0936934135397775d6c4e42d115ade45417d93e7f82a646f06b27bf6",
+  "priceDataHash": "sha256:79ba3d662fada20ad88756c6b7577b4f60d52fbcf2ce060f3835cfc9c35495af",
   "lastFullValidationAt": "2026-12-02T23:01:29Z",
-  "updatedAt": "2026-12-04T22:46:26Z"
+  "updatedAt": "2026-12-08T12:05:51Z"
 }

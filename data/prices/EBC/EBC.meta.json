@@ -2,14 +2,14 @@
   "ticker": "EBC",
   "source": "yahoo",
   "firstDate": "2020-10-15",
-  "lastDate": "2026-12-03",
-  "records": 1541,
+  "lastDate": "2026-12-07",
+  "records": 1543,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-08",
+  "lastCorporateActionDate": "2026-12-07",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:e38f4f94c97444187fbdec0e27b750297e9259302ce11c3ff584affe3d91e7c6",
-  "priceDataHash": "sha256:f48e6213d9b0e8dbc1828e3ae34562fe9ca6c92f7207c00987b0ef36ee96178a",
+  "corporateActionHash": "sha256:3f5dc727b9c39b297d033de8e8cd616c9eb3c03b0f02f04c22486216781abeb7",
+  "priceDataHash": "sha256:84b15959bebffc9a37874c16b70de0d7ebaa48ec0d8dbde4bbd4088f49c2845c",
   "lastFullValidationAt": "2026-12-02T23:10:21Z",
-  "updatedAt": "2026-12-04T22:50:54Z"
+  "updatedAt": "2026-12-08T12:10:19Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "BRCC",
   "source": "yahoo",
   "firstDate": "2022-02-10",
-  "lastDate": "2026-12-03",
-  "records": 1208,
+  "lastDate": "2026-12-07",
+  "records": 1210,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-08-24",
   "lastSplitDate": "2026-08-24",
   "corporateActionHash": "sha256:bc84a396f62d96b2c8207ed41cb52ee67b32f8723fd6bf15efe420e5915d73e8",
-  "priceDataHash": "sha256:1a45f7c0ab9417554ecee024001d6a92a1f288cf00ebaf0561aeae840a9b69e3",
+  "priceDataHash": "sha256:a831d218b5ba136d57a64e4be9fb97a69ec351ed2151509ddd8292074d655ee1",
   "lastFullValidationAt": "2026-12-02T22:54:39Z",
-  "updatedAt": "2026-12-04T22:43:00Z"
+  "updatedAt": "2026-12-08T12:02:25Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "CHRW",
   "source": "yahoo",
   "firstDate": "1997-10-16",
-  "lastDate": "2026-12-03",
-  "records": 7309,
+  "lastDate": "2026-12-07",
+  "records": 7311,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-04",
+  "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2005-10-17",
-  "corporateActionHash": "sha256:2ab85bb9b551ed52f01183da6d4d810a9a4a1c41ef1093d2c70926d912b15e3f",
-  "priceDataHash": "sha256:8419c284e116529dc84717b367df49319e1213ef6c10b5ff57bd9ad54eb3d18a",
+  "corporateActionHash": "sha256:6f1c80a045295c1ca1635e8c0141c13d10586f56c7608e2931140eeb79726640",
+  "priceDataHash": "sha256:1adab1029632fc3ffe40be82210b5ef8301d47a3fafcc10bffe9b3d5d41ca4e9",
   "lastFullValidationAt": "2026-12-02T22:59:47Z",
-  "updatedAt": "2026-12-04T22:45:34Z"
+  "updatedAt": "2026-12-08T12:04:59Z"
 }

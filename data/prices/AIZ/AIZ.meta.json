@@ -2,14 +2,14 @@
   "ticker": "AIZ",
   "source": "yahoo",
   "firstDate": "2004-02-05",
-  "lastDate": "2026-12-03",
-  "records": 5741,
+  "lastDate": "2026-12-07",
+  "records": 5743,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-08-31",
+  "lastCorporateActionDate": "2026-12-07",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:c9865cc3dc9c977164218ab59e6b1306fa48f061a355b57b471f94d6d67026de",
-  "priceDataHash": "sha256:2c94ead63afc7848572bad38143db681ea7df7a96542156132bb4db3f2ecbee6",
+  "corporateActionHash": "sha256:dac7eb7dbfc1f12e3c0e7f2d36836fca7d2cf2f06c82d170d359dd40f2638d9f",
+  "priceDataHash": "sha256:88da284dcff42aa64783db060cf079c3105754973ec1d2ee8fa632fe1ec7cbc4",
   "lastFullValidationAt": "2026-12-02T22:42:47Z",
-  "updatedAt": "2026-12-04T22:36:58Z"
+  "updatedAt": "2026-12-08T11:56:21Z"
 }

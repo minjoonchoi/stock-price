@@ -1,14 +1,14 @@
 {
   "jobName": "collect-prices",
-  "runId": "2026-12-04",
-  "totalTargets": 1635,
-  "processedTargets": 1500,
-  "lastProcessedTicker": "USAC",
-  "cursorIndex": 1500,
+  "runId": "2026-12-08",
+  "totalTargets": 1643,
+  "processedTargets": 500,
+  "lastProcessedTicker": "ENTG",
+  "cursorIndex": 500,
   "completed": false,
   "secTickerHash": "sha256:302659a849578d4cfa791264367452eeb7e15a9f47ad09bdc207aa3fe066c990",
-  "universeHash": "sha256:805a172602904aee0f10966ed1b818369294c0c0500564ec32f452a9a6626501",
+  "universeHash": "sha256:d8bfffbff1f26677e6759e774493ba23dd1bb2dcd3fa4dc6c377540443804dc8",
   "shardCount": 1,
-  "startedAt": "2026-12-04T22:34:57Z",
-  "updatedAt": "2026-12-05T18:22:25Z"
+  "startedAt": "2026-12-08T11:54:23Z",
+  "updatedAt": "2026-12-08T12:11:07Z"
 }

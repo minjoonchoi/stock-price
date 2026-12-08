@@ -2,14 +2,14 @@
   "ticker": "CDE",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-03",
-  "records": 11766,
+  "lastDate": "2026-12-07",
+  "records": 11768,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "2009-05-27",
   "corporateActionHash": "sha256:2b78496181053ffc63ee4746c24e59c8e4244f39472ac48c5ce7b8fbcd693433",
-  "priceDataHash": "sha256:144f5534d0bcf2df272d1d255662ce19c0b9fb0fc61a72f56df9972477470ad8",
+  "priceDataHash": "sha256:2b49b06487d02f570b4f4dec2fe18f105c641ea2e81cda4495457d1b5a4d45c3",
   "lastFullValidationAt": "2026-12-02T22:58:03Z",
-  "updatedAt": "2026-12-04T22:44:42Z"
+  "updatedAt": "2026-12-08T12:04:07Z"
 }

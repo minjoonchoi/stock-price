@@ -2,14 +2,14 @@
   "ticker": "BKNG",
   "source": "yahoo",
   "firstDate": "1999-03-31",
-  "lastDate": "2026-12-03",
-  "records": 6963,
+  "lastDate": "2026-12-07",
+  "records": 6965,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-11",
   "lastSplitDate": "2026-04-06",
   "corporateActionHash": "sha256:0e40cc42f6f3475ba3a2a4b8234a215386eb7c775f421614189a635cbe0b2b75",
-  "priceDataHash": "sha256:625974e6e9347dc41955b109bc7a476e3b0db92e111ddbcd7ebb438c0145109c",
+  "priceDataHash": "sha256:be61328f1188017edfe353d196a3174ef15eb0c45405a86d0d596e4649697a33",
   "lastFullValidationAt": "2026-12-02T22:52:59Z",
-  "updatedAt": "2026-12-04T22:42:10Z"
+  "updatedAt": "2026-12-08T12:01:35Z"
 }

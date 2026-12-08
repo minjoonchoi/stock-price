@@ -2,14 +2,14 @@
   "ticker": "CCI",
   "source": "yahoo",
   "firstDate": "1998-08-18",
-  "lastDate": "2026-12-03",
-  "records": 7098,
+  "lastDate": "2026-12-07",
+  "records": 7100,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-15",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:0ece563f368d989e9414614b02595fb0236d7f6a5cd4b079cb1e859bbb02ed4b",
-  "priceDataHash": "sha256:f4f0dc0cc2857f8cd463a4ecbaa4dacd27838123e0b13cceda40979120e454c6",
+  "priceDataHash": "sha256:8014dd864f71f746d38ac59ee82aef7b3b0ddca7c19ac2c5a8b009d0e3647c0d",
   "lastFullValidationAt": "2026-12-02T22:57:47Z",
-  "updatedAt": "2026-12-04T22:44:34Z"
+  "updatedAt": "2026-12-08T12:03:59Z"
 }

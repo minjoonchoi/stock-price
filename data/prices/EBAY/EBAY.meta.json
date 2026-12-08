@@ -2,14 +2,14 @@
   "ticker": "EBAY",
   "source": "yahoo",
   "firstDate": "1998-09-24",
-  "lastDate": "2026-12-03",
-  "records": 7092,
+  "lastDate": "2026-12-07",
+  "records": 7094,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-08-28",
+  "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2015-07-20",
-  "corporateActionHash": "sha256:8416115bd17e6fbc08b4037102310c652c9d092fd0acb7566f231d69ee63a97b",
-  "priceDataHash": "sha256:9112069366f44db8199622f62425c561cd5dc78d4a2c606dbb376fb255c02cee",
+  "corporateActionHash": "sha256:97408ede858f728df35aa6e2f4447221477adf20d3ddfae4815167a3be6fe13f",
+  "priceDataHash": "sha256:93f3bc2905a167689d582007222761ef7198d55618a934c044e2e44354ec3c39",
   "lastFullValidationAt": "2026-12-02T23:10:17Z",
-  "updatedAt": "2026-12-04T22:50:52Z"
+  "updatedAt": "2026-12-08T12:10:17Z"
 }

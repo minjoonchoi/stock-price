@@ -2,14 +2,14 @@
   "ticker": "DINO",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-03",
-  "records": 11749,
+  "lastDate": "2026-12-07",
+  "records": 11751,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-12",
   "lastSplitDate": "2011-09-01",
   "corporateActionHash": "sha256:1ee5a296806c90a29e2b62edadd3d4e4ad56377c41713359028415d93749fb1a",
-  "priceDataHash": "sha256:0b70f62f920888f952c2196b9ec4f0124499902196a49999d681c698c09fe932",
+  "priceDataHash": "sha256:569ceb820780508f5fb0987a98bde144c9c3e2b0276e167a1f7e95b65aa8b0e5",
   "lastFullValidationAt": "2026-12-02T23:07:45Z",
-  "updatedAt": "2026-12-04T22:49:34Z"
+  "updatedAt": "2026-12-08T12:08:59Z"
 }
