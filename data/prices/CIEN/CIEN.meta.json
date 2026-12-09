@@ -2,14 +2,14 @@
   "ticker": "CIEN",
   "source": "yahoo",
   "firstDate": "1997-02-07",
-  "lastDate": "2026-12-07",
-  "records": 7504,
+  "lastDate": "2026-12-08",
+  "records": 7505,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2006-09-25",
   "lastSplitDate": "2006-09-25",
   "corporateActionHash": "sha256:585e138d8905387acfbb1c6302a1385b4ce3361f6750fc06e369424eacc2ad0d",
-  "priceDataHash": "sha256:d9b46db1c93545ddd8e77c89dbd77a7c58d30a0b64f63eb979fd862a2ba96117",
+  "priceDataHash": "sha256:96cd2b91d71c75042474bdad0ce771ea64d72065cdaf4c0882d8f4bec25ef570",
   "lastFullValidationAt": "2026-12-02T23:00:07Z",
-  "updatedAt": "2026-12-08T12:05:09Z"
+  "updatedAt": "2026-12-09T00:18:29Z"
 }

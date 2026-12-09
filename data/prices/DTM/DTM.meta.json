@@ -2,14 +2,14 @@
   "ticker": "DTM",
   "source": "yahoo",
   "firstDate": "2021-07-01",
-  "lastDate": "2026-12-07",
-  "records": 1365,
+  "lastDate": "2026-12-08",
+  "records": 1366,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-21",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:aed05f2a1088b3a892d5906431bfc4c16a85f7b855aa0a0b268d22a4a8f70ab3",
-  "priceDataHash": "sha256:c9d6eb99651ea058b4977f6f98e2ef655b9e98ba9f9033ef70910d9e188da7ed",
+  "priceDataHash": "sha256:68b7abf47908d52f7c6066ce3870c71a739cd8bc6ae9418cedce209a1910f22d",
   "lastFullValidationAt": "2026-12-02T23:09:29Z",
-  "updatedAt": "2026-12-08T12:09:51Z"
+  "updatedAt": "2026-12-09T00:23:13Z"
 }

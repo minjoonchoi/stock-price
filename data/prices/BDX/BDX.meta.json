@@ -2,14 +2,14 @@
   "ticker": "BDX",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-07",
-  "records": 13436,
+  "lastDate": "2026-12-08",
+  "records": 13437,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-09",
   "lastSplitDate": "2026-02-10",
   "corporateActionHash": "sha256:78c00cd3ed085af5d144f9af50f60126a841526a7ed921a4072ce0e83c459e7e",
-  "priceDataHash": "sha256:043984a2cbb2215a8e6762cbfb8d388c69db6ec616dfd952692ae03a6c749492",
+  "priceDataHash": "sha256:9e7e889e6599ccacab49e4061a8802224dd5d6f9db0b19b216320b0cf4704952",
   "lastFullValidationAt": "2026-12-02T22:51:43Z",
-  "updatedAt": "2026-12-08T12:00:57Z"
+  "updatedAt": "2026-12-09T00:14:17Z"
 }

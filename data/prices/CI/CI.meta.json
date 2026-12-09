@@ -2,14 +2,14 @@
   "ticker": "CI",
   "source": "yahoo",
   "firstDate": "1982-03-31",
-  "lastDate": "2026-12-07",
-  "records": 11198,
+  "lastDate": "2026-12-08",
+  "records": 11199,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-03",
   "lastSplitDate": "2007-06-05",
   "corporateActionHash": "sha256:909c687065bcc855004fc72d16d973700b1caf37af7e18f646e0be67ada7e837",
-  "priceDataHash": "sha256:4ab45d38cd3dc87672554f6ee643f6a5b472fd3aa890bc15729b98edce76926d",
+  "priceDataHash": "sha256:d7ab5731e2f40984dccab5caa3ea1573a19480f661c2f23301c85e12786c4e41",
   "lastFullValidationAt": "2026-12-02T23:00:03Z",
-  "updatedAt": "2026-12-08T12:05:07Z"
+  "updatedAt": "2026-12-09T00:18:27Z"
 }

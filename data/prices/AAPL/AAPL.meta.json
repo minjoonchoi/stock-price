@@ -2,14 +2,14 @@
   "ticker": "AAPL",
   "source": "yahoo",
   "firstDate": "1980-12-12",
-  "lastDate": "2026-12-07",
-  "records": 11571,
+  "lastDate": "2026-12-08",
+  "records": 11572,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-12",
   "lastSplitDate": "2020-08-31",
   "corporateActionHash": "sha256:995ad70fe97cba3bf151484b645f5d928e6d4bcc8ea2bccd18640be15fc3cdff",
-  "priceDataHash": "sha256:17e8862c272e627c7abd79943c2f168ec6470aa10b5fc2691a4638f67b481bab",
+  "priceDataHash": "sha256:a78f6989176074e88e1e7ab4ab12ac01f30380ebad17e309271bdfb0fc26efec",
   "lastFullValidationAt": "2026-12-02T22:39:25Z",
-  "updatedAt": "2026-12-08T11:54:37Z"
+  "updatedAt": "2026-12-09T00:07:49Z"
 }
