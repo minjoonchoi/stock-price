@@ -2,14 +2,14 @@
   "ticker": "KTB",
   "source": "yahoo",
   "firstDate": "2019-05-28",
-  "lastDate": "2026-12-04",
-  "records": 1893,
+  "lastDate": "2026-12-09",
+  "records": 1896,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-08",
+  "lastCorporateActionDate": "2026-12-08",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:5d46526878ee5e34af81248ed26252288f7d3acd89fcba296d826f7d7e5e4d28",
-  "priceDataHash": "sha256:0088e6cabdfdf1f0a49691f50eb9eabdd2e8f328814c876fa95d296dae4c714a",
+  "corporateActionHash": "sha256:dd88ca59b85787fdc505db21b90cd248247e6f366ced694f9eb7115e10609404",
+  "priceDataHash": "sha256:9460e6c8b0041785722ded6da796430cc54788b822e4c949214b63023267f739",
   "lastFullValidationAt": "2026-12-05T09:21:34Z",
-  "updatedAt": "2026-12-05T09:21:34Z"
+  "updatedAt": "2026-12-10T04:17:08Z"
 }

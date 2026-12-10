@@ -2,13 +2,13 @@
   "jobName": "collect-prices",
   "runId": "2026-12-09",
   "totalTargets": 1645,
-  "processedTargets": 500,
-  "lastProcessedTicker": "ENSG",
-  "cursorIndex": 500,
+  "processedTargets": 1000,
+  "lastProcessedTicker": "MYRG",
+  "cursorIndex": 1000,
   "completed": false,
   "secTickerHash": "sha256:54c4ab5f6aa3bec6fbde5d0712f7842731f68fff15e91437692469ffab62e219",
   "universeHash": "sha256:62d2261fccfa38116dd21a6210844087bbf343f0ff3f98d6d9c7646d8f22bdda",
   "shardCount": 1,
   "startedAt": "2026-12-09T12:34:48Z",
-  "updatedAt": "2026-12-09T12:35:42Z"
+  "updatedAt": "2026-12-10T04:22:48Z"
 }

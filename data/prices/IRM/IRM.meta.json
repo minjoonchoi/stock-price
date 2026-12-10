@@ -2,14 +2,14 @@
   "ticker": "IRM",
   "source": "yahoo",
   "firstDate": "1996-02-01",
-  "lastDate": "2026-12-04",
-  "records": 7743,
+  "lastDate": "2026-12-09",
+  "records": 7746,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-15",
   "lastSplitDate": "2014-09-26",
   "corporateActionHash": "sha256:05ea3a39d890307ae1bb28ed751f17fd87c809955327d73794c93bc9000c8ed3",
-  "priceDataHash": "sha256:bf298d73146436b5ed361717d8b3203d8a1e868c144a01c97f8315b0c12c3611",
+  "priceDataHash": "sha256:8e47647f511645db42e8a9dbf9d8249a6d3175f108c875f7504d3b3a04a13d7c",
   "lastFullValidationAt": "2026-12-05T09:18:17Z",
-  "updatedAt": "2026-12-05T09:18:17Z"
+  "updatedAt": "2026-12-10T04:15:24Z"
 }

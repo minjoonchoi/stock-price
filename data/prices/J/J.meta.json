@@ -2,14 +2,14 @@
   "ticker": "J",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-04",
-  "records": 11776,
+  "lastDate": "2026-12-09",
+  "records": 11779,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-03",
   "lastSplitDate": "2025-05-16",
   "corporateActionHash": "sha256:9ec17af23ceab617ed0963801898d1dc5894df8575b7dea976612d97f079e4c7",
-  "priceDataHash": "sha256:9f0d8e13ebd14b99968f2d7a6c84dc187a4b5c186da535aea80ec339b53d80ee",
+  "priceDataHash": "sha256:e9299fd33dc7ae5345a2cadeba1b90d2f8d97b580cd329b4479a3afae4c9a555",
   "lastFullValidationAt": "2026-12-05T09:18:57Z",
-  "updatedAt": "2026-12-05T09:18:57Z"
+  "updatedAt": "2026-12-10T04:15:44Z"
 }

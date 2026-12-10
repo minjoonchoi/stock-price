@@ -2,14 +2,14 @@
   "ticker": "GATX",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-04",
-  "records": 13453,
+  "lastDate": "2026-12-09",
+  "records": 13456,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-15",
   "lastSplitDate": "1998-06-02",
   "corporateActionHash": "sha256:db93c4b7ba3556c3b83fe60c8cc5535b2d95ef6e55ee19f3c5ff710ecbd0b370",
-  "priceDataHash": "sha256:1ec5c3681d2011a3a64e051c928a5391b8fc8de423ce5c45032024cd81f7be47",
+  "priceDataHash": "sha256:54d097ff3319cacc6b1899826cc496225c2592d678d1b32ebe6636c337514cc0",
   "lastFullValidationAt": "2026-12-05T09:07:21Z",
-  "updatedAt": "2026-12-05T09:07:21Z"
+  "updatedAt": "2026-12-10T04:09:54Z"
 }

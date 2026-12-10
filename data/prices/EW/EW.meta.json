@@ -2,14 +2,14 @@
   "ticker": "EW",
   "source": "yahoo",
   "firstDate": "2000-03-27",
-  "lastDate": "2026-12-04",
-  "records": 6714,
+  "lastDate": "2026-12-09",
+  "records": 6717,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2020-06-01",
   "lastSplitDate": "2020-06-01",
   "corporateActionHash": "sha256:a28f561781aa17748dde7654b28ebd98244df021da3ece114ddba9c1b3e0efd6",
-  "priceDataHash": "sha256:41a359212fd370adaa3f7df326e1c6519b8642cedf631c247e70009e8eda3c04",
+  "priceDataHash": "sha256:966f1fdaf5032f6bd26edd7cb3633f8a5fb8514256ebd834a097db16e355ca11",
   "lastFullValidationAt": "2026-12-05T09:01:34Z",
-  "updatedAt": "2026-12-05T09:01:34Z"
+  "updatedAt": "2026-12-10T04:07:01Z"
 }

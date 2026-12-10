@@ -2,14 +2,14 @@
   "ticker": "MHO",
   "source": "yahoo",
   "firstDate": "1993-11-03",
-  "lastDate": "2026-12-04",
-  "records": 8328,
+  "lastDate": "2026-12-09",
+  "records": 8331,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2008-06-27",
   "lastSplitDate": "2002-06-20",
   "corporateActionHash": "sha256:569aa130d4646e0e7e24ba2a5c1358125d1098e03e0b522f6c45ba681820b4cd",
-  "priceDataHash": "sha256:a65cb93b790a6ed7c5f314c6e21add359fd9110ff4668f20da09e4843b0b016a",
+  "priceDataHash": "sha256:3d369df1a5158d9fab916782a9dd61510a5503d7b032507d839fc41865dcc812",
   "lastFullValidationAt": "2026-12-05T09:28:38Z",
-  "updatedAt": "2026-12-05T09:28:38Z"
+  "updatedAt": "2026-12-10T04:20:46Z"
 }

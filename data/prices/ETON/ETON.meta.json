@@ -1,6 +1,15 @@
 {
-  "lastDate": "2026-07-02",
-  "records": 1917,
-  "updatedAt": "2026-07-04T17:10:41Z",
-  "source": "yahoo"
+  "ticker": "ETON",
+  "source": "yahoo",
+  "firstDate": "2018-11-13",
+  "lastDate": "2026-12-09",
+  "records": 2028,
+  "backfillCompleted": true,
+  "adjustedSeriesValidated": true,
+  "lastCorporateActionDate": "",
+  "lastSplitDate": "",
+  "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "priceDataHash": "sha256:32be31b83c9a7d65256e8b0b4dae6ec1aa918dfcd0c42b26f4081e012c3a2415",
+  "lastFullValidationAt": "2026-12-10T04:06:48Z",
+  "updatedAt": "2026-12-10T04:06:48Z"
 }

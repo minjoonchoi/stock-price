@@ -2,14 +2,14 @@
   "ticker": "JKHY",
   "source": "yahoo",
   "firstDate": "1985-11-20",
-  "lastDate": "2026-12-04",
-  "records": 10231,
+  "lastDate": "2026-12-09",
+  "records": 10234,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-04",
+  "lastCorporateActionDate": "2026-12-09",
   "lastSplitDate": "2001-03-05",
-  "corporateActionHash": "sha256:f0723707a03386967d4ad323a42e78c83d96d193d5d02b02f39a899d6df1e910",
-  "priceDataHash": "sha256:fa5d2cbe3a9e862a1e4b63c71d9238a54bb91f860510955bf4d0f7a2e89acd78",
+  "corporateActionHash": "sha256:06fa8c4121446395de1714b6704522f5bc086e5082884be346d5461f2b2b762a",
+  "priceDataHash": "sha256:6d1b289ac7400b1ae6cd1cadd733bb381e1d55ab6ae4e8d14833ca33099b2738",
   "lastFullValidationAt": "2026-12-05T09:19:19Z",
-  "updatedAt": "2026-12-05T09:19:19Z"
+  "updatedAt": "2026-12-10T04:15:56Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "F",
   "source": "yahoo",
   "firstDate": "1972-06-01",
-  "lastDate": "2026-12-04",
-  "records": 13632,
+  "lastDate": "2026-12-09",
+  "records": 13635,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-10",
   "lastSplitDate": "2000-08-03",
   "corporateActionHash": "sha256:2f53bcb97c0191b554b250876cdb222407b10ed06bfc9c5d73ed9127347cfb6a",
-  "priceDataHash": "sha256:4c22f316728d8f5ef20bdd7a5cdcf96dbe92e1ff669cc05b2557745ff42b18c1",
+  "priceDataHash": "sha256:d8aa60d74b5335d72c2620d22ce872adc6fe6dfaaf001b3ef10c47e276f43816",
   "lastFullValidationAt": "2026-12-05T09:02:31Z",
-  "updatedAt": "2026-12-05T09:02:31Z"
+  "updatedAt": "2026-12-10T04:07:28Z"
 }

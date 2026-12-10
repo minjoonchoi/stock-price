@@ -2,14 +2,14 @@
   "ticker": "FWONK",
   "source": "yahoo",
   "firstDate": "2014-07-08",
-  "lastDate": "2026-12-04",
-  "records": 3123,
+  "lastDate": "2026-12-09",
+  "records": 3126,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2023-07-20",
   "lastSplitDate": "2023-07-20",
   "corporateActionHash": "sha256:635b46a5e14fd20c8669d91b9691f842d46d50f694b43555cec8805d4297a8fd",
-  "priceDataHash": "sha256:94a1ffacbd8e23b464d07e807232b108980910f00bf73dc36022d6f3b3df400a",
+  "priceDataHash": "sha256:4bff01d52022478867c9f76430b0ddf4422bf50cfc798dfdcc664d0526ff7caf",
   "lastFullValidationAt": "2026-12-05T09:07:12Z",
-  "updatedAt": "2026-12-05T09:07:12Z"
+  "updatedAt": "2026-12-10T04:09:50Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "M",
   "source": "yahoo",
   "firstDate": "1992-02-05",
-  "lastDate": "2026-12-04",
-  "records": 8701,
+  "lastDate": "2026-12-09",
+  "records": 8704,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-15",
   "lastSplitDate": "2006-06-12",
   "corporateActionHash": "sha256:1282f4dea41f7267ae9f3d1caae5d825d703b5cb141b540a8cc8ee457e51a99f",
-  "priceDataHash": "sha256:05cea3925ecce9990b297f88b4dc8a15d4556454219242adac55ac2ec3a2d7bf",
+  "priceDataHash": "sha256:f35f9e8592a69ffcaff4671f23d9f79ac6d1329758244e331bd9432d6a0de501",
   "lastFullValidationAt": "2026-12-05T09:25:51Z",
-  "updatedAt": "2026-12-05T09:25:51Z"
+  "updatedAt": "2026-12-10T04:19:20Z"
 }

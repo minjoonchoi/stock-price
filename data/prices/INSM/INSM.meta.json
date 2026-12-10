@@ -2,14 +2,14 @@
   "ticker": "INSM",
   "source": "yahoo",
   "firstDate": "2000-06-01",
-  "lastDate": "2026-12-04",
-  "records": 6668,
+  "lastDate": "2026-12-09",
+  "records": 6671,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2011-03-03",
   "lastSplitDate": "2011-03-03",
   "corporateActionHash": "sha256:4c843a9b0f6102ddb3387ef284ca3fc52a61f981286af953fc94d87147f34c49",
-  "priceDataHash": "sha256:d4766500e65927a4697dc0dabe1f756a571a80d07f3aabb9b62dddd8e2c06ce4",
+  "priceDataHash": "sha256:9d60332bca07e188b31d6389d63fb75c86681f9dbc32d59519037bad96bccac9",
   "lastFullValidationAt": "2026-12-05T09:16:56Z",
-  "updatedAt": "2026-12-05T09:16:56Z"
+  "updatedAt": "2026-12-10T04:14:44Z"
 }

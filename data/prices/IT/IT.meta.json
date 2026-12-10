@@ -2,14 +2,14 @@
   "ticker": "IT",
   "source": "yahoo",
   "firstDate": "1993-10-05",
-  "lastDate": "2026-12-04",
-  "records": 8345,
+  "lastDate": "2026-12-09",
+  "records": 8348,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "1999-07-19",
   "lastSplitDate": "1996-04-01",
   "corporateActionHash": "sha256:22ff8eb0c38b3ac802a3b2d0a1844dd2e1c1572797e374c67c35e0542f4271f0",
-  "priceDataHash": "sha256:ed7640209c6ae364b26b244772ffe07499649d0b3056d4f12c61aa1500cd5890",
+  "priceDataHash": "sha256:9e5066bdae081bc862d663ffb9c1b3ae08162c8d8e029caea73c0fe67de7ccfd",
   "lastFullValidationAt": "2026-12-05T09:18:36Z",
-  "updatedAt": "2026-12-05T09:18:36Z"
+  "updatedAt": "2026-12-10T04:15:34Z"
 }

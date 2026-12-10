@@ -2,14 +2,14 @@
   "ticker": "MD",
   "source": "yahoo",
   "firstDate": "1995-09-20",
-  "lastDate": "2026-12-04",
-  "records": 7854,
+  "lastDate": "2026-12-09",
+  "records": 7857,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2013-12-20",
   "lastSplitDate": "2013-12-20",
   "corporateActionHash": "sha256:245a860e395761868c91ad30d3439718f471db1ed823e0c360aefea4d9ef4a8a",
-  "priceDataHash": "sha256:115d721ccb28451bf7a8025eaed126e1647c1b71f98d83167e293cecede848d6",
+  "priceDataHash": "sha256:b7f488aed32abb805e7ff2d65fd97a468f3b56bb56f5bd12a9eeac3e28777755",
   "lastFullValidationAt": "2026-12-05T09:27:30Z",
-  "updatedAt": "2026-12-05T09:27:30Z"
+  "updatedAt": "2026-12-10T04:20:12Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "FICO",
   "source": "yahoo",
   "firstDate": "1987-07-22",
-  "lastDate": "2026-12-04",
-  "records": 9914,
+  "lastDate": "2026-12-09",
+  "records": 9917,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2017-03-01",
   "lastSplitDate": "2004-03-11",
   "corporateActionHash": "sha256:abd4259cc0f435b9c48f35e90cc7a1f8725e70ffc16f6f438afa60e16bbdefd6",
-  "priceDataHash": "sha256:6f5d1fca7ca41b374b7d8080b50caf9e77bd33088225daa4109619a535c77873",
+  "priceDataHash": "sha256:6cde0af9810c6271522fbd8ee255bf85172fa4b1c123385140163ad9faab3c7b",
   "lastFullValidationAt": "2026-12-05T09:04:11Z",
-  "updatedAt": "2026-12-05T09:04:11Z"
+  "updatedAt": "2026-12-10T04:08:18Z"
 }

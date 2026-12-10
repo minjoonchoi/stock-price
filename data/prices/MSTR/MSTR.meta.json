@@ -2,14 +2,14 @@
   "ticker": "MSTR",
   "source": "yahoo",
   "firstDate": "1998-06-11",
-  "lastDate": "2026-12-04",
-  "records": 7166,
+  "lastDate": "2026-12-09",
+  "records": 7169,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2024-08-08",
   "lastSplitDate": "2024-08-08",
   "corporateActionHash": "sha256:fbe5e7be2a142c6485a058a65fbfff70fa81710a9cdde32ffd1b72d4c9940845",
-  "priceDataHash": "sha256:be6e8e411b77e374b536859ea0a8f4473d00b671cdd1e861940b06e5a12faded",
+  "priceDataHash": "sha256:dfddb99967077b6958910d3685e0723b32df67643b9ccd0f676bf01536887e28",
   "lastFullValidationAt": "2026-12-05T09:31:30Z",
-  "updatedAt": "2026-12-05T09:31:30Z"
+  "updatedAt": "2026-12-10T04:22:14Z"
 }

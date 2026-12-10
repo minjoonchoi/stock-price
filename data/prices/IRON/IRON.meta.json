@@ -2,14 +2,14 @@
   "ticker": "IRON",
   "source": "yahoo",
   "firstDate": "2020-08-12",
-  "lastDate": "2026-12-04",
-  "records": 1587,
+  "lastDate": "2026-12-09",
+  "records": 1590,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2022-12-30",
   "lastSplitDate": "2022-12-30",
   "corporateActionHash": "sha256:57a480d687bf6c2158d4590943c02a02d0a5727a5e9be4274b539ec95548e751",
-  "priceDataHash": "sha256:df4d75eb643b935ee1885ef32e018e6f94fbe0330f3737272e0ce66186ccf6fa",
+  "priceDataHash": "sha256:2dac07637ef68ada97e74c404521ffad442d5722098d053e3c6168dbd496b640",
   "lastFullValidationAt": "2026-12-05T09:18:20Z",
-  "updatedAt": "2026-12-05T09:18:20Z"
+  "updatedAt": "2026-12-10T04:15:26Z"
 }
