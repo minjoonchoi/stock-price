@@ -1,6 +1,15 @@
 {
-  "lastDate": "2026-07-02",
-  "records": 2253,
-  "updatedAt": "2026-07-04T17:04:34Z",
-  "source": "yahoo"
+  "ticker": "BHF",
+  "source": "yahoo",
+  "firstDate": "2017-07-17",
+  "lastDate": "2026-12-09",
+  "records": 2364,
+  "backfillCompleted": true,
+  "adjustedSeriesValidated": true,
+  "lastCorporateActionDate": "",
+  "lastSplitDate": "",
+  "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "priceDataHash": "sha256:59695b7fbb4f0bd0f029150ddbb84dbe91aea02f89d43853d2ab1ae58f269033",
+  "lastFullValidationAt": "2026-12-10T21:07:33Z",
+  "updatedAt": "2026-12-10T21:07:33Z"
 }

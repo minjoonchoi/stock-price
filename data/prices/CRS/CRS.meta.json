@@ -1,15 +1,15 @@
 {
   "ticker": "CRS",
   "source": "yahoo",
-  "firstDate": "1973-02-22",
-  "lastDate": "2026-12-08",
-  "records": 13292,
+  "firstDate": "1973-02-23",
+  "lastDate": "2026-12-09",
+  "records": 13383,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-20",
   "lastSplitDate": "2007-11-16",
   "corporateActionHash": "sha256:bcba1fd976ee3e38aba5e359062744c2ccc4df90412b4390b90bf08d33a266ec",
-  "priceDataHash": "sha256:e36758938eecb1af3c74cb465ef37042d75be2ec65fef1d6fefe614ed32d6caf",
-  "lastFullValidationAt": "2026-12-02T23:04:01Z",
-  "updatedAt": "2026-12-09T00:20:29Z"
+  "priceDataHash": "sha256:f701644dc9fead2a6929d68dea319e601234bb6fe7c8ef2cb8b49d54dc1c2d2c",
+  "lastFullValidationAt": "2026-12-10T21:19:05Z",
+  "updatedAt": "2026-12-10T21:19:05Z"
 }

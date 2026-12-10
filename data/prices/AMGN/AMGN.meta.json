@@ -1,15 +1,15 @@
 {
   "ticker": "AMGN",
   "source": "yahoo",
-  "firstDate": "1983-06-17",
-  "lastDate": "2026-12-08",
-  "records": 10923,
+  "firstDate": "1983-06-20",
+  "lastDate": "2026-12-09",
+  "records": 10905,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-20",
   "lastSplitDate": "1999-11-22",
   "corporateActionHash": "sha256:877ffb5f9d9abe5e6177782cb61d441a5ddd3fbd7dea1f733e5ce189d470f1dd",
-  "priceDataHash": "sha256:f3e7cb5ff28adc7a0209c0a76a90d92a19506c15ddd54b052962625d678bfd7f",
-  "lastFullValidationAt": "2026-12-02T22:44:45Z",
-  "updatedAt": "2026-12-09T00:10:39Z"
+  "priceDataHash": "sha256:1d375bea7772bcca3e948244ad27f69bd897a11fe7561aea71f924f9d499383e",
+  "lastFullValidationAt": "2026-12-10T20:59:24Z",
+  "updatedAt": "2026-12-10T20:59:24Z"
 }

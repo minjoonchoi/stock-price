@@ -2,14 +2,14 @@
   "ticker": "AEE",
   "source": "yahoo",
   "firstDate": "1998-01-02",
-  "lastDate": "2026-12-08",
-  "records": 7256,
+  "lastDate": "2026-12-09",
+  "records": 7255,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-08",
+  "lastCorporateActionDate": "2026-12-08",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:2bc30cec7834c85dafbb28b41b6f182b7b296cc72c8a398bd28dbf4b8df841f5",
-  "priceDataHash": "sha256:ca04f52fb19fdb2d964e8625f2d22d090e4da9910bd96cb7faf8b9591f03a01e",
-  "lastFullValidationAt": "2026-12-02T22:41:29Z",
-  "updatedAt": "2026-12-09T00:08:57Z"
+  "corporateActionHash": "sha256:b1aed8149f236b49aa2f510583f08ec7503c366472da2b10c9307d7f7596c699",
+  "priceDataHash": "sha256:8fddcc4b80da84ce9a76ce3f19f91861c4356e0dc1af931d8611343ba06d6825",
+  "lastFullValidationAt": "2026-12-10T20:56:08Z",
+  "updatedAt": "2026-12-10T20:56:08Z"
 }

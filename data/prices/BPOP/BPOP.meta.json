@@ -1,15 +1,15 @@
 {
   "ticker": "BPOP",
   "source": "yahoo",
-  "firstDate": "1980-04-17",
-  "lastDate": "2026-12-08",
-  "records": 11343,
+  "firstDate": "1980-03-17",
+  "lastDate": "2026-12-09",
+  "records": 11449,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "2012-05-30",
   "corporateActionHash": "sha256:0eb6c673ff21b8d084a7a514e761b5789cb94b16c69cbc584392bf3e42c3a77b",
-  "priceDataHash": "sha256:6f388a21f154878de8fc0d3cb49595ff1708f421afb7820894f1797fc767b38b",
-  "lastFullValidationAt": "2026-12-02T22:54:27Z",
-  "updatedAt": "2026-12-09T00:15:39Z"
+  "priceDataHash": "sha256:a59b1145a2afceff700447eb42414a436c5eff1be07fa8ddb20fd535c3313331",
+  "lastFullValidationAt": "2026-12-10T21:09:29Z",
+  "updatedAt": "2026-12-10T21:09:29Z"
 }

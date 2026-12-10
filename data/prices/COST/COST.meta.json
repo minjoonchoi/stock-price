@@ -2,14 +2,14 @@
   "ticker": "COST",
   "source": "yahoo",
   "firstDate": "1986-07-09",
-  "lastDate": "2026-12-08",
-  "records": 10135,
+  "lastDate": "2026-12-09",
+  "records": 10120,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-24",
   "lastSplitDate": "2000-01-14",
   "corporateActionHash": "sha256:62ef0c896fba2b2938be276d87ed1901235a20bed6b9c4f976c8afd7c44d74cd",
-  "priceDataHash": "sha256:2f8c92305d838030a3d7b184f666d583adc041a00c1e7f49206a349282a0cb88",
-  "lastFullValidationAt": "2026-12-02T23:02:57Z",
-  "updatedAt": "2026-12-09T00:19:57Z"
+  "priceDataHash": "sha256:74d6d43fa9f3431a31de5845d410d296fd0478134b8e249b9c0d7898098dc496",
+  "lastFullValidationAt": "2026-12-10T21:18:01Z",
+  "updatedAt": "2026-12-10T21:18:01Z"
 }
