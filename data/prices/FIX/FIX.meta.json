@@ -2,14 +2,14 @@
   "ticker": "FIX",
   "source": "yahoo",
   "firstDate": "1997-06-27",
-  "lastDate": "2026-12-09",
-  "records": 7400,
+  "lastDate": "2026-12-10",
+  "records": 7401,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-12",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:564e5e97262eacfe7265f98fde01bf196c89b4b741a2f6276505f0f4b87501c5",
-  "priceDataHash": "sha256:5b9990c641e667015d3277a1da80f65c03bd5178422498a2aa9a52008e1ada4f",
+  "priceDataHash": "sha256:85409db08bcccf82a661b1e788345d59184d7b039cf4f5cdc5dd5dc66b1b1fa7",
   "lastFullValidationAt": "2026-12-05T09:04:42Z",
-  "updatedAt": "2026-12-10T04:08:34Z"
+  "updatedAt": "2026-12-11T16:24:22Z"
 }

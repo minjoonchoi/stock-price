@@ -2,14 +2,14 @@
   "ticker": "FHI",
   "source": "yahoo",
   "firstDate": "1998-05-14",
-  "lastDate": "2026-12-09",
-  "records": 7171,
+  "lastDate": "2026-12-10",
+  "records": 7172,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-06",
   "lastSplitDate": "2000-07-18",
   "corporateActionHash": "sha256:828aeb8b5c178147046becee194944799d50e7e3962c3a69cb354a8e09ca4b32",
-  "priceDataHash": "sha256:5ce8bcb27fa893f79e8a9925d4660e5b5ec7cafad06f9b101e273097a4654241",
+  "priceDataHash": "sha256:176baa09f7304be61a7ee53967162fc489829fbe9e37190ff25b3a9afd4f2e6d",
   "lastFullValidationAt": "2026-12-05T09:04:03Z",
-  "updatedAt": "2026-12-10T04:08:14Z"
+  "updatedAt": "2026-12-11T16:24:02Z"
 }

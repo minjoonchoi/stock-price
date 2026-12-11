@@ -2,14 +2,14 @@
   "ticker": "GPN",
   "source": "yahoo",
   "firstDate": "2001-01-16",
-  "lastDate": "2026-12-09",
-  "records": 6513,
+  "lastDate": "2026-12-10",
+  "records": 6514,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-11",
+  "lastCorporateActionDate": "2026-12-10",
   "lastSplitDate": "2015-11-03",
-  "corporateActionHash": "sha256:ab7b0cbbf5974de1e6a7d2508cde9435088493afc02ccf2a2a23d379022a53f6",
-  "priceDataHash": "sha256:ecdf65cb3a35e5b4f46f1ad10cefdfe1d63d2d608c006d5864bc969d6db87b87",
+  "corporateActionHash": "sha256:ba35fc6eebe46c9bd0ba4d0829d6365b6f527f19910bed773f729eb937ac7624",
+  "priceDataHash": "sha256:0a0e7e3022e21c377494a85b5aa3e2b18ea8edc16bbbfe3163e078eed7de7991",
   "lastFullValidationAt": "2026-12-05T09:10:02Z",
-  "updatedAt": "2026-12-10T04:11:16Z"
+  "updatedAt": "2026-12-11T16:27:08Z"
 }
