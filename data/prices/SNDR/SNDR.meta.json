@@ -2,14 +2,14 @@
   "ticker": "SNDR",
   "source": "yahoo",
   "firstDate": "2017-04-06",
-  "lastDate": "2026-12-04",
-  "records": 2428,
+  "lastDate": "2026-12-11",
+  "records": 2434,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-11",
+  "lastCorporateActionDate": "2026-12-11",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:eea6bea27a01f60b44d16d1780816991f93b23acf59401786c3e7f2921bdaded",
-  "priceDataHash": "sha256:a2bdca83ab971cf9506f2045f10abe473dc52feb4ec9339200512a8db674e75b",
-  "lastFullValidationAt": "2026-12-04T14:21:07Z",
-  "updatedAt": "2026-12-05T18:17:13Z"
+  "corporateActionHash": "sha256:31ea6853274c35042bf2923e1686b45d70704aeee36526ade823cc0068728c15",
+  "priceDataHash": "sha256:2c68785d4d458e9ab7b182352191d51f51df632a0f2551f731e9c3524c87436a",
+  "lastFullValidationAt": "2026-12-12T09:13:02Z",
+  "updatedAt": "2026-12-12T09:13:02Z"
 }

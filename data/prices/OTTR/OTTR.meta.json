@@ -1,15 +1,15 @@
 {
   "ticker": "OTTR",
   "source": "yahoo",
-  "firstDate": "1973-02-21",
-  "lastDate": "2026-12-04",
-  "records": 13047,
+  "firstDate": "1973-02-22",
+  "lastDate": "2026-12-11",
+  "records": 13340,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "2000-03-16",
   "corporateActionHash": "sha256:d9f0a9f324987e97932ad1081503e5d99b88c644902085834fcee2b6860127f7",
-  "priceDataHash": "sha256:4ab0f7763cfe641f02254faf2cbcd660be9a949e323bf21a4635c76d6fd44f3a",
-  "lastFullValidationAt": "2026-12-04T14:04:55Z",
-  "updatedAt": "2026-12-05T18:09:07Z"
+  "priceDataHash": "sha256:10aa79aa73b054c050c70d48efc234e6c74511d4eb0ed1469b8269ccc0a8d191",
+  "lastFullValidationAt": "2026-12-12T08:56:46Z",
+  "updatedAt": "2026-12-12T08:56:46Z"
 }

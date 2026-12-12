@@ -2,14 +2,14 @@
   "ticker": "SEI",
   "source": "yahoo",
   "firstDate": "2017-05-12",
-  "lastDate": "2026-12-04",
-  "records": 2405,
+  "lastDate": "2026-12-11",
+  "records": 2410,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-08",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:b7e1cb87ead9fdc142508a49553f23ac6d19200d2ae0bd1917ec8280b6630fec",
-  "priceDataHash": "sha256:6df39f6a575a0a2f0dc6b051f0e53a93b39c0e3b833a24ff87b797ace401a8f7",
-  "lastFullValidationAt": "2026-12-04T14:18:07Z",
-  "updatedAt": "2026-12-05T18:15:43Z"
+  "corporateActionHash": "sha256:bb83c7878d5fb41e24ed7169e1d5ef238d79df2e2d7dcafeaf8a850c2db72b30",
+  "priceDataHash": "sha256:4892029a4606bd4d85d646c609704c9e0315b93253b827fe55e9a80c740e5cd2",
+  "lastFullValidationAt": "2026-12-12T09:10:02Z",
+  "updatedAt": "2026-12-12T09:10:02Z"
 }

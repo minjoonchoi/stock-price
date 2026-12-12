@@ -1,6 +1,15 @@
 {
-  "lastDate": "2026-07-02",
-  "records": 4919,
-  "updatedAt": "2026-07-04T17:20:49Z",
-  "source": "yahoo"
+  "ticker": "NLST",
+  "source": "yahoo",
+  "firstDate": "2006-12-11",
+  "lastDate": "2026-12-11",
+  "records": 5032,
+  "backfillCompleted": true,
+  "adjustedSeriesValidated": true,
+  "lastCorporateActionDate": "",
+  "lastSplitDate": "",
+  "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "priceDataHash": "sha256:7e2b5c582dd33a367b86fff17a9d8b736f02ec67ae2bb3df8ff7ed2be1e71f86",
+  "lastFullValidationAt": "2026-12-12T08:51:42Z",
+  "updatedAt": "2026-12-12T08:51:42Z"
 }

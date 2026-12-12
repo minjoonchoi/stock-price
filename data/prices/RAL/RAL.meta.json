@@ -2,14 +2,14 @@
   "ticker": "RAL",
   "source": "yahoo",
   "firstDate": "2025-06-25",
-  "lastDate": "2026-12-04",
-  "records": 365,
+  "lastDate": "2026-12-11",
+  "records": 370,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-08",
+  "lastCorporateActionDate": "2026-12-08",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:c580fac625530b5a8a115fceb48630460c2282378947728dcd32170210a31ba9",
-  "priceDataHash": "sha256:1674ba81d20d5528b12a79ca77c035c4f609fb87f5801625a61a13af9fe1fe1b",
-  "lastFullValidationAt": "2026-12-04T14:12:31Z",
-  "updatedAt": "2026-12-05T18:12:55Z"
+  "corporateActionHash": "sha256:1f8760514c239d4d1333f162ce732b92c760d790edcecc2415c82b4e6a2aceb5",
+  "priceDataHash": "sha256:1724005cf2f94a932ac616a68fb5c93b8846468d98482cff65f1bf55da906e62",
+  "lastFullValidationAt": "2026-12-12T09:04:26Z",
+  "updatedAt": "2026-12-12T09:04:26Z"
 }

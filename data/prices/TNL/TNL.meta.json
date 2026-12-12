@@ -2,14 +2,14 @@
   "ticker": "TNL",
   "source": "yahoo",
   "firstDate": "2006-07-19",
-  "lastDate": "2026-12-04",
-  "records": 5124,
+  "lastDate": "2026-12-11",
+  "records": 5131,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-16",
+  "lastCorporateActionDate": "2026-12-11",
   "lastSplitDate": "2018-06-01",
-  "corporateActionHash": "sha256:40769d9a5467bf6a69fa499afc458fb628391ac5db093f5b783bf995f10817ad",
-  "priceDataHash": "sha256:f45ebb519802382375a05b6931c8c2a4663339100b2a57bb3a62aaa9e3253b73",
-  "lastFullValidationAt": "2026-12-04T14:27:11Z",
-  "updatedAt": "2026-12-05T18:20:15Z"
+  "corporateActionHash": "sha256:097ff29779232d551d7ec6b28a1dc88f0aa9b7604d8efe5ec88e53acf7e8090f",
+  "priceDataHash": "sha256:396d937c47f88b90007231a0cef2e348cf9d286db65fd0920d20c5bb88e67f98",
+  "lastFullValidationAt": "2026-12-12T09:19:10Z",
+  "updatedAt": "2026-12-12T09:19:10Z"
 }
