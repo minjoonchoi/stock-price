@@ -1,13 +1,13 @@
 {
   "api": "calendar/dividends",
-  "canonicalRows": 4026,
+  "canonicalRows": 4144,
   "datesFetched": 38,
-  "fromDate": "2026-12-04",
-  "githubRunId": "48768084421",
-  "lastCollectedAt": "2026-12-11T11:05:30Z",
+  "fromDate": "2026-12-06",
+  "githubRunId": "49090691486",
+  "lastCollectedAt": "2026-12-13T09:18:28Z",
   "lastError": null,
   "lastStatus": "success",
-  "rowsFetched": 445,
+  "rowsFetched": 493,
   "source": "nasdaq",
-  "toDate": "2027-01-10"
+  "toDate": "2027-01-12"
 }
