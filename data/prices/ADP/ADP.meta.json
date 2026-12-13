@@ -2,14 +2,14 @@
   "ticker": "ADP",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-09",
-  "records": 11682,
+  "lastDate": "2026-12-11",
+  "records": 11709,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-11",
+  "lastCorporateActionDate": "2026-12-11",
   "lastSplitDate": "2014-10-01",
-  "corporateActionHash": "sha256:2cf3571db9c2738ea485bba3b3c3364f7e901d3f0d2a49c155db16838e37911c",
-  "priceDataHash": "sha256:c08e963dfd5006b62d13ffe6d0b94c267707e25eca41218342206b19cd6ed34e",
-  "lastFullValidationAt": "2026-12-10T20:55:48Z",
-  "updatedAt": "2026-12-10T20:55:48Z"
+  "corporateActionHash": "sha256:e1d94e8c08180fbad9fcc39ddb5cb633c866ce5145b69c44a9cfea52606b2828",
+  "priceDataHash": "sha256:c442eaf8d2e0e4fe5c0a23e613a62e3e0c6b589d1a18f693b00a750fc83f157e",
+  "lastFullValidationAt": "2026-12-13T01:15:45Z",
+  "updatedAt": "2026-12-13T01:15:45Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "BR",
   "source": "yahoo",
   "firstDate": "2007-03-22",
-  "lastDate": "2026-12-09",
-  "records": 4949,
+  "lastDate": "2026-12-11",
+  "records": 4955,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-03",
+  "lastCorporateActionDate": "2026-12-10",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:3b206e6d0c6b7ed3e6a466e7f9a01ebc716a0a8e5008c59ddca8f271e25caa83",
-  "priceDataHash": "sha256:6f35ae2624a6b66bc5377f8d5c88cf75e2d1b9e271fba51bb95425eee177d1a2",
-  "lastFullValidationAt": "2026-12-10T21:09:33Z",
-  "updatedAt": "2026-12-10T21:09:33Z"
+  "corporateActionHash": "sha256:e243c284c41a5d5f5503187559c985738a07de5a8a4593c7a5a0320e697c6840",
+  "priceDataHash": "sha256:8886858333db03080f99554d24a4b322923f2b174f42ae14afa741fcdd827f12",
+  "lastFullValidationAt": "2026-12-13T01:29:25Z",
+  "updatedAt": "2026-12-13T01:29:25Z"
 }

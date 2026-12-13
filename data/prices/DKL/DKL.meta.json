@@ -1,15 +1,15 @@
 {
   "ticker": "DKL",
   "source": "yahoo",
-  "firstDate": "2012-11-02",
-  "lastDate": "2026-12-09",
-  "records": 3539,
+  "firstDate": "2012-11-05",
+  "lastDate": "2026-12-11",
+  "records": 3535,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-03",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:d6643b6610465da7871a750633dfef63c5b763bd0f821f315cdf3e45cc1e0247",
-  "priceDataHash": "sha256:d207458a84d48a678d20362e2386163dfe0a3a529b8e0f2e8950b6105f9e36fd",
-  "lastFullValidationAt": "2026-12-10T21:23:05Z",
-  "updatedAt": "2026-12-10T21:23:05Z"
+  "priceDataHash": "sha256:18fa1715c429f24366588b24dacbfc8ad78c45a58cc8568952cbefe360843419",
+  "lastFullValidationAt": "2026-12-13T01:43:01Z",
+  "updatedAt": "2026-12-13T01:43:01Z"
 }

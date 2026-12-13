@@ -1,15 +1,15 @@
 {
   "ticker": "CSX",
   "source": "yahoo",
-  "firstDate": "1980-11-03",
-  "lastDate": "2026-12-09",
-  "records": 11560,
+  "firstDate": "1980-11-05",
+  "lastDate": "2026-12-11",
+  "records": 11565,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "2021-06-29",
   "corporateActionHash": "sha256:f76a10c96a234a8ead95c5382218fbdfa82feb2edab8224d8c51257191ef9749",
-  "priceDataHash": "sha256:f101400c9eac7934c40ed3c80b19f1f7e7a5cd2a2bc3452a24dfd1488552a389",
-  "lastFullValidationAt": "2026-12-10T21:19:37Z",
-  "updatedAt": "2026-12-10T21:19:37Z"
+  "priceDataHash": "sha256:6375519c21a598ee53eed5d0962fa8f2e69329f53906830ddc0420ed335482a1",
+  "lastFullValidationAt": "2026-12-13T01:39:33Z",
+  "updatedAt": "2026-12-13T01:39:33Z"
 }

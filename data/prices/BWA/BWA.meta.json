@@ -1,15 +1,15 @@
 {
   "ticker": "BWA",
   "source": "yahoo",
-  "firstDate": "1993-08-13",
-  "lastDate": "2026-12-09",
-  "records": 8334,
+  "firstDate": "1993-08-16",
+  "lastDate": "2026-12-11",
+  "records": 8336,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2023-07-05",
   "corporateActionHash": "sha256:9328dbee5608fcc3de3f5f29e1e8d080f39b1541bc187fcee5eec16cdf15ca7c",
-  "priceDataHash": "sha256:03475f6cf92763fbd3ee16fb4448e51c5d8ec210c20c95cb188b57ab5030640d",
-  "lastFullValidationAt": "2026-12-10T21:10:47Z",
-  "updatedAt": "2026-12-10T21:10:47Z"
+  "priceDataHash": "sha256:e6b6a24fa0671abacf385a89069f2fc30b64795579b9395e8b9b7c58acbecfed",
+  "lastFullValidationAt": "2026-12-13T01:30:41Z",
+  "updatedAt": "2026-12-13T01:30:41Z"
 }

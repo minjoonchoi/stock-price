@@ -2,14 +2,14 @@
   "ticker": "DKS",
   "source": "yahoo",
   "firstDate": "2002-10-16",
-  "lastDate": "2026-12-09",
-  "records": 6072,
+  "lastDate": "2026-12-11",
+  "records": 6075,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-11",
+  "lastCorporateActionDate": "2026-12-11",
   "lastSplitDate": "2007-10-22",
-  "corporateActionHash": "sha256:7867d9792f150624960ccd342b4ef8d1b00459420e17f4cc5770ee297c83a944",
-  "priceDataHash": "sha256:a5b98d59a822517f4082b617b9edfa28ce3a176f5ef186087eaf6ddb146d9104",
-  "lastFullValidationAt": "2026-12-10T21:23:13Z",
-  "updatedAt": "2026-12-10T21:23:13Z"
+  "corporateActionHash": "sha256:8ca91de010dade29df46ed0c069a2edd883c8e7fc5a147d6019dfa99e606786f",
+  "priceDataHash": "sha256:85180e7503095e71c51533421a46398e80d0f436b1121048ed1c15eb294219f3",
+  "lastFullValidationAt": "2026-12-13T01:43:09Z",
+  "updatedAt": "2026-12-13T01:43:09Z"
 }

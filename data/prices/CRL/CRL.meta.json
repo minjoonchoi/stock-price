@@ -2,14 +2,14 @@
   "ticker": "CRL",
   "source": "yahoo",
   "firstDate": "2000-06-23",
-  "lastDate": "2026-12-09",
-  "records": 6655,
+  "lastDate": "2026-12-11",
+  "records": 6657,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:2e7064b32dfa50196efbaee01f313a21e1c864664de50900981a5ca70267eb89",
-  "lastFullValidationAt": "2026-12-10T21:18:53Z",
-  "updatedAt": "2026-12-10T21:18:53Z"
+  "priceDataHash": "sha256:36520e582569fb85dbd03698adddf81ba3faff411173086962b0d2d6f29694dc",
+  "lastFullValidationAt": "2026-12-13T01:38:49Z",
+  "updatedAt": "2026-12-13T01:38:49Z"
 }

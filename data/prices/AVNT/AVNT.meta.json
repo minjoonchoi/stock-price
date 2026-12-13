@@ -2,14 +2,14 @@
   "ticker": "AVNT",
   "source": "yahoo",
   "firstDate": "1999-09-13",
-  "lastDate": "2026-12-09",
-  "records": 6838,
+  "lastDate": "2026-12-11",
+  "records": 6836,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-11",
+  "lastCorporateActionDate": "2026-12-11",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:8352b72f36befa98cec07cab4c9d37be7937d809e6a6b594d7af363491a71b20",
-  "priceDataHash": "sha256:cd24d59bf3d61f63a6370b699c6b8b89294828bef3588c89a62f3f0b375d7a1c",
-  "lastFullValidationAt": "2026-12-10T21:03:46Z",
-  "updatedAt": "2026-12-10T21:03:46Z"
+  "corporateActionHash": "sha256:94297bc80273d81e1fff85b0301587ad70756708ce52c9de58ade76c47aab584",
+  "priceDataHash": "sha256:061887d75048c8d7c2d6718072381d9f67744244820b4a5810927dfd2e36dc5a",
+  "lastFullValidationAt": "2026-12-13T01:23:53Z",
+  "updatedAt": "2026-12-13T01:23:53Z"
 }
