@@ -2,14 +2,14 @@
   "ticker": "DAR",
   "source": "yahoo",
   "firstDate": "1994-09-09",
-  "lastDate": "2026-12-11",
-  "records": 8119,
+  "lastDate": "2026-12-14",
+  "records": 8120,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "1997-11-10",
   "lastSplitDate": "1997-11-10",
   "corporateActionHash": "sha256:c5d648de6aef48a26699de8f16756e3e8422a86e5d0d0ae66b197596e3417d10",
-  "priceDataHash": "sha256:15c5c91a9502e966a1d4db862f109600e5d32f45a1408ab446360bf1ca0b85cc",
+  "priceDataHash": "sha256:a0d24058d8bfbac5c8401639287e222539be46fc40008be6d4505bcdc05170aa",
   "lastFullValidationAt": "2026-12-13T01:41:29Z",
-  "updatedAt": "2026-12-13T01:41:29Z"
+  "updatedAt": "2026-12-15T20:28:34Z"
 }

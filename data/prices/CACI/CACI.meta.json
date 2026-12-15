@@ -2,14 +2,14 @@
   "ticker": "CACI",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-11",
-  "records": 11781,
+  "lastDate": "2026-12-14",
+  "records": 11782,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2001-12-07",
   "lastSplitDate": "2001-12-07",
   "corporateActionHash": "sha256:9722f32557bd5dbf2449c9ebc46f340252955a1d14cb6e452b367474e62b7f28",
-  "priceDataHash": "sha256:bf7dba3b775d670d7a0119f196bf4302dd0eaae569be0f4b732aa9102a4ca40f",
+  "priceDataHash": "sha256:a81f7886c23e6a620ce8d97422dcae891494015470d9aaf8d03288db645f4dd7",
   "lastFullValidationAt": "2026-12-13T01:31:17Z",
-  "updatedAt": "2026-12-13T01:31:17Z"
+  "updatedAt": "2026-12-15T20:23:28Z"
 }

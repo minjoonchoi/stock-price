@@ -1,14 +1,14 @@
 {
   "jobName": "collect-prices",
-  "runId": "2026-12-13",
-  "totalTargets": 1646,
+  "runId": "2026-12-15",
+  "totalTargets": 1644,
   "processedTargets": 500,
-  "lastProcessedTicker": "ENS",
+  "lastProcessedTicker": "ENSG",
   "cursorIndex": 500,
   "completed": false,
-  "secTickerHash": "sha256:54c4ab5f6aa3bec6fbde5d0712f7842731f68fff15e91437692469ffab62e219",
-  "universeHash": "sha256:944546d8d6a6deaa8f33d28e342aad2ce2aadb74ad68b83d13e0cf9d16804049",
+  "secTickerHash": "sha256:981271b1b99790bc5c29aad9b9384ad246439a9e8dce0d82443d0f6e2989f314",
+  "universeHash": "sha256:1aa11bbde967fd2faf9ddbf70287af120fbba97f5812614182160ab507c6acd4",
   "shardCount": 1,
-  "startedAt": "2026-12-13T01:13:29Z",
-  "updatedAt": "2026-12-13T01:46:49Z"
+  "startedAt": "2026-12-15T20:14:33Z",
+  "updatedAt": "2026-12-15T20:31:14Z"
 }
