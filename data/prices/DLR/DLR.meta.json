@@ -2,14 +2,14 @@
   "ticker": "DLR",
   "source": "yahoo",
   "firstDate": "2004-10-29",
-  "lastDate": "2026-12-14",
-  "records": 5564,
+  "lastDate": "2026-12-15",
+  "records": 5565,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:53d528efcb3df7dbd76cf68f2b33ecb2c4012bae2872cee8a516908c280492ab",
-  "priceDataHash": "sha256:73d0dcf91414ff9047ca8c9d20450c5f4c4e27c7f446c2017fb02fc3c452331d",
+  "corporateActionHash": "sha256:1362337cd33cb545783da532a165aed448fd344f03306a45f87c41a9f508c014",
+  "priceDataHash": "sha256:44b5f44b9476fdcfe2f738766da246aa313b7248409c69eb4a81b014e1a4d4aa",
   "lastFullValidationAt": "2026-12-13T01:43:17Z",
-  "updatedAt": "2026-12-15T20:29:28Z"
+  "updatedAt": "2026-12-16T21:56:28Z"
 }

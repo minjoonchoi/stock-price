@@ -2,14 +2,14 @@
   "ticker": "ARCC",
   "source": "yahoo",
   "firstDate": "2004-10-05",
-  "lastDate": "2026-12-14",
-  "records": 5571,
+  "lastDate": "2026-12-15",
+  "records": 5572,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:62b933c9a3c6786fc1ce98f2f38edf92b36d8467032c1eb080c0f6f5cb63c688",
-  "priceDataHash": "sha256:fb83473405d93f5cfb623d2b635597770bcf311ee02656efabdc98cbcddc037c",
+  "corporateActionHash": "sha256:e3c0d23e054c9d17c646a561149ee87d62b2bef447e4b7426ad4e6889417274c",
+  "priceDataHash": "sha256:3949b0bb43be758fff3f89e8cde9c6d91f1ba95754b1341a47404bd70f146a0e",
   "lastFullValidationAt": "2026-12-13T01:21:33Z",
-  "updatedAt": "2026-12-15T20:18:36Z"
+  "updatedAt": "2026-12-16T21:45:36Z"
 }

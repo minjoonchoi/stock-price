@@ -2,14 +2,14 @@
   "ticker": "AGM",
   "source": "yahoo",
   "firstDate": "1994-02-10",
-  "lastDate": "2026-12-14",
-  "records": 8007,
+  "lastDate": "2026-12-15",
+  "records": 8008,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "1999-08-02",
-  "corporateActionHash": "sha256:7b9589228ac26bcf5c18618dfb0523035c2631e7e1d59e7db73cad39781ebf71",
-  "priceDataHash": "sha256:2fe2e38dd5aee291238d087e19a3db39fef54e0613561381413620c482b6b8a9",
+  "corporateActionHash": "sha256:91b4aafcb3e4cbcf05e62de60e1f969b026c14a161f1bef0786749747f72fcc2",
+  "priceDataHash": "sha256:a44e14a02bda036bef55a0549d00846af4d1dd999d087164c33f1536740e39e9",
   "lastFullValidationAt": "2026-12-13T01:16:49Z",
-  "updatedAt": "2026-12-15T20:16:14Z"
+  "updatedAt": "2026-12-16T21:43:14Z"
 }

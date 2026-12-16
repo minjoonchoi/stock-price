@@ -2,14 +2,14 @@
   "ticker": "CVCO",
   "source": "yahoo",
   "firstDate": "2003-07-01",
-  "lastDate": "2026-12-14",
-  "records": 5902,
+  "lastDate": "2026-12-15",
+  "records": 5903,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2005-02-01",
   "lastSplitDate": "2005-02-01",
   "corporateActionHash": "sha256:656b4e8b530d3f73cb51b9413d4db5b0819da68c80de2b218bc3c4e32a1c7a25",
-  "priceDataHash": "sha256:c7cb67facc95ade21dd05da389585653429073e186280cb7e542aa5840a70abf",
+  "priceDataHash": "sha256:e2efa312f21db660aee90b7f7fd84dacc44d830da84378f35d1a6197cff3962c",
   "lastFullValidationAt": "2026-12-13T01:40:17Z",
-  "updatedAt": "2026-12-15T20:27:58Z"
+  "updatedAt": "2026-12-16T21:54:58Z"
 }

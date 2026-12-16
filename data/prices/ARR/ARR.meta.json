@@ -2,14 +2,14 @@
   "ticker": "ARR",
   "source": "yahoo",
   "firstDate": "2007-12-03",
-  "lastDate": "2026-12-14",
-  "records": 4678,
+  "lastDate": "2026-12-15",
+  "records": 4679,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-11-16",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "2023-10-02",
-  "corporateActionHash": "sha256:8c036375f4de151cf96a0394030e0da4402f55cd360c69c54a38cf909e1b35ca",
-  "priceDataHash": "sha256:c3c76342696a601dda0cf68cfba37ad9bccf90ef13c93320c9b27dbec7190260",
+  "corporateActionHash": "sha256:dac28719609b1c79e2c2ff77332e4294ad39c896d9b71a16c957b3ec4e9f6168",
+  "priceDataHash": "sha256:6cfdcb8e2d4032d7b356a295d5d9442dc1df35d8abd31b17cd38779561ed1e02",
   "lastFullValidationAt": "2026-12-13T01:22:09Z",
-  "updatedAt": "2026-12-15T20:18:54Z"
+  "updatedAt": "2026-12-16T21:45:54Z"
 }

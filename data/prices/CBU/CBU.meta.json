@@ -2,14 +2,14 @@
   "ticker": "CBU",
   "source": "yahoo",
   "firstDate": "1985-11-26",
-  "lastDate": "2026-12-14",
-  "records": 10133,
+  "lastDate": "2026-12-15",
+  "records": 10134,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "2004-04-13",
-  "corporateActionHash": "sha256:b6748eb67ad34cfa77cc1f0c530cd0b6c652899db65073e4d4c12b8968903042",
-  "priceDataHash": "sha256:4cc219cc350783be547e9a3ed33a170a2089b3c02abff0dcbab23a4570e02587",
+  "corporateActionHash": "sha256:06a7c213f5ca1085aed3df7a7e19718594e714cfb4ef168631d517339600cc37",
+  "priceDataHash": "sha256:1837be5e9a73c4df1768680a808dc7be9caf1090f78485c79d615c1951bb84a2",
   "lastFullValidationAt": "2026-12-13T01:32:33Z",
-  "updatedAt": "2026-12-15T20:24:06Z"
+  "updatedAt": "2026-12-16T21:51:06Z"
 }

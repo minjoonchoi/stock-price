@@ -2,14 +2,14 @@
   "ticker": "AMH",
   "source": "yahoo",
   "firstDate": "2013-08-01",
-  "lastDate": "2026-12-14",
-  "records": 3362,
+  "lastDate": "2026-12-15",
+  "records": 3363,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:0fb481c24499dcae4afdc08acd5eee785153269becf8c78fe3ccb2ece1210543",
-  "priceDataHash": "sha256:bf8da8ed3b2c691528222026d2f93d61de244595ab325c0c36fae9cf5a216525",
+  "corporateActionHash": "sha256:ffe604c29eb8730fd2cbc85ecc1c1e13c1cd62c2ec6132424777aae632903333",
+  "priceDataHash": "sha256:7ea0d885ccc34e9a01808d09c3b58340d5e24829f7b34ff0361dfead93e7fa85",
   "lastFullValidationAt": "2026-12-13T01:19:29Z",
-  "updatedAt": "2026-12-15T20:17:33Z"
+  "updatedAt": "2026-12-16T21:44:34Z"
 }
