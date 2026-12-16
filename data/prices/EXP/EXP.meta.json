@@ -2,14 +2,14 @@
   "ticker": "EXP",
   "source": "yahoo",
   "firstDate": "1994-04-12",
-  "lastDate": "2026-12-10",
-  "records": 8165,
+  "lastDate": "2026-12-14",
+  "records": 8153,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-14",
+  "lastCorporateActionDate": "2026-12-14",
   "lastSplitDate": "2006-02-27",
-  "corporateActionHash": "sha256:43881b8176c4a4895e716cde8653bbac61eff71481de305692c3f49fa094ddb4",
-  "priceDataHash": "sha256:5528b7e724e21c6181b850d84ffd40dd6c551e211bfda59ca743e3f31baa0545",
-  "lastFullValidationAt": "2026-12-05T09:02:02Z",
-  "updatedAt": "2026-12-11T16:23:02Z"
+  "corporateActionHash": "sha256:a22b2e3349f590d3d428ccd89881ac13d6cde33ecdef333a975cb3f11beab932",
+  "priceDataHash": "sha256:fe587cee55e64a00c502d2eab2eb021f76938f52fbd3014bd8c0d1225cdf77ee",
+  "lastFullValidationAt": "2026-12-16T12:22:24Z",
+  "updatedAt": "2026-12-16T12:22:24Z"
 }

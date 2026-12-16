@@ -2,14 +2,14 @@
   "ticker": "HRI",
   "source": "yahoo",
   "firstDate": "2006-11-16",
-  "lastDate": "2026-12-10",
-  "records": 5047,
+  "lastDate": "2026-12-14",
+  "records": 5048,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-02",
+  "lastCorporateActionDate": "2026-12-14",
   "lastSplitDate": "2016-07-01",
-  "corporateActionHash": "sha256:ece6f59204a1925127819015575fc148efb24614f99d6319508648c886844680",
-  "priceDataHash": "sha256:29b4c1cd0ccdddcca6e420467e5e80a6ce4b0ea3cd15a1d3fd568c75fc7d1dcf",
-  "lastFullValidationAt": "2026-12-05T09:13:42Z",
-  "updatedAt": "2026-12-11T16:28:58Z"
+  "corporateActionHash": "sha256:bcd8ab15fbc0e8f42627baf0d68c01c8ab6c784f4211757897d38d9b2331f85e",
+  "priceDataHash": "sha256:e47e57b5bec7e85f712056ffc679f738c7b9dcf0685c06fd29a70f04b84d0b89",
+  "lastFullValidationAt": "2026-12-16T12:34:04Z",
+  "updatedAt": "2026-12-16T12:34:04Z"
 }

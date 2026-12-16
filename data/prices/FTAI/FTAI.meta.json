@@ -1,15 +1,15 @@
 {
   "ticker": "FTAI",
   "source": "yahoo",
-  "firstDate": "2015-05-15",
-  "lastDate": "2026-12-10",
-  "records": 2910,
+  "firstDate": "2015-05-14",
+  "lastDate": "2026-12-14",
+  "records": 2913,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-10",
   "lastSplitDate": "2022-08-02",
   "corporateActionHash": "sha256:fe91e500f78f707391a7f1f65721b188699a70c909184969925b360914409de7",
-  "priceDataHash": "sha256:00b7a5c726516cdf7ba496f5a7320c63f4f667e6b5c37502a657e67bbfda1e9c",
-  "lastFullValidationAt": "2026-12-05T09:06:34Z",
-  "updatedAt": "2026-12-11T16:25:18Z"
+  "priceDataHash": "sha256:1cc151cb68bd31bac47486e09e8905402d8e6312a64dd6578b1da0a521dce8d6",
+  "lastFullValidationAt": "2026-12-16T12:26:56Z",
+  "updatedAt": "2026-12-16T12:26:56Z"
 }

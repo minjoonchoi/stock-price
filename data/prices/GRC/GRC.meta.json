@@ -1,15 +1,15 @@
 {
   "ticker": "GRC",
   "source": "yahoo",
-  "firstDate": "1980-03-17",
-  "lastDate": "2026-12-10",
-  "records": 11467,
+  "firstDate": "1980-03-18",
+  "lastDate": "2026-12-14",
+  "records": 11499,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "2013-12-11",
   "corporateActionHash": "sha256:51dd73abfbe879c634c80ff3588b1c945269c64b5a3170378773c8217be2c43e",
-  "priceDataHash": "sha256:d6bf4ed65d6f141a487a80e8cc66435690bef73e5dce8702b5f83214b3adc3aa",
-  "lastFullValidationAt": "2026-12-05T09:10:15Z",
-  "updatedAt": "2026-12-11T16:27:14Z"
+  "priceDataHash": "sha256:1255c4268d753cb3fda10932f195817a66783d35aa4898077de356d197c58944",
+  "lastFullValidationAt": "2026-12-16T12:30:36Z",
+  "updatedAt": "2026-12-16T12:30:36Z"
 }

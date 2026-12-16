@@ -1,15 +1,15 @@
 {
   "ticker": "INTC",
   "source": "yahoo",
-  "firstDate": "1980-03-17",
-  "lastDate": "2026-12-10",
-  "records": 11632,
+  "firstDate": "1980-03-18",
+  "lastDate": "2026-12-14",
+  "records": 11662,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2024-08-07",
   "lastSplitDate": "2000-07-31",
   "corporateActionHash": "sha256:1d3edb3d2d43c522777264013e020eb8e53b0d57c252227638f833b8f11f8326",
-  "priceDataHash": "sha256:677d432f5cdae92d12d8fe3479cc064cc1ea3a630457d88718b0614b3c065c30",
-  "lastFullValidationAt": "2026-12-05T09:17:13Z",
-  "updatedAt": "2026-12-11T16:30:46Z"
+  "priceDataHash": "sha256:640d1b9357cd26148e5251e84a0bf544cd85e9a0c5b13fbb5cae42fc101a1800",
+  "lastFullValidationAt": "2026-12-16T12:37:34Z",
+  "updatedAt": "2026-12-16T12:37:34Z"
 }

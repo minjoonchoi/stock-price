@@ -2,14 +2,14 @@
   "ticker": "EOG",
   "source": "yahoo",
   "firstDate": "1989-10-04",
-  "lastDate": "2026-12-10",
-  "records": 9248,
+  "lastDate": "2026-12-14",
+  "records": 9250,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-16",
   "lastSplitDate": "2014-04-01",
   "corporateActionHash": "sha256:1b5451cfaa5c0b74f47b9b500b2082334c14470b35ac928eb369069af7fc0bdd",
-  "priceDataHash": "sha256:95512857e58b1e2ae81ef7aa3f5b7eb261290900d84dc39bcc4520607b90aa21",
+  "priceDataHash": "sha256:e784208907a95aabe25aa6dea396749ff26736798cead8aa0eb951d8bc1f38e7",
   "lastFullValidationAt": "2026-12-11T16:21:54Z",
-  "updatedAt": "2026-12-11T16:21:54Z"
+  "updatedAt": "2026-12-16T12:20:22Z"
 }
