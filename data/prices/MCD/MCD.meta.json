@@ -2,14 +2,14 @@
   "ticker": "MCD",
   "source": "yahoo",
   "firstDate": "1966-07-05",
-  "lastDate": "2026-12-14",
-  "records": 15170,
+  "lastDate": "2026-12-16",
+  "records": 15172,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "1999-03-08",
   "corporateActionHash": "sha256:298af28bf397bb75a97603b72f023cf771e3c814b6cbf080ea06cb0467640744",
-  "priceDataHash": "sha256:b7fce50deb7dfdba2b75503a219ea9b0550d33fb34ab74b94b29865f467aa541",
+  "priceDataHash": "sha256:084b141232cbf23375b29e06af1c0dabfb4d68198b2c85a0388150b012d8763a",
   "lastFullValidationAt": "2026-12-16T12:47:29Z",
-  "updatedAt": "2026-12-16T12:47:29Z"
+  "updatedAt": "2026-12-17T07:26:42Z"
 }

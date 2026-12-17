@@ -2,14 +2,14 @@
   "ticker": "MIAX",
   "source": "yahoo",
   "firstDate": "2025-08-14",
-  "lastDate": "2026-12-14",
-  "records": 336,
+  "lastDate": "2026-12-16",
+  "records": 338,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:7593cc0ecee2b97ec3169d471d1c6f6ac9af9a07acbbc27139ac315057330637",
+  "priceDataHash": "sha256:44a02e664076388585e94703f3c0903a75d430487db03618ff5d5442b4fdac17",
   "lastFullValidationAt": "2026-12-16T12:49:08Z",
-  "updatedAt": "2026-12-16T12:49:08Z"
+  "updatedAt": "2026-12-17T07:27:32Z"
 }

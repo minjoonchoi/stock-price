@@ -2,14 +2,14 @@
   "ticker": "FCX",
   "source": "yahoo",
   "firstDate": "1995-07-10",
-  "lastDate": "2026-12-14",
-  "records": 7882,
+  "lastDate": "2026-12-16",
+  "records": 7884,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-15",
   "lastSplitDate": "2011-02-02",
   "corporateActionHash": "sha256:ba909bd179657105694b88411aa169d18bee8e6a7d36c5e522ad3260e520444c",
-  "priceDataHash": "sha256:b21e01f43729663623dc2ad380c817dcfa722d18f84ed2dd87f7f18eec784e4e",
+  "priceDataHash": "sha256:d15ee79cef30cd21f0aae7aba052d1bd55291abd9858b846867c1553da664aa7",
   "lastFullValidationAt": "2026-12-16T12:23:48Z",
-  "updatedAt": "2026-12-16T12:23:48Z"
+  "updatedAt": "2026-12-17T07:14:40Z"
 }

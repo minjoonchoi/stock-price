@@ -2,14 +2,14 @@
   "ticker": "LOB",
   "source": "yahoo",
   "firstDate": "2015-07-23",
-  "lastDate": "2026-12-14",
-  "records": 2866,
+  "lastDate": "2026-12-16",
+  "records": 2868,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:58ffd8a90f7fe56ea5dd5bac5128b4dfacda8d4e5fc7d05b13317e1ce018346e",
-  "priceDataHash": "sha256:fa18530ea38905ee8aea4b0958e6fa82fb94a4ae132b534b4602a55215b57f3a",
+  "priceDataHash": "sha256:bad41a88e08ff9ce9a8dbc5fcd128e9ccb0f407dc1b722b0f319e03b007e3f5c",
   "lastFullValidationAt": "2026-12-16T12:44:54Z",
-  "updatedAt": "2026-12-16T12:44:54Z"
+  "updatedAt": "2026-12-17T07:25:20Z"
 }

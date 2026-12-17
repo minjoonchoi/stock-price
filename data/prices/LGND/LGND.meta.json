@@ -2,14 +2,14 @@
   "ticker": "LGND",
   "source": "yahoo",
   "firstDate": "1992-11-18",
-  "lastDate": "2026-12-14",
-  "records": 8548,
+  "lastDate": "2026-12-16",
+  "records": 8550,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2022-11-02",
   "lastSplitDate": "2022-11-02",
   "corporateActionHash": "sha256:90f9db9fb22dc3ab390e2fe1c1f1b2c07399bbce09e731f246b0d531f8dc4359",
-  "priceDataHash": "sha256:71d19e86295cd23eb7ea4d0c30e4e27585479ccebe721c7b4d8a5ec892186537",
+  "priceDataHash": "sha256:69d1acd124be3a712642a203224147dcee46a47d7612d9d113ea6473513d8981",
   "lastFullValidationAt": "2026-12-16T12:43:22Z",
-  "updatedAt": "2026-12-16T12:43:22Z"
+  "updatedAt": "2026-12-17T07:24:34Z"
 }

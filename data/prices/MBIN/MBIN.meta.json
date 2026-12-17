@@ -2,14 +2,14 @@
   "ticker": "MBIN",
   "source": "yahoo",
   "firstDate": "2017-10-27",
-  "lastDate": "2026-12-14",
-  "records": 2294,
+  "lastDate": "2026-12-16",
+  "records": 2296,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "2022-01-18",
-  "corporateActionHash": "sha256:b9d595942953396dd5070007c406186d67ee5576025e0d6a8c779ba2e5dc3209",
-  "priceDataHash": "sha256:816be4d4ebe1cd26b1673ad8bd8ec34b4589b29737e9c2582c3e77af4ad53a32",
+  "corporateActionHash": "sha256:7fe10808de99ad2e108864068243c92eeacfec53138addc45310a7fef8c038ab",
+  "priceDataHash": "sha256:74bf6d18211a50decec6d6086e390809a6c0eb0f0741978a36f504a64c33e1e3",
   "lastFullValidationAt": "2026-12-16T12:47:16Z",
-  "updatedAt": "2026-12-16T12:47:16Z"
+  "updatedAt": "2026-12-17T07:26:36Z"
 }

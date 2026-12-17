@@ -2,14 +2,14 @@
   "ticker": "MMSI",
   "source": "yahoo",
   "firstDate": "1990-05-14",
-  "lastDate": "2026-12-14",
-  "records": 9214,
+  "lastDate": "2026-12-16",
+  "records": 9216,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2011-05-06",
   "lastSplitDate": "2011-05-06",
   "corporateActionHash": "sha256:90afe492666a4c2d2f8b3a518cd1288ef4bdcdfd75ef2d01e06ff8d5e08a5723",
-  "priceDataHash": "sha256:bbdf083af4322ffcb6472c629bdbe189f24ae7d27ec7efea0cc24e37cfdb9bd3",
+  "priceDataHash": "sha256:f911cfbdc909951a8dd76b787ea9fc238d45f71aaf8d5c5f67662001cbe43f48",
   "lastFullValidationAt": "2026-12-16T12:50:00Z",
-  "updatedAt": "2026-12-16T12:50:00Z"
+  "updatedAt": "2026-12-17T07:27:58Z"
 }

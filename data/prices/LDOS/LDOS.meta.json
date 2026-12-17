@@ -2,14 +2,14 @@
   "ticker": "LDOS",
   "source": "yahoo",
   "firstDate": "2006-10-17",
-  "lastDate": "2026-12-14",
-  "records": 5069,
+  "lastDate": "2026-12-16",
+  "records": 5071,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "2013-09-30",
-  "corporateActionHash": "sha256:c3ddab0067cee9d413c86d4d84f65febd6819a773c7c7f2a4ebe6cc9f28421d3",
-  "priceDataHash": "sha256:c7353059960e0eb600ffccb9f041e71da3aeca513d334533a0826cafd7061d9a",
+  "corporateActionHash": "sha256:91ef324bd5e04e682624f4b4ad5b05da2ddffb0edb109f2efe6ce876f4541295",
+  "priceDataHash": "sha256:d9b9545b34fd104ebbb3fa29b832931b481c20af10161e1603296c1418b40abd",
   "lastFullValidationAt": "2026-12-16T12:42:42Z",
-  "updatedAt": "2026-12-16T12:42:42Z"
+  "updatedAt": "2026-12-17T07:24:14Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "EXLS",
   "source": "yahoo",
   "firstDate": "2006-10-20",
-  "lastDate": "2026-12-14",
-  "records": 5068,
+  "lastDate": "2026-12-16",
+  "records": 5070,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2023-08-02",
   "lastSplitDate": "2023-08-02",
   "corporateActionHash": "sha256:6a23c56a386b80158d04a6992717fb2f229d6684915d3f47bccd260bbae4ac8e",
-  "priceDataHash": "sha256:66820fe1f9ff3bc8df534a3514362e71c276e31d28799f4db916531b3e46fb78",
+  "priceDataHash": "sha256:7ffa13b0c969c9cd6d468327faaa36d9f9dc499785162d81987daca07979604d",
   "lastFullValidationAt": "2026-12-16T12:22:20Z",
-  "updatedAt": "2026-12-16T12:22:20Z"
+  "updatedAt": "2026-12-17T07:13:56Z"
 }

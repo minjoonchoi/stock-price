@@ -2,14 +2,14 @@
   "ticker": "EXR",
   "source": "yahoo",
   "firstDate": "2004-08-16",
-  "lastDate": "2026-12-14",
-  "records": 5613,
+  "lastDate": "2026-12-16",
+  "records": 5615,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:c8e5c71ca382e7c6d6f751b108b79de38853502bd81b71dc397d553a0af03ec6",
-  "priceDataHash": "sha256:3cbff05182a43dacf424a856da7a8e0d8639b1604cd73e4e22fa7012017c0eb0",
+  "corporateActionHash": "sha256:a1e1a48f91f8375b7589717dd50ec05d3aba390d9cf8feb940e0bd31733b5ba5",
+  "priceDataHash": "sha256:5f1b7d3b0039a18f4f11b7165c8d9401cdf2e00b0740d5b2ea6449a9efae3eb6",
   "lastFullValidationAt": "2026-12-16T12:22:40Z",
-  "updatedAt": "2026-12-16T12:22:40Z"
+  "updatedAt": "2026-12-17T07:14:06Z"
 }

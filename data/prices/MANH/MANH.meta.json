@@ -2,14 +2,14 @@
   "ticker": "MANH",
   "source": "yahoo",
   "firstDate": "1998-04-23",
-  "lastDate": "2026-12-14",
-  "records": 7206,
+  "lastDate": "2026-12-16",
+  "records": 7208,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2014-01-13",
   "lastSplitDate": "2014-01-13",
   "corporateActionHash": "sha256:63c14f6b02b71b8672003442c6c69c47ff186386e77142bdf8f6cdeaea5c2a3b",
-  "priceDataHash": "sha256:89b7e9319a167ba80364f4296cbb402943c1a8f29a005bce38b6698a1160fefd",
+  "priceDataHash": "sha256:30090ec87d3591490818da1d685b4d594281a6c24ea57aa0de29ce6759846930",
   "lastFullValidationAt": "2026-12-16T12:46:44Z",
-  "updatedAt": "2026-12-16T12:46:44Z"
+  "updatedAt": "2026-12-17T07:26:20Z"
 }

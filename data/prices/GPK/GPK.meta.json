@@ -2,14 +2,14 @@
   "ticker": "GPK",
   "source": "yahoo",
   "firstDate": "1992-12-10",
-  "lastDate": "2026-12-14",
-  "records": 8546,
+  "lastDate": "2026-12-16",
+  "records": 8548,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "2000-01-03",
-  "corporateActionHash": "sha256:528e1064cd7db90945e41ef13a23035854dcbbc91a696aedd41ea1a54a00377a",
-  "priceDataHash": "sha256:626072eea91fb57dd126646e682edf62cfa8e1d8167c7dbd90c5c0f754b2e83a",
+  "corporateActionHash": "sha256:6b57ca58c24ed1d17390ad611fa71611931609f5e1f942cb11d072522e9631c1",
+  "priceDataHash": "sha256:baba247e73e57f397cb456551d760c647d869f1fd2e672cb4fa4db51e2b94647",
   "lastFullValidationAt": "2026-12-11T16:27:06Z",
-  "updatedAt": "2026-12-16T12:30:20Z"
+  "updatedAt": "2026-12-17T07:17:58Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "FIG",
   "source": "yahoo",
   "firstDate": "2025-07-31",
-  "lastDate": "2026-12-14",
-  "records": 346,
+  "lastDate": "2026-12-16",
+  "records": 348,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:4d8041df44a26c23c70ee4415563cc6bb258d6455fc5f5763d727f8259d486ea",
+  "priceDataHash": "sha256:96a553b693ce4906468c09846ede37ec2b76c1ab37ac5a3ab4073804bbd72fbf",
   "lastFullValidationAt": "2026-12-16T12:24:36Z",
-  "updatedAt": "2026-12-16T12:24:36Z"
+  "updatedAt": "2026-12-17T07:15:04Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "MRK",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-14",
-  "records": 16244,
+  "lastDate": "2026-12-16",
+  "records": 16246,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "2021-06-03",
-  "corporateActionHash": "sha256:08e8c0385e6a5d3db82e82449c31c75aac6599cedb592d5c0bfe7cfb319d85bc",
-  "priceDataHash": "sha256:8eec7586f69ec80bc437cd62b1f4825ab46e3f03b330856c6c142586dc3fdb3e",
+  "corporateActionHash": "sha256:9d79af5e207c9a94c6850106be41bf3544026f4851afeb66aef2df6eff791f71",
+  "priceDataHash": "sha256:b904a1c15355f5bf58758d4dd64af5bb937e91b25440577b26f4d6580d7cec2e",
   "lastFullValidationAt": "2026-12-16T12:50:59Z",
-  "updatedAt": "2026-12-16T12:50:59Z"
+  "updatedAt": "2026-12-17T07:28:28Z"
 }

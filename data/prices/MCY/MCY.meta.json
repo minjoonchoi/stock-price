@@ -2,14 +2,14 @@
   "ticker": "MCY",
   "source": "yahoo",
   "firstDate": "1985-11-20",
-  "lastDate": "2026-12-14",
-  "records": 10167,
+  "lastDate": "2026-12-16",
+  "records": 10169,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-10",
   "lastSplitDate": "1997-10-10",
   "corporateActionHash": "sha256:326d06f6771e5435880143c2e5b45a87df7e10944861b3d862d30f79882f7556",
-  "priceDataHash": "sha256:bb000c272762b0fea5aa2d1a577eee9b8f0577ae5fab61ca0545f2e24402966f",
+  "priceDataHash": "sha256:ba1737965822c98966c0c1e7e59bdfe3400c01d6adbc0073c153fc7296cb51f4",
   "lastFullValidationAt": "2026-12-16T12:47:52Z",
-  "updatedAt": "2026-12-16T12:47:52Z"
+  "updatedAt": "2026-12-17T07:26:54Z"
 }

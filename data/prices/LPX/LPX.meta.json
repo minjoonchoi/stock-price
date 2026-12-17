@@ -2,14 +2,14 @@
   "ticker": "LPX",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-14",
-  "records": 11683,
+  "lastDate": "2026-12-16",
+  "records": 11685,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-20",
   "lastSplitDate": "1993-06-09",
   "corporateActionHash": "sha256:2bd21b75690e466046c638f2021743cfc58d3156f637e75d6dc153e9f2cf7f85",
-  "priceDataHash": "sha256:6b5209adbe97251a648d6e2b76f7d3cef524a34385dfa869e438ba13dd3bcb5d",
+  "priceDataHash": "sha256:0cd085b5c8eb040c98407fc9d10375f9c5c47baef60431ce815437a636c97766",
   "lastFullValidationAt": "2026-12-16T12:45:18Z",
-  "updatedAt": "2026-12-16T12:45:18Z"
+  "updatedAt": "2026-12-17T07:25:32Z"
 }

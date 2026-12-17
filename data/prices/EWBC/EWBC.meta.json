@@ -2,14 +2,14 @@
   "ticker": "EWBC",
   "source": "yahoo",
   "firstDate": "1999-02-03",
-  "lastDate": "2026-12-14",
-  "records": 6990,
+  "lastDate": "2026-12-16",
+  "records": 6992,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-02",
   "lastSplitDate": "2004-06-22",
   "corporateActionHash": "sha256:266a1ffe93a70e33c2d04892999ac3f45e6fda7303494598b1e1bbf8729c1c5f",
-  "priceDataHash": "sha256:59f478ff553091305df47a8634943d1adf9278631c7b837cecbd7cfb0ccb0f10",
+  "priceDataHash": "sha256:b0932b2f6670295350f195626e075e280f5dec0777d3e205238cd91f157c41dc",
   "lastFullValidationAt": "2026-12-16T12:22:00Z",
-  "updatedAt": "2026-12-16T12:22:00Z"
+  "updatedAt": "2026-12-17T07:13:46Z"
 }

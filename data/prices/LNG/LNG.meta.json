@@ -2,14 +2,14 @@
   "ticker": "LNG",
   "source": "yahoo",
   "firstDate": "1994-04-04",
-  "lastDate": "2026-12-14",
-  "records": 8230,
+  "lastDate": "2026-12-16",
+  "records": 8232,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-09",
   "lastSplitDate": "2005-04-25",
   "corporateActionHash": "sha256:d5596677de11d9a9680d3c56afd10d222fb363d4313cbe3207e00c7b29c7be5e",
-  "priceDataHash": "sha256:ef1a35cfbb359ad5d1006dbfc0f146c73830da38190e73a977343ecbc4dfc4fb",
+  "priceDataHash": "sha256:5a2cd313a3d15866cbac2f94e5c245b1b547336beaf4cb1ca24af82ba338a924",
   "lastFullValidationAt": "2026-12-16T12:44:38Z",
-  "updatedAt": "2026-12-16T12:44:38Z"
+  "updatedAt": "2026-12-17T07:25:12Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "HAL",
   "source": "yahoo",
   "firstDate": "1972-06-01",
-  "lastDate": "2026-12-14",
-  "records": 13650,
+  "lastDate": "2026-12-16",
+  "records": 13652,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-02",
   "lastSplitDate": "2006-07-17",
   "corporateActionHash": "sha256:4a4552dc3fe958ed0efca20feef6f09392b28d4e0941f09e9d1273d024e1bb58",
-  "priceDataHash": "sha256:b06fcfab4f467961df5a6140474c1e254b637e259f29fa1498f4641ede93c396",
+  "priceDataHash": "sha256:26a28b481cf701cebb45d8c05c7edf205c474b09b53397baf9959b331740c77a",
   "lastFullValidationAt": "2026-12-16T12:31:33Z",
-  "updatedAt": "2026-12-16T12:31:33Z"
+  "updatedAt": "2026-12-17T07:18:34Z"
 }

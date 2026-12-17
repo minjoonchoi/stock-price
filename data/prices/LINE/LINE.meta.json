@@ -2,14 +2,14 @@
   "ticker": "LINE",
   "source": "yahoo",
   "firstDate": "2024-07-25",
-  "lastDate": "2026-12-14",
-  "records": 600,
+  "lastDate": "2026-12-16",
+  "records": 602,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-30",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:c4b3d20b77ef051e35cb6bcda4da114c0595e2bfcf4428583aded70d6a92667c",
-  "priceDataHash": "sha256:bc2e25f62a8aed8c98e74308687f7cf7dd74916752e8fd01ecb6d27182b1a2ba",
+  "priceDataHash": "sha256:f469881af9495dacfeb525cb63612fd16e3e85d0bf911e82bda10df5dfdced05",
   "lastFullValidationAt": "2026-12-16T12:43:58Z",
-  "updatedAt": "2026-12-16T12:43:58Z"
+  "updatedAt": "2026-12-17T07:24:52Z"
 }

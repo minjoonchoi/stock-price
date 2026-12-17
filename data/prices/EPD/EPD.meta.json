@@ -2,14 +2,14 @@
   "ticker": "EPD",
   "source": "yahoo",
   "firstDate": "1998-07-28",
-  "lastDate": "2026-12-14",
-  "records": 7126,
+  "lastDate": "2026-12-16",
+  "records": 7128,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-30",
   "lastSplitDate": "2014-08-22",
   "corporateActionHash": "sha256:6c7b30219a60ba33af8082a7384256df16774f9c8d1a9929e0a1508e94446673",
-  "priceDataHash": "sha256:ea69cc349a51a6d3ed442b5e428cd7788162cee587097d050a705a1b593c9a77",
+  "priceDataHash": "sha256:e73ed6147e8bfb124bc119be3f13ed1886857e3bcc1e0311fcbd6f5efffb3118",
   "lastFullValidationAt": "2026-12-16T12:20:30Z",
-  "updatedAt": "2026-12-16T12:20:30Z"
+  "updatedAt": "2026-12-17T07:12:58Z"
 }

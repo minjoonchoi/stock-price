@@ -2,14 +2,14 @@
   "ticker": "GT",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-14",
-  "records": 16221,
+  "lastDate": "2026-12-16",
+  "records": 16223,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2020-01-31",
   "lastSplitDate": "1993-05-05",
   "corporateActionHash": "sha256:e88bfd018aac93f09b3e2274482fd7772223e6d68d8bf5f9d43ae3e065240e4d",
-  "priceDataHash": "sha256:073b84171eba6d0239a4270205bb1067372a593e6325da5602173aa9b3b2a06f",
+  "priceDataHash": "sha256:71290111a16958e03d6bc30e61f68a305b496944444c01d491f09450376b2f6f",
   "lastFullValidationAt": "2026-12-16T12:30:57Z",
-  "updatedAt": "2026-12-16T12:30:57Z"
+  "updatedAt": "2026-12-17T07:18:16Z"
 }

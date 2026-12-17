@@ -2,14 +2,14 @@
   "ticker": "IDT",
   "source": "yahoo",
   "firstDate": "2001-05-16",
-  "lastDate": "2026-12-14",
-  "records": 6421,
+  "lastDate": "2026-12-16",
+  "records": 6423,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-14",
   "lastSplitDate": "2013-08-01",
   "corporateActionHash": "sha256:3688cfdf8bab5c078942a1b36b60b792dc9226034dc90ce5934dad209ce1dc68",
-  "priceDataHash": "sha256:ed52670d534fdd93a162ad59e3430e9c6cb0dd505f0f7f00e8477f196bbee122",
+  "priceDataHash": "sha256:345b9cdcb833dd6f754bcb4292ab54c22ed5ea0d0d9843e95bff46cae06237f5",
   "lastFullValidationAt": "2026-12-16T12:36:16Z",
-  "updatedAt": "2026-12-16T12:36:16Z"
+  "updatedAt": "2026-12-17T07:20:56Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "IBP",
   "source": "yahoo",
   "firstDate": "2014-02-13",
-  "lastDate": "2026-12-14",
-  "records": 3228,
+  "lastDate": "2026-12-16",
+  "records": 3230,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:54f0dc59f4aa181375f118a0fbf7ca5d70b07aafefea8ab295ddeb6c9022549b",
-  "priceDataHash": "sha256:936094dd3e6b2157cc7efbee705bea85cce50ca61d2920d997bdb371a1963aeb",
+  "corporateActionHash": "sha256:c1e6f9e1152555b1d733389de87e659ce1b023547ea0b50987b4d870cd1e7b24",
+  "priceDataHash": "sha256:ee0f25eab810e4c6eac7ee9327ba8125c42a820a3ab79c985bfa4fd116a93400",
   "lastFullValidationAt": "2026-12-16T12:35:48Z",
-  "updatedAt": "2026-12-16T12:35:48Z"
+  "updatedAt": "2026-12-17T07:20:42Z"
 }

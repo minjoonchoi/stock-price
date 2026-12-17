@@ -2,14 +2,14 @@
   "ticker": "HCA",
   "source": "yahoo",
   "firstDate": "2011-03-10",
-  "lastDate": "2026-12-14",
-  "records": 3965,
+  "lastDate": "2026-12-16",
+  "records": 3967,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-16",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:555968c1eec3165fc264cb73e7e0cb5ead3b8128c15fe8a4181b371b09a6c19a",
-  "priceDataHash": "sha256:ff73fdb8969b464b192bb965c50e320e996e1c9789f1aaa441dc3172c2ee898b",
+  "corporateActionHash": "sha256:2be368823e7cbc2fb5c501ed052546035467c783c52d22559c71bab06b080792",
+  "priceDataHash": "sha256:203f3a670382ac22ea53e6baf4858a87294c82398b79443af2d141fc6132985d",
   "lastFullValidationAt": "2026-12-16T12:32:04Z",
-  "updatedAt": "2026-12-16T12:32:04Z"
+  "updatedAt": "2026-12-17T07:18:50Z"
 }

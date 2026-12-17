@@ -2,14 +2,14 @@
   "ticker": "KMX",
   "source": "yahoo",
   "firstDate": "1997-02-04",
-  "lastDate": "2026-12-14",
-  "records": 7512,
+  "lastDate": "2026-12-16",
+  "records": 7514,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2007-03-27",
   "lastSplitDate": "2007-03-27",
   "corporateActionHash": "sha256:9bf3d8886352192e7b62e88dfdf8784c4284ec1ac20f639e6e54ae483af0aebd",
-  "priceDataHash": "sha256:091ed54bdc33ae83e533e350da9a84e461d740ae358ead3299aa297f3ad3bf3a",
+  "priceDataHash": "sha256:641ddb54fa09a2ad8cb4fcfd92cddd36c7d9bead691d39c4e477260445a096e7",
   "lastFullValidationAt": "2026-12-16T12:41:04Z",
-  "updatedAt": "2026-12-16T12:41:04Z"
+  "updatedAt": "2026-12-17T07:23:22Z"
 }
