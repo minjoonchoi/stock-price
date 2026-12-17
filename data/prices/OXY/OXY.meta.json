@@ -2,14 +2,14 @@
   "ticker": "OXY",
   "source": "yahoo",
   "firstDate": "1981-12-31",
-  "lastDate": "2026-12-11",
-  "records": 11206,
+  "lastDate": "2026-12-16",
+  "records": 11209,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-10",
   "lastSplitDate": "2016-02-25",
   "corporateActionHash": "sha256:6ea6c14a14a405995f53992ca902e939112cd8c11a6f9a09d7a7647bc47dadd8",
-  "priceDataHash": "sha256:452228a61a65bd79fd39019814b8ee468525f9df8b00578c806f9c7979d56e43",
+  "priceDataHash": "sha256:9a8bab6f61935519b494b2d84131c8bca1c07ec86f668dd1f254f3f0c5305282",
   "lastFullValidationAt": "2026-12-12T08:57:02Z",
-  "updatedAt": "2026-12-12T08:57:02Z"
+  "updatedAt": "2026-12-17T14:17:17Z"
 }

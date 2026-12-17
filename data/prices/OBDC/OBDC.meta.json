@@ -2,14 +2,14 @@
   "ticker": "OBDC",
   "source": "yahoo",
   "firstDate": "2019-07-18",
-  "lastDate": "2026-12-11",
-  "records": 1858,
+  "lastDate": "2026-12-16",
+  "records": 1861,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:b762aa05e57382037a0f96332d6057c04e1a8bb0f733f1fb18c746248d47eb55",
-  "priceDataHash": "sha256:801b522b1651f8939f6866d9970b57c8767671e16accb2f197ea540f5d0bbbe4",
+  "priceDataHash": "sha256:8303678f05c11e8db46d7a9e7d4cabe8ea7564063ca7ed7a4b15d755a27eb143",
   "lastFullValidationAt": "2026-12-12T08:54:26Z",
-  "updatedAt": "2026-12-12T08:54:26Z"
+  "updatedAt": "2026-12-17T14:15:59Z"
 }

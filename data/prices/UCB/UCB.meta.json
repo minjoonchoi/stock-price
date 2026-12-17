@@ -2,14 +2,14 @@
   "ticker": "UCB",
   "source": "yahoo",
   "firstDate": "2002-03-21",
-  "lastDate": "2026-12-11",
-  "records": 6196,
+  "lastDate": "2026-12-16",
+  "records": 6199,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "2011-06-20",
-  "corporateActionHash": "sha256:9dda348df37fd92fa1392e729e9a6b41cb854961f01ad920243f28d39b0e971a",
-  "priceDataHash": "sha256:bdb72b91d1299f88bdfd2f7d688890ff719dc700e4f3de6023dc25136443a0c8",
+  "corporateActionHash": "sha256:772d54f1f84e9909758094406e65d8d2330337c481bf937e3483effd2fc0fff0",
+  "priceDataHash": "sha256:3172dd2d8ac2ba7380a519fd853cae0fa9a78b7bab5519101993b0b7257e4f52",
   "lastFullValidationAt": "2026-12-12T09:21:58Z",
-  "updatedAt": "2026-12-12T09:21:58Z"
+  "updatedAt": "2026-12-17T14:29:43Z"
 }

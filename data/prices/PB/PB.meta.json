@@ -2,14 +2,14 @@
   "ticker": "PB",
   "source": "yahoo",
   "firstDate": "1998-11-12",
-  "lastDate": "2026-12-11",
-  "records": 7000,
+  "lastDate": "2026-12-16",
+  "records": 7003,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "2002-06-03",
-  "corporateActionHash": "sha256:62e0c6166006381e40d5bde71b9f8ea263df3e2c4668ed20896ba20987a8572f",
-  "priceDataHash": "sha256:f40b34f9d07888104612d8e7fe587629ec81822bfe5a627de9548426a97d414f",
+  "corporateActionHash": "sha256:09a6ebb6f9bde1662babcfc11cfbc641edac51a0b6046757f42da07c59442651",
+  "priceDataHash": "sha256:893dd861270e4d0e63c535768ca2197d83b13dd3539be305f6bcf36bfc6d4621",
   "lastFullValidationAt": "2026-12-12T08:58:02Z",
-  "updatedAt": "2026-12-12T08:58:02Z"
+  "updatedAt": "2026-12-17T14:17:47Z"
 }

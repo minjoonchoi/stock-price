@@ -2,14 +2,14 @@
   "ticker": "PII",
   "source": "yahoo",
   "firstDate": "1987-09-16",
-  "lastDate": "2026-12-11",
-  "records": 9827,
+  "lastDate": "2026-12-16",
+  "records": 9830,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2011-09-13",
   "corporateActionHash": "sha256:8ee31ba6c82d5cc6f346c6a0ba4e5407313b888baddd8610f767208ba6793449",
-  "priceDataHash": "sha256:8690fb01a731afc460a4bc54c651a566ae0e036d221e4e136b93db382853e725",
+  "priceDataHash": "sha256:840581e23d63e1491632b75c82d9a3dd33e8f7601ad9a2dc9e7190e012d73442",
   "lastFullValidationAt": "2026-12-12T09:00:02Z",
-  "updatedAt": "2026-12-12T09:00:02Z"
+  "updatedAt": "2026-12-17T14:18:47Z"
 }

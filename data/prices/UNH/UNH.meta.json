@@ -1,15 +1,15 @@
 {
   "ticker": "UNH",
   "source": "yahoo",
-  "firstDate": "1984-10-17",
-  "lastDate": "2026-12-04",
-  "records": 10599,
+  "firstDate": "1984-10-23",
+  "lastDate": "2026-12-16",
+  "records": 10576,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-14",
+  "lastCorporateActionDate": "2026-12-07",
   "lastSplitDate": "2005-05-31",
-  "corporateActionHash": "sha256:59fea3c9878e1c27130edda7091a32016544fe97d58ad15ee39a4e746205639b",
-  "priceDataHash": "sha256:99f5c565caf5be91206be849678f6128c0d15770556ae4fd801fb5e050bb2cbe",
-  "lastFullValidationAt": "2026-12-04T14:30:59Z",
-  "updatedAt": "2026-12-05T18:22:09Z"
+  "corporateActionHash": "sha256:31f492836b3e9db2f4059927a008b5c15cc9b9449261cab9f1514e3e8ac6609a",
+  "priceDataHash": "sha256:eac712ca6858fb724fa8f39f2b8da289966973a65359b43b8de6be16e334b32b",
+  "lastFullValidationAt": "2026-12-17T14:30:17Z",
+  "updatedAt": "2026-12-17T14:30:17Z"
 }

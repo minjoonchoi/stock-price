@@ -2,14 +2,14 @@
   "ticker": "RRC",
   "source": "yahoo",
   "firstDate": "1980-06-19",
-  "lastDate": "2026-12-11",
-  "records": 11711,
+  "lastDate": "2026-12-16",
+  "records": 11714,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-11",
+  "lastCorporateActionDate": "2026-12-14",
   "lastSplitDate": "2005-12-05",
-  "corporateActionHash": "sha256:6fc50af015cf034d08fc5a80b2d0e08e43979de69a9b1243048a8048a463337f",
-  "priceDataHash": "sha256:d276ed344a039fcafb3e08c179314b23535f288db8eece9b1b6f95dff7cbc8be",
+  "corporateActionHash": "sha256:a17ad5109bb7dc0f670df485979a3dea961defc1233d36c982bd40fd1dea3bd8",
+  "priceDataHash": "sha256:ff3656cdbdff48eaa39129d7705d8d332944866e50058bb4ccbeb76681b6d501",
   "lastFullValidationAt": "2026-12-12T09:07:42Z",
-  "updatedAt": "2026-12-12T09:07:42Z"
+  "updatedAt": "2026-12-17T14:22:37Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "TRNO",
   "source": "yahoo",
   "firstDate": "2010-02-10",
-  "lastDate": "2026-12-11",
-  "records": 4231,
+  "lastDate": "2026-12-16",
+  "records": 4234,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:c3f62434f0d83faefd2b839c580bba274942be5ce17b3687165878f4c9a658e5",
-  "priceDataHash": "sha256:5088dae4c3c7ab1c6304a05caf2a4f2d0937b1c587d180c5be3f2a49a6113447",
+  "corporateActionHash": "sha256:9015854376266cfccb68aeeedf15df85db08335bcf1573c368b442a768d1ddaf",
+  "priceDataHash": "sha256:0776efb11bd964d962c5285a7008d884f8f3c364e2a94670290b47b397e81da1",
   "lastFullValidationAt": "2026-12-12T09:20:06Z",
-  "updatedAt": "2026-12-12T09:20:06Z"
+  "updatedAt": "2026-12-17T14:28:47Z"
 }

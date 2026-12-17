@@ -2,14 +2,14 @@
   "ticker": "PPG",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-11",
-  "records": 11738,
+  "lastDate": "2026-12-16",
+  "records": 11741,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-10",
   "lastSplitDate": "2015-06-15",
   "corporateActionHash": "sha256:b796b4433c67b62dd754e25de5b634cec50765dc3d5b7cd2c59d3649e678f76d",
-  "priceDataHash": "sha256:b0d1f9aebde2fc35d155588ba3a389dd7cbf43cbc243871d8553e35e000397d1",
+  "priceDataHash": "sha256:d0bbbe9797077415be89348616c47d87338a12f8f5789454c694b80e180b5f38",
   "lastFullValidationAt": "2026-12-12T09:01:50Z",
-  "updatedAt": "2026-12-12T09:01:50Z"
+  "updatedAt": "2026-12-17T14:19:41Z"
 }

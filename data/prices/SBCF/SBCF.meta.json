@@ -2,14 +2,14 @@
   "ticker": "SBCF",
   "source": "yahoo",
   "firstDate": "1984-02-02",
-  "lastDate": "2026-12-11",
-  "records": 10517,
+  "lastDate": "2026-12-16",
+  "records": 10520,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "2013-12-13",
-  "corporateActionHash": "sha256:bf613092cd91914bc0df320f0d455e16f30ca97cebd44d4b91a38a2229d07b6a",
-  "priceDataHash": "sha256:456c358061e5302afe7ef675bacca36eefd2fd0fc4c2e4ebf23424d84f0574c4",
+  "corporateActionHash": "sha256:732389284a1327f1b6d82d45d5db569b291468d01913dfa8ffeaca6ace5ac6f6",
+  "priceDataHash": "sha256:0084fdaacdadbd7a423a60e2f5480853d8bbb57d6c492c1dc08af1bce846a0f7",
   "lastFullValidationAt": "2026-12-12T09:09:30Z",
-  "updatedAt": "2026-12-12T09:09:30Z"
+  "updatedAt": "2026-12-17T14:23:31Z"
 }

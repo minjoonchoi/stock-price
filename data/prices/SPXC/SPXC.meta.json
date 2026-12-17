@@ -2,14 +2,14 @@
   "ticker": "SPXC",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-11",
-  "records": 11748,
+  "lastDate": "2026-12-16",
+  "records": 11751,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2015-09-28",
   "lastSplitDate": "2015-09-28",
   "corporateActionHash": "sha256:9ddc7467e971743758df21320d77479c5985e2425a8e0baf820860ecad6daebb",
-  "priceDataHash": "sha256:312e6e38e264678394854482ebe377a4cfe73ff61210be2c648dec1266e8efd2",
+  "priceDataHash": "sha256:3121c49d593719806656f0d1f2977eb3a91128b96f02ed5263509822f17e6b12",
   "lastFullValidationAt": "2026-12-12T09:14:18Z",
-  "updatedAt": "2026-12-12T09:14:18Z"
+  "updatedAt": "2026-12-17T14:25:55Z"
 }

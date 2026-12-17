@@ -2,14 +2,14 @@
   "ticker": "PECO",
   "source": "yahoo",
   "firstDate": "2021-02-25",
-  "lastDate": "2026-12-11",
-  "records": 1457,
+  "lastDate": "2026-12-16",
+  "records": 1460,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-11-16",
+  "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:b303401c5692d281894c2f4e6ffd823faf3efd6bce0945b43c18545d141e7913",
-  "priceDataHash": "sha256:f0836dad588035cfb5a840e8eebc8370845045cc0a2d7019f2605cb58865f7a1",
+  "corporateActionHash": "sha256:28bf8c644ba1a2c43b323844915e752fe45b5ed0304e4bb065e3b033d665934b",
+  "priceDataHash": "sha256:fbb151d0dc20e80c5be32f6921396953d4d042ab205a5baa043fdecff7cee0db",
   "lastFullValidationAt": "2026-12-12T08:58:46Z",
-  "updatedAt": "2026-12-12T08:58:46Z"
+  "updatedAt": "2026-12-17T14:18:09Z"
 }

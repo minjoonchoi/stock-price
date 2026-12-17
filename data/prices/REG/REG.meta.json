@@ -2,14 +2,14 @@
   "ticker": "REG",
   "source": "yahoo",
   "firstDate": "1993-10-29",
-  "lastDate": "2026-12-11",
-  "records": 8269,
+  "lastDate": "2026-12-16",
+  "records": 8272,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-11",
+  "lastCorporateActionDate": "2026-12-14",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:4f982a181ab487ee6c874238b3558378c404f2a7caf9c3f7e158d56dae0eb811",
-  "priceDataHash": "sha256:861d77b9833d558f6a8e9519507a19680143810e21e97515c3eecdd825f1cc84",
+  "corporateActionHash": "sha256:9c4408900c3441f8565ecac1f193fe9142e6d48ebd75948a7f783417b711f5df",
+  "priceDataHash": "sha256:6e911240b37b1445a46d70fe6432ea8a5ffdb4afacd634164630019de8c83d73",
   "lastFullValidationAt": "2026-12-12T09:05:14Z",
-  "updatedAt": "2026-12-12T09:05:14Z"
+  "updatedAt": "2026-12-17T14:21:23Z"
 }

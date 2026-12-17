@@ -2,14 +2,14 @@
   "ticker": "TSN",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-11",
-  "records": 11561,
+  "lastDate": "2026-12-16",
+  "records": 11564,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "1997-02-18",
   "corporateActionHash": "sha256:e93ac902f82fbaeada04f01af27894be98dfb53b22945dcd9cf8138c980fd6dd",
-  "priceDataHash": "sha256:d8ce2e1a7384a011c8a0329adf1ad8d6afbd3c05721df138697d08f30851a512",
+  "priceDataHash": "sha256:76be242e08622be2b6699930f5ffc9580deaffe0b3c60465304fcf77b7a07633",
   "lastFullValidationAt": "2026-12-12T09:20:30Z",
-  "updatedAt": "2026-12-12T09:20:30Z"
+  "updatedAt": "2026-12-17T14:28:59Z"
 }

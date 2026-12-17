@@ -2,14 +2,14 @@
   "ticker": "TMUS",
   "source": "yahoo",
   "firstDate": "2007-04-19",
-  "lastDate": "2026-12-11",
-  "records": 4944,
+  "lastDate": "2026-12-16",
+  "records": 4947,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-25",
   "lastSplitDate": "2013-05-01",
   "corporateActionHash": "sha256:9264eee4dff16f88d40f88acfd6623def44bfad1fabaa750b5db8e06201a3dfb",
-  "priceDataHash": "sha256:05c6eecb3ea10d341608dac45151c92e2d6fda961967ad1cdbe015f384e26785",
+  "priceDataHash": "sha256:230b2f9b2e7b6db274c2cc951bb241a28692e2d5019fc9850ca4872bfd5b1611",
   "lastFullValidationAt": "2026-12-12T09:18:58Z",
-  "updatedAt": "2026-12-12T09:18:58Z"
+  "updatedAt": "2026-12-17T14:28:13Z"
 }
