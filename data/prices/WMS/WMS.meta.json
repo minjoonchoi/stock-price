@@ -2,14 +2,14 @@
   "ticker": "WMS",
   "source": "yahoo",
   "firstDate": "2014-07-25",
-  "lastDate": "2026-11-27",
-  "records": 3105,
+  "lastDate": "2026-12-16",
+  "records": 3118,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-01",
+  "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:5b96abfe21ba2c8cec55703336148c97b382735b30ca49fb2e622c286d5ee62a",
-  "priceDataHash": "sha256:d59960211386390b57cdc8a9ce39d10f4bc6a129de5ced330f464254940d4a7f",
-  "lastFullValidationAt": "2026-11-24T10:59:11Z",
-  "updatedAt": "2026-11-28T17:39:41Z"
+  "corporateActionHash": "sha256:4500048c9fe29798d6982e41dbba8aabaec7fbace8f26ad6e8f97e21a839ec61",
+  "priceDataHash": "sha256:5983adb794b59a3aca9965f653f5063c693ea75de011baa4fac2030dabe3e4bc",
+  "lastFullValidationAt": "2026-12-17T19:51:27Z",
+  "updatedAt": "2026-12-17T19:51:27Z"
 }

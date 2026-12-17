@@ -1,6 +1,15 @@
 {
-  "lastDate": "2026-07-02",
-  "records": 693,
-  "updatedAt": "2026-07-04T17:31:07Z",
-  "source": "yahoo"
+  "ticker": "VSTS",
+  "source": "yahoo",
+  "firstDate": "2023-09-27",
+  "lastDate": "2026-12-16",
+  "records": 809,
+  "backfillCompleted": true,
+  "adjustedSeriesValidated": true,
+  "lastCorporateActionDate": "2025-02-21",
+  "lastSplitDate": "",
+  "corporateActionHash": "sha256:d9691b67ca9898fa0bffc7c01d2df7a6154f039d7aa08f2c1383fca8074a1f14",
+  "priceDataHash": "sha256:bb7c6a9aeb53dd7cf143389e3eae7de014a09bfa0a089f2271ea6fa1ae9436a9",
+  "lastFullValidationAt": "2026-12-17T19:49:03Z",
+  "updatedAt": "2026-12-17T19:49:03Z"
 }

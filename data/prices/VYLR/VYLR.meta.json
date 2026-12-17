@@ -2,14 +2,14 @@
   "ticker": "VYLR",
   "source": "yahoo",
   "firstDate": "2026-10-01",
-  "lastDate": "2026-11-27",
-  "records": 41,
+  "lastDate": "2026-12-16",
+  "records": 54,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "",
+  "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:fd7e259b1b85f8e608be569c6405e25f37fd4e393c5ca75d41ad15e8e8eff260",
-  "lastFullValidationAt": "2026-11-24T10:57:11Z",
-  "updatedAt": "2026-11-28T17:38:41Z"
+  "corporateActionHash": "sha256:93ee295804fbf9c5b2c5a58d14f1e41bb1889d341c22b4cc583835e57526fff7",
+  "priceDataHash": "sha256:7d6b65bc306214d6a31b4536c35d3b865fe55ad9c78da2439fd6de3f04b1e28f",
+  "lastFullValidationAt": "2026-12-17T19:49:27Z",
+  "updatedAt": "2026-12-17T19:49:27Z"
 }

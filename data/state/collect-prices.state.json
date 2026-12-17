@@ -2,13 +2,13 @@
   "jobName": "collect-prices",
   "runId": "2026-12-16",
   "totalTargets": 1644,
-  "processedTargets": 1500,
-  "lastProcessedTicker": "UNH",
-  "cursorIndex": 1500,
-  "completed": false,
+  "processedTargets": 1644,
+  "lastProcessedTicker": "ZYME",
+  "cursorIndex": 1644,
+  "completed": true,
   "secTickerHash": "sha256:88da30130f5e2bba082426a52f2b816f56ccb9be4f92f63169ebf0024e6aa18f",
   "universeHash": "sha256:1aa11bbde967fd2faf9ddbf70287af120fbba97f5812614182160ab507c6acd4",
   "shardCount": 1,
   "startedAt": "2026-12-16T21:41:34Z",
-  "updatedAt": "2026-12-17T14:30:17Z"
+  "updatedAt": "2026-12-17T19:54:43Z"
 }
