@@ -2,14 +2,14 @@
   "ticker": "BEPC",
   "source": "yahoo",
   "firstDate": "2020-07-24",
-  "lastDate": "2026-12-15",
-  "records": 1606,
+  "lastDate": "2026-12-17",
+  "records": 1608,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-08",
   "lastSplitDate": "2020-12-14",
   "corporateActionHash": "sha256:6703b46adda0823e64d281d4307c0b8c4d46b743095d3b6c290c9ce948c37d34",
-  "priceDataHash": "sha256:caff75fe9f225577a48818a06a2b3dd5681447cc501526128f820697e8944604",
+  "priceDataHash": "sha256:9f8ae2425ed364f9979c64c3b507ee9b263e0578dc7449db3415fb2dfd094cf5",
   "lastFullValidationAt": "2026-12-13T01:26:53Z",
-  "updatedAt": "2026-12-16T21:48:16Z"
+  "updatedAt": "2026-12-18T06:35:07Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "CHD",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-15",
-  "records": 11619,
+  "lastDate": "2026-12-17",
+  "records": 11621,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "2016-09-02",
   "corporateActionHash": "sha256:9b44af51e08a3e7ca906a8387759da74ddf6e5838d6d55a89d9cbd58f2dbfc53",
-  "priceDataHash": "sha256:fdd66eea1677b1a9478486d01cd1cf3d7847cda3b40b5771d6b2510febda3142",
+  "priceDataHash": "sha256:65225785aa5fb285f14770708f37121fe1d75c53470888d3fd2c7846d82ffda3",
   "lastFullValidationAt": "2026-12-13T01:34:21Z",
-  "updatedAt": "2026-12-16T21:52:01Z"
+  "updatedAt": "2026-12-18T06:38:51Z"
 }

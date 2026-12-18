@@ -2,14 +2,14 @@
   "ticker": "AEIS",
   "source": "yahoo",
   "firstDate": "1995-11-17",
-  "lastDate": "2026-12-15",
-  "records": 7819,
+  "lastDate": "2026-12-17",
+  "records": 7821,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-23",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:32d8dfb20b80b8fa052f3f4d5200574928ebc5b54a6642a0b81d6a0b0655352a",
-  "priceDataHash": "sha256:96a76edccd7d51e10cdf4f9969d310d2354e5a2602b14ad2347f29f948b14d55",
+  "priceDataHash": "sha256:b66c1ce3f596be15c9a405ce6199bd41704e9d09c90924e35944d00a7e3269fe",
   "lastFullValidationAt": "2026-12-13T01:16:13Z",
-  "updatedAt": "2026-12-16T21:42:56Z"
+  "updatedAt": "2026-12-18T06:29:47Z"
 }

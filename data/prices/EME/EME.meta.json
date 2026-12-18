@@ -2,14 +2,14 @@
   "ticker": "EME",
   "source": "yahoo",
   "firstDate": "1995-01-10",
-  "lastDate": "2026-12-15",
-  "records": 8037,
+  "lastDate": "2026-12-17",
+  "records": 8039,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-15",
   "lastSplitDate": "2007-07-10",
   "corporateActionHash": "sha256:f7f172a17f004b30438c720235898f24add5b4350147003a941f0aedcff089a8",
-  "priceDataHash": "sha256:46dd009a7fe7663637c33d537f6aeb871c1e5195c13b8ab3efc62259097449db",
+  "priceDataHash": "sha256:095a319c6bebac820a4f86fba4767438b46902c96317d468f458a0e9bec5af7a",
   "lastFullValidationAt": "2026-12-13T01:46:33Z",
-  "updatedAt": "2026-12-16T21:58:04Z"
+  "updatedAt": "2026-12-18T06:44:55Z"
 }

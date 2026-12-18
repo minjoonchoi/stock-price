@@ -2,14 +2,14 @@
   "ticker": "ARES",
   "source": "yahoo",
   "firstDate": "2014-05-02",
-  "lastDate": "2026-12-15",
-  "records": 3167,
+  "lastDate": "2026-12-17",
+  "records": 3169,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-16",
+  "lastCorporateActionDate": "2026-12-17",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:2cf4ec0c1ab77f85ee3655e7f1c1460f61fcc6725e9e12f2bf0df336b50f94d6",
-  "priceDataHash": "sha256:729790538cb71875c4d0ab979feb9ea25c39da467c5f37749d4aa9563ba067e3",
+  "corporateActionHash": "sha256:149c89d8fb5a03e28be72481e8232bb3cd896ae7ea98689ac77c1f8aa3c1f399",
+  "priceDataHash": "sha256:8876b81bbdf5d3acc0aa389893ded7616af9d5ffd3036dddfacd3f27fd9d2a38",
   "lastFullValidationAt": "2026-12-13T01:21:45Z",
-  "updatedAt": "2026-12-16T21:45:42Z"
+  "updatedAt": "2026-12-18T06:32:33Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "CPT",
   "source": "yahoo",
   "firstDate": "1993-07-22",
-  "lastDate": "2026-12-15",
-  "records": 8366,
+  "lastDate": "2026-12-17",
+  "records": 8368,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-16",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:25d6249f301c4590592b0c2539054d3f529d3defc2e33e13b2b466dc957ab1d1",
-  "priceDataHash": "sha256:ccc6c927f61cdb851f4edb1a1875a2a4e1d7171ad07ed77e64130363011e6802",
+  "corporateActionHash": "sha256:65d1442381aa98391d6f8558f39bd1cdbd8cb966923a3a66268812f13f756203",
+  "priceDataHash": "sha256:83b67f5ec5de12d1d401069f3f6499eb5d15375aa4fb69d1bf9c2e5e36d40e8b",
   "lastFullValidationAt": "2026-12-13T01:38:17Z",
-  "updatedAt": "2026-12-16T21:53:58Z"
+  "updatedAt": "2026-12-18T06:40:49Z"
 }

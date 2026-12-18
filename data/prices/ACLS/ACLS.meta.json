@@ -2,14 +2,14 @@
   "ticker": "ACLS",
   "source": "yahoo",
   "firstDate": "2000-07-11",
-  "lastDate": "2026-12-15",
-  "records": 6648,
+  "lastDate": "2026-12-17",
+  "records": 6650,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2016-07-01",
   "lastSplitDate": "2016-07-01",
   "corporateActionHash": "sha256:38b70e6bd905f2ac35023b65b05a82da3f00c88fa1a73496968b05c7638c0b39",
-  "priceDataHash": "sha256:ce05ff61d7a73656fb7dec199a53213d145b5dab96ff755cad79fa955841fb43",
+  "priceDataHash": "sha256:62a0d8232610bc986e4d0865894942d76737be7944d5451dde90027f18a5e82b",
   "lastFullValidationAt": "2026-12-13T01:15:01Z",
-  "updatedAt": "2026-12-16T21:42:20Z"
+  "updatedAt": "2026-12-18T06:29:11Z"
 }

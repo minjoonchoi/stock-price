@@ -2,14 +2,14 @@
   "ticker": "AIG",
   "source": "yahoo",
   "firstDate": "1973-01-02",
-  "lastDate": "2026-12-15",
-  "records": 13071,
+  "lastDate": "2026-12-17",
+  "records": 13073,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-16",
+  "lastCorporateActionDate": "2026-12-16",
   "lastSplitDate": "2009-07-01",
-  "corporateActionHash": "sha256:67317731c1d1bd9ed71fde251f94556e0369cb3d98eb50becbb5e52b1e7d0793",
-  "priceDataHash": "sha256:79f07e768d342967a632872d7917ddff23c5891970c0c6c2957d8854b000f117",
+  "corporateActionHash": "sha256:c3ea30dff8a22ac7836c38333abccec079deb427dccb23062d50d87df9e1db3b",
+  "priceDataHash": "sha256:0a94fe0d148a98fef7eb5d70dcc1669cb44f6ed7c60a395cb17de54c16c20a5a",
   "lastFullValidationAt": "2026-12-13T01:17:09Z",
-  "updatedAt": "2026-12-16T21:43:25Z"
+  "updatedAt": "2026-12-18T06:30:15Z"
 }
