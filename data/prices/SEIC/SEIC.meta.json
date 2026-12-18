@@ -2,14 +2,14 @@
   "ticker": "SEIC",
   "source": "yahoo",
   "firstDate": "1981-03-25",
-  "lastDate": "2026-12-16",
-  "records": 11444,
+  "lastDate": "2026-12-17",
+  "records": 11445,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-06-08",
   "lastSplitDate": "2007-06-22",
   "corporateActionHash": "sha256:2625ad17c6ffb08f4e576516f783847d8b2138923a2f0b93ae83cf013e618b74",
-  "priceDataHash": "sha256:bc090c8375c19f4bd0729964372c53b318a739ff15c93f4abda866b4b5c34e80",
+  "priceDataHash": "sha256:f00a65cce1be3ff388346341e8db2ca39c8350d4cad4d86c42b8025fd2044fad",
   "lastFullValidationAt": "2026-12-12T09:10:06Z",
-  "updatedAt": "2026-12-17T14:23:49Z"
+  "updatedAt": "2026-12-18T19:56:28Z"
 }

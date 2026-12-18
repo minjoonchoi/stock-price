@@ -2,14 +2,14 @@
   "ticker": "NDAQ",
   "source": "yahoo",
   "firstDate": "2002-07-01",
-  "lastDate": "2026-12-16",
-  "records": 6147,
+  "lastDate": "2026-12-17",
+  "records": 6148,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2022-08-29",
   "corporateActionHash": "sha256:f1c8501830c9bb1c67f0827d36c0dcfbaa12075cf7b512e523996e02aaa358ff",
-  "priceDataHash": "sha256:0aafc6659c735904433a67a67f47a184c42dd8dda647d8128454047b44f324df",
+  "priceDataHash": "sha256:2396f98c3539285578a5e8c921edf158c214d8e6f5d98d12ce3df7767c5e60dd",
   "lastFullValidationAt": "2026-12-12T08:50:06Z",
-  "updatedAt": "2026-12-17T14:13:49Z"
+  "updatedAt": "2026-12-18T19:46:28Z"
 }

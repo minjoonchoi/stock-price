@@ -2,14 +2,14 @@
   "ticker": "RYN",
   "source": "yahoo",
   "firstDate": "1994-02-17",
-  "lastDate": "2026-12-16",
-  "records": 8199,
+  "lastDate": "2026-12-17",
+  "records": 8200,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-16",
+  "lastCorporateActionDate": "2026-12-17",
   "lastSplitDate": "2014-06-30",
-  "corporateActionHash": "sha256:78da6041446f814d50a9554a0cac85f71c8815db37741b4dfde5f58ae68c463a",
-  "priceDataHash": "sha256:5304a5fa295ae0b2d9df38743e1c16d91321baa3d538f0eb4c31425c082e705b",
+  "corporateActionHash": "sha256:ca5247fbfa5a24eb9f47fc20dfa72d12a0195423fd19fdc32954ce35dd5abf96",
+  "priceDataHash": "sha256:8e786a996ce215432c3ba09d8d9cd1b6dfa7e8cdfc50c6734fdf130b00d2d15a",
   "lastFullValidationAt": "2026-12-12T09:08:50Z",
-  "updatedAt": "2026-12-17T14:23:11Z"
+  "updatedAt": "2026-12-18T19:55:50Z"
 }
