@@ -1,6 +1,15 @@
 {
-  "lastDate": "2026-07-02",
-  "records": 2431,
-  "updatedAt": "2026-07-04T17:13:22Z",
-  "source": "yahoo"
+  "ticker": "GOLF",
+  "source": "yahoo",
+  "firstDate": "2016-10-28",
+  "lastDate": "2026-12-17",
+  "records": 2548,
+  "backfillCompleted": true,
+  "adjustedSeriesValidated": true,
+  "lastCorporateActionDate": "2026-12-04",
+  "lastSplitDate": "",
+  "corporateActionHash": "sha256:9c6fbe3585a391e812f9b33cb71cc06f71d65cdec340d152e341f09168e9c1cb",
+  "priceDataHash": "sha256:e787d2f65d25152a8252c2e94e9c50a17ffec13203cfbbf700b80ab21a9672ee",
+  "lastFullValidationAt": "2026-12-18T14:00:48Z",
+  "updatedAt": "2026-12-18T14:00:48Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "KO",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-16",
-  "records": 16256,
+  "lastDate": "2026-12-17",
+  "records": 16257,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2012-08-13",
   "corporateActionHash": "sha256:9752d08bd4b5f629d49e6c1e81551ac0e0addcc95b406fd4ed0924667b0523bd",
-  "priceDataHash": "sha256:a0ff49a35346e97bb1aa9c9b13fd43409091436499e75881c98db385cb533ab7",
+  "priceDataHash": "sha256:f2aaaabd72cd67f55ba7e46f20879a6e1050c58e0a7ed5377d7a3ca444218317",
   "lastFullValidationAt": "2026-12-16T12:41:29Z",
-  "updatedAt": "2026-12-17T07:23:34Z"
+  "updatedAt": "2026-12-18T14:06:40Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "IESC",
   "source": "yahoo",
   "firstDate": "1998-01-28",
-  "lastDate": "2026-12-16",
-  "records": 7267,
+  "lastDate": "2026-12-17",
+  "records": 7268,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-08-24",
   "lastSplitDate": "2026-08-24",
   "corporateActionHash": "sha256:99a16d37575ec858f51a0f194399609e196a984cbf1885f5e620bd02d84cfbdd",
-  "priceDataHash": "sha256:29789bce884e676a489ebad034a367db0f91776dcddf28203bd36e085451c0c3",
+  "priceDataHash": "sha256:e6a3322f6415b29f0f2bae7dd8f4f055d11bc12a597ab975c3ecf13f2f6ee0d3",
   "lastFullValidationAt": "2026-12-16T12:36:32Z",
-  "updatedAt": "2026-12-17T07:21:04Z"
+  "updatedAt": "2026-12-18T14:04:10Z"
 }

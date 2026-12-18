@@ -2,14 +2,14 @@
   "ticker": "FFIN",
   "source": "yahoo",
   "firstDate": "1993-11-01",
-  "lastDate": "2026-12-16",
-  "records": 8237,
+  "lastDate": "2026-12-17",
+  "records": 8238,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-14",
   "lastSplitDate": "2019-06-04",
   "corporateActionHash": "sha256:10b7498f5d9923d881020b9fa70f17186b83b643239f55c56af6bea39cc06085",
-  "priceDataHash": "sha256:4e558081c8bd4b3451e746ecdfecc3bf14d3fc4f83978165ffb558450c220a11",
+  "priceDataHash": "sha256:b56da4f46f1b3b4adc37121d9b3b31045754fb7796842c07d6e8bac90b268a83",
   "lastFullValidationAt": "2026-12-16T12:24:16Z",
-  "updatedAt": "2026-12-17T07:14:54Z"
+  "updatedAt": "2026-12-18T13:57:56Z"
 }
