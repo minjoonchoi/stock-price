@@ -2,14 +2,14 @@
   "ticker": "APD",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-17",
-  "records": 11722,
+  "lastDate": "2026-12-18",
+  "records": 11723,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-01",
   "lastSplitDate": "2016-10-03",
   "corporateActionHash": "sha256:17ae497dfa79e6fe1f3257dcac60380b77a01f09924657f41be0d8c3597a5281",
-  "priceDataHash": "sha256:1d4e2361d283f73636d1785ae2d6fcb89f0f1339f47e094afba9a2502c55e042",
+  "priceDataHash": "sha256:10c971a9931b73f6f83acc4a12a3d941300f00b5012423719296a310daf9ad3b",
   "lastFullValidationAt": "2026-12-13T01:20:45Z",
-  "updatedAt": "2026-12-18T06:32:03Z"
+  "updatedAt": "2026-12-19T06:17:15Z"
 }

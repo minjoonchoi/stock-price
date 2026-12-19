@@ -2,14 +2,14 @@
   "ticker": "AUGO",
   "source": "yahoo",
   "firstDate": "2025-07-16",
-  "lastDate": "2026-12-17",
-  "records": 360,
+  "lastDate": "2026-12-18",
+  "records": 361,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-18",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:0cc5da775abce63bc1a00599d07d33d930216447c7b741a28b8c84e25a637be1",
-  "priceDataHash": "sha256:0c2b680d08f74f5f3e72e20ec7d660cd0c49b5fe12f368aaf7134a304338ad44",
+  "priceDataHash": "sha256:8acdd5e6639b0528e5277387ce6e3b3af742eee907a721755d005d30207e06a2",
   "lastFullValidationAt": "2026-12-13T01:23:29Z",
-  "updatedAt": "2026-12-18T06:33:25Z"
+  "updatedAt": "2026-12-19T06:18:37Z"
 }

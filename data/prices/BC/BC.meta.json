@@ -2,14 +2,14 @@
   "ticker": "BC",
   "source": "yahoo",
   "firstDate": "1981-12-31",
-  "lastDate": "2026-12-17",
-  "records": 11229,
+  "lastDate": "2026-12-18",
+  "records": 11230,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-24",
   "lastSplitDate": "1987-06-10",
   "corporateActionHash": "sha256:ea549e631b2a8f289cac9bf7834ceb9b2e6614249b839910941e1cf3794d6f86",
-  "priceDataHash": "sha256:0f796c09ff609630849cfa8f2e7bd7d83af1edaf114ad6b14751cdefa3de9ff9",
+  "priceDataHash": "sha256:ed4812dd9cc0b76e7967885fb60a5e7fd3f5b85083dafd5ddbaa583c19375cc8",
   "lastFullValidationAt": "2026-12-13T01:26:09Z",
-  "updatedAt": "2026-12-18T06:34:45Z"
+  "updatedAt": "2026-12-19T06:20:01Z"
 }

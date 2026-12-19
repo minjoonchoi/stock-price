@@ -2,14 +2,14 @@
   "ticker": "AA",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-17",
-  "records": 16141,
+  "lastDate": "2026-12-18",
+  "records": 16142,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-27",
   "lastSplitDate": "2016-11-01",
   "corporateActionHash": "sha256:c3b0315e87f3de5c595cb2e5d60d0ee346fcf0444c9cf1ff24c610c46e087f70",
-  "priceDataHash": "sha256:046dad4bd3fca3bca798bbce9b545899bbe723f0135d8d7499aa6451b2f04ee8",
+  "priceDataHash": "sha256:ed4bc841bca4a0e97844599e1f50742e087b88257ced0a3fac22302e63982d27",
   "lastFullValidationAt": "2026-12-13T01:13:37Z",
-  "updatedAt": "2026-12-18T06:28:29Z"
+  "updatedAt": "2026-12-19T06:13:41Z"
 }
