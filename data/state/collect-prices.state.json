@@ -2,13 +2,13 @@
   "jobName": "collect-prices",
   "runId": "2026-12-19",
   "totalTargets": 1646,
-  "processedTargets": 500,
-  "lastProcessedTicker": "ENS",
-  "cursorIndex": 500,
+  "processedTargets": 1000,
+  "lastProcessedTicker": "MWH",
+  "cursorIndex": 1000,
   "completed": false,
   "secTickerHash": "sha256:356ddba1e90faf9260a380532c84c9c21b27283c4cd28733dc5e761cf15b148b",
   "universeHash": "sha256:98b8f9ee27eb592190e1092e92a14eb184c57da40c21ed316de3dd791604dc90",
   "shardCount": 1,
   "startedAt": "2026-12-19T06:13:37Z",
-  "updatedAt": "2026-12-19T06:30:19Z"
+  "updatedAt": "2026-12-19T13:29:12Z"
 }

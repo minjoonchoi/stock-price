@@ -2,14 +2,14 @@
   "ticker": "FBIN",
   "source": "yahoo",
   "firstDate": "2011-09-16",
-  "lastDate": "2026-12-17",
-  "records": 3836,
+  "lastDate": "2026-12-18",
+  "records": 3837,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-20",
   "lastSplitDate": "2022-12-15",
   "corporateActionHash": "sha256:78052ba403ad810cf5d88c2c39364db23175a7676ac8a9383b130b06c7aca403",
-  "priceDataHash": "sha256:a9065a9146eb816ef2180a86efbbae2e7e7fa521d9ad62084981058f1cccc34f",
+  "priceDataHash": "sha256:9b9fca27fd5d77bc94651a48d4a85f9eee902c42790f24968624f21adf7b6255",
   "lastFullValidationAt": "2026-12-16T12:23:12Z",
-  "updatedAt": "2026-12-18T13:57:24Z"
+  "updatedAt": "2026-12-19T13:13:52Z"
 }

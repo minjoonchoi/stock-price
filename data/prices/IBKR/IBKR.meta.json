@@ -2,14 +2,14 @@
   "ticker": "IBKR",
   "source": "yahoo",
   "firstDate": "2007-05-04",
-  "lastDate": "2026-12-17",
-  "records": 4935,
+  "lastDate": "2026-12-18",
+  "records": 4936,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2025-06-18",
   "corporateActionHash": "sha256:e38df76480b0dda2ff553a7d4e84980f711ea7a609f3cb507b819f2a74131ce7",
-  "priceDataHash": "sha256:c1cb4a50bcddb98e6b51420020dab122cfa7308ed02946ae78f5f433b74f08bf",
+  "priceDataHash": "sha256:bd83355a29e9df5746515ae2f12903e7ed74266f58f04578bc87e2112e1045ac",
   "lastFullValidationAt": "2026-12-16T12:35:36Z",
-  "updatedAt": "2026-12-18T14:03:42Z"
+  "updatedAt": "2026-12-19T13:20:12Z"
 }

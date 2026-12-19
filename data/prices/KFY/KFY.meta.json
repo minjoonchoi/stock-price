@@ -2,14 +2,14 @@
   "ticker": "KFY",
   "source": "yahoo",
   "firstDate": "1999-02-11",
-  "lastDate": "2026-12-17",
-  "records": 7002,
+  "lastDate": "2026-12-18",
+  "records": 7003,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-22",
+  "lastCorporateActionDate": "2026-12-18",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:492e582e1e04c6bd6e7a8748bb489de5bcc04b188820bae99b9905b5ede4f35b",
-  "priceDataHash": "sha256:75e740bc5635a9606c67f2cf028aa2efbc1387bf7852997c706c1a3f29fb6734",
+  "corporateActionHash": "sha256:35016a70d00e812b0a8848c61c78d4ecb1728e6e7a4ef5f37fe39a7e05f1766f",
+  "priceDataHash": "sha256:149ab3dfda1a8fc56705c01e8c5896fd1872822ae8901748838048230fe523e5",
   "lastFullValidationAt": "2026-12-16T12:40:32Z",
-  "updatedAt": "2026-12-18T14:06:12Z"
+  "updatedAt": "2026-12-19T13:22:46Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "LIME",
   "source": "yahoo",
   "firstDate": "2026-07-01",
-  "lastDate": "2026-12-17",
-  "records": 119,
+  "lastDate": "2026-12-18",
+  "records": 120,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:e8089fb2130f22a984f46648e89932c4c8608de4638e01f494d88a56a97ae845",
+  "priceDataHash": "sha256:80552bb659ba227465fffaae4c409fd620976f07b1828c26f8fdc6f631530a50",
   "lastFullValidationAt": "2026-12-16T12:43:46Z",
-  "updatedAt": "2026-12-18T14:07:50Z"
+  "updatedAt": "2026-12-19T13:24:24Z"
 }
