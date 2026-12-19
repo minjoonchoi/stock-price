@@ -2,14 +2,14 @@
   "ticker": "POST",
   "source": "yahoo",
   "firstDate": "2012-01-27",
-  "lastDate": "2026-12-17",
-  "records": 3745,
+  "lastDate": "2026-12-18",
+  "records": 3746,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2022-03-11",
   "lastSplitDate": "2022-03-11",
   "corporateActionHash": "sha256:ab73861aaed9ea4269f653ad3a35ff9666298d6d632450d0ed2c6f217d944a72",
-  "priceDataHash": "sha256:69ac44ae9f6f8adc22de6147a974b4f2fc0798da62015b77469051b4c6a29339",
-  "lastFullValidationAt": "2026-12-12T09:01:34Z",
-  "updatedAt": "2026-12-18T19:52:12Z"
+  "priceDataHash": "sha256:eedf60594059883df2c43a9094eb17773bc04010fb602da6034c5b527df3f362",
+  "lastFullValidationAt": "2026-12-19T17:54:11Z",
+  "updatedAt": "2026-12-19T17:54:11Z"
 }

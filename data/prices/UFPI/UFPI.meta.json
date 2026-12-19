@@ -1,15 +1,15 @@
 {
   "ticker": "UFPI",
   "source": "yahoo",
-  "firstDate": "1993-11-11",
-  "lastDate": "2026-12-17",
-  "records": 8313,
+  "firstDate": "1993-11-10",
+  "lastDate": "2026-12-18",
+  "records": 8316,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2017-11-15",
   "corporateActionHash": "sha256:ef37842c2111a7fe044a3d92a47a351ef182791ebcd3da012bee4a8584094808",
-  "priceDataHash": "sha256:8274462ec5680112f17ecf7ccf7a0f06b0fd98172551f3fd57be3c50ee3eab1d",
-  "lastFullValidationAt": "2026-12-12T09:22:14Z",
-  "updatedAt": "2026-12-18T20:02:30Z"
+  "priceDataHash": "sha256:27cc093ad2787edffb6bddac928d39b884b86e1cddd6f5de06558078f9f3b7ab",
+  "lastFullValidationAt": "2026-12-19T18:14:47Z",
+  "updatedAt": "2026-12-19T18:14:47Z"
 }

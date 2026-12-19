@@ -1,15 +1,15 @@
 {
   "ticker": "SCI",
   "source": "yahoo",
-  "firstDate": "1980-03-17",
-  "lastDate": "2026-12-17",
-  "records": 11592,
+  "firstDate": "1980-03-20",
+  "lastDate": "2026-12-18",
+  "records": 11581,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "1996-09-03",
   "corporateActionHash": "sha256:ff44c8ceda2a39bb51e52f399beb10ccbd027da293f8198dcd2a9e063d7b3ecb",
-  "priceDataHash": "sha256:396f085efa133033e8375f4c6d16472e462b3dd4288599cc946873f49843528b",
-  "lastFullValidationAt": "2026-12-12T09:09:50Z",
-  "updatedAt": "2026-12-18T19:56:20Z"
+  "priceDataHash": "sha256:f4fd45cf8c27615ebe38cc58162fd3150a3c2e46f0031cd1f1568c5609f6a1d9",
+  "lastFullValidationAt": "2026-12-19T18:02:27Z",
+  "updatedAt": "2026-12-19T18:02:27Z"
 }

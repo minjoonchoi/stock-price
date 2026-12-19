@@ -2,14 +2,14 @@
   "ticker": "SUNB",
   "source": "yahoo",
   "firstDate": "2026-03-02",
-  "lastDate": "2026-12-17",
-  "records": 203,
+  "lastDate": "2026-12-18",
+  "records": 204,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-18",
+  "lastCorporateActionDate": "2026-12-18",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:4b223de8747bb4ac2e14b16954201590980cce713cfa213570b7739ef41bf42b",
-  "priceDataHash": "sha256:27057cabc693ffc6653c2ef75fcfe7d6dc7caf8ebbf2743ea3d1ca413945fc7e",
-  "lastFullValidationAt": "2026-12-12T09:15:54Z",
-  "updatedAt": "2026-12-18T19:59:22Z"
+  "corporateActionHash": "sha256:3a1b262323c6996ddd3ce2b9ea78845b88c74e841ed340d828797cd0dae62ee2",
+  "priceDataHash": "sha256:a88af059531da3b28a42dfb0a91ad6cfc7a3ef3a43afdb5d2e0c6bba877a4578",
+  "lastFullValidationAt": "2026-12-19T18:08:31Z",
+  "updatedAt": "2026-12-19T18:08:31Z"
 }

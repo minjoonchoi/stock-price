@@ -2,14 +2,14 @@
   "ticker": "TTAM",
   "source": "yahoo",
   "firstDate": "2025-02-07",
-  "lastDate": "2026-12-17",
-  "records": 468,
+  "lastDate": "2026-12-18",
+  "records": 469,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-10-01",
+  "lastCorporateActionDate": "2026-12-18",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:44b367473f13879847baf48a9511215e568c58641f8b779cb31120f230d25a85",
-  "priceDataHash": "sha256:8d214b177d6961f5c26f848ff4feec4eeabe7b8c13ff6de6bfb92ebb499f6389",
-  "lastFullValidationAt": "2026-12-12T09:20:34Z",
-  "updatedAt": "2026-12-18T20:01:40Z"
+  "corporateActionHash": "sha256:dea8ff8900c4cb1e7b93ff5b7e2f5fd19f71b58a945eb9fb502673cf580de91b",
+  "priceDataHash": "sha256:b45cabf0d9f79b61990789ee4b58e73ce36bc140c9f8fb0dc0b442749592982f",
+  "lastFullValidationAt": "2026-12-19T18:13:07Z",
+  "updatedAt": "2026-12-19T18:13:07Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "SAIL",
   "source": "yahoo",
   "firstDate": "2025-02-13",
-  "lastDate": "2026-12-17",
-  "records": 464,
+  "lastDate": "2026-12-18",
+  "records": 465,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:ab82a43280f67d13ce814fb26184f61e39d11864613a78df85938728523537d8",
-  "lastFullValidationAt": "2026-12-12T09:09:14Z",
-  "updatedAt": "2026-12-18T19:56:02Z"
+  "priceDataHash": "sha256:fb4ad40ef052769c4c1087f6a67a69413e87bcfc807098b2976a4b38a65aa739",
+  "lastFullValidationAt": "2026-12-19T18:01:51Z",
+  "updatedAt": "2026-12-19T18:01:51Z"
 }

@@ -1,15 +1,15 @@
 {
   "ticker": "NKE",
   "source": "yahoo",
-  "firstDate": "1980-12-03",
-  "lastDate": "2026-12-17",
-  "records": 11539,
+  "firstDate": "1980-12-02",
+  "lastDate": "2026-12-18",
+  "records": 11514,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2015-12-24",
   "corporateActionHash": "sha256:823985595249ec85a618dd6e4b2800bba69376559ddcfa70590b36d72b8ad8ba",
-  "priceDataHash": "sha256:9ba9a5e3ce76297ee66ce92d4c336134d27a69af7726e04ba5521dca86ba0f90",
-  "lastFullValidationAt": "2026-12-12T08:51:34Z",
-  "updatedAt": "2026-12-18T19:47:12Z"
+  "priceDataHash": "sha256:a4c538ea5be30f99c342fa6629a95073ee5f806a6afb1f000797dc0855a8d637",
+  "lastFullValidationAt": "2026-12-19T17:44:11Z",
+  "updatedAt": "2026-12-19T17:44:11Z"
 }

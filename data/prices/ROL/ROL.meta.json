@@ -1,15 +1,15 @@
 {
   "ticker": "ROL",
   "source": "yahoo",
-  "firstDate": "1980-03-17",
-  "lastDate": "2026-12-17",
-  "records": 11434,
+  "firstDate": "1980-03-18",
+  "lastDate": "2026-12-18",
+  "records": 11498,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-10",
   "lastSplitDate": "2020-12-11",
   "corporateActionHash": "sha256:aa431461efc81e9826a5fa50dbaefd17fe97b5f0d781d04fc794212e04196529",
-  "priceDataHash": "sha256:e95594055a9e723fad650d48067eb0b5c4d373338a4c0027ae3f8378ca52b6f6",
-  "lastFullValidationAt": "2026-12-12T09:07:22Z",
-  "updatedAt": "2026-12-18T19:55:06Z"
+  "priceDataHash": "sha256:c6475bcda57a33574bb7771259966237b44acdb7e22393f8ae7b5f978cdb00e2",
+  "lastFullValidationAt": "2026-12-19T17:59:59Z",
+  "updatedAt": "2026-12-19T17:59:59Z"
 }
