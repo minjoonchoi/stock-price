@@ -1,14 +1,14 @@
 {
   "jobName": "update-universe",
-  "runId": "2026-12-14",
+  "runId": "2026-12-21",
   "minMarketCap": 300000000,
-  "totalTickers": 10338,
+  "totalTickers": 10331,
   "processedTickers": 1000,
-  "lastProcessedTicker": "BANF",
+  "lastProcessedTicker": "BAMKF",
   "cursorIndex": 1000,
   "completed": false,
-  "secTickerHash": "sha256:54c4ab5f6aa3bec6fbde5d0712f7842731f68fff15e91437692469ffab62e219",
+  "secTickerHash": "sha256:356ddba1e90faf9260a380532c84c9c21b27283c4cd28733dc5e761cf15b148b",
   "shardCount": 1,
-  "startedAt": "2026-12-14T15:30:47Z",
-  "updatedAt": "2026-12-14T17:10:47Z"
+  "startedAt": "2026-12-21T07:16:13Z",
+  "updatedAt": "2026-12-21T08:56:13Z"
 }
