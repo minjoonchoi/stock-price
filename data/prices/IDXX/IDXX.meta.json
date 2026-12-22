@@ -2,14 +2,14 @@
   "ticker": "IDXX",
   "source": "yahoo",
   "firstDate": "1991-06-21",
-  "lastDate": "2026-12-18",
-  "records": 8938,
+  "lastDate": "2026-12-21",
+  "records": 8939,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2015-06-16",
   "lastSplitDate": "2015-06-16",
   "corporateActionHash": "sha256:ea95870fb5a1ff90c235872bc4f36c1d97777f2c1515a1790f27992421a5e1c4",
-  "priceDataHash": "sha256:0c4e57fa125854af3358703d4b39935137286655ca656c5f2509ec71c28ab031",
+  "priceDataHash": "sha256:40435a0ecf54615a480fcfbe729bdc6c655399102a74fed38f39a09e603da16b",
   "lastFullValidationAt": "2026-12-16T12:36:20Z",
-  "updatedAt": "2026-12-19T13:20:34Z"
+  "updatedAt": "2026-12-22T16:48:25Z"
 }

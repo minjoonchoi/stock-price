@@ -2,14 +2,14 @@
   "ticker": "EQIX",
   "source": "yahoo",
   "firstDate": "2000-08-11",
-  "lastDate": "2026-12-18",
-  "records": 6625,
+  "lastDate": "2026-12-21",
+  "records": 6626,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-18",
   "lastSplitDate": "2002-12-31",
   "corporateActionHash": "sha256:94169e95068c7618321eaa4b0c8187141943e8e0e5cda2bb1199e1623f95980c",
-  "priceDataHash": "sha256:43e2521f34f2e50391ac3892423eb3a7c713ad793ac7cccff067957a2d5bbba5",
+  "priceDataHash": "sha256:5ea94fd91b86a8d791567def7d3d6cf714172bcb534870c47187440e949923aa",
   "lastFullValidationAt": "2026-12-16T12:20:46Z",
-  "updatedAt": "2026-12-19T13:12:38Z"
+  "updatedAt": "2026-12-22T16:40:33Z"
 }

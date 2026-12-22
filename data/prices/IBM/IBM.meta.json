@@ -2,14 +2,14 @@
   "ticker": "IBM",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-18",
-  "records": 16289,
+  "lastDate": "2026-12-21",
+  "records": 16290,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-10",
   "lastSplitDate": "2021-11-04",
   "corporateActionHash": "sha256:f9a3d6c33db8e8a39448940ec72672a953658dcead89111a69432ce17cb974ed",
-  "priceDataHash": "sha256:eb171f2d6614c6566a8498fe3118fc16e37096b5c30961066a20aa736b7810de",
+  "priceDataHash": "sha256:c1bd9c663a143aedfcc047e113095ec36e161dcd32b4a1ad65245e8aa7e32fea",
   "lastFullValidationAt": "2026-12-16T12:35:41Z",
-  "updatedAt": "2026-12-19T13:20:14Z"
+  "updatedAt": "2026-12-22T16:48:05Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "HL",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-18",
-  "records": 11776,
+  "lastDate": "2026-12-21",
+  "records": 11777,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-23",
   "lastSplitDate": "1981-03-25",
   "corporateActionHash": "sha256:6ae1bdd58bf1866554d96b9b0aca6c223d2702352a4ef794a5f8c1f33e64e8cb",
-  "priceDataHash": "sha256:79aaf877a7883729be5590df16af0054e898b664348286e788b87908c65dd5e9",
+  "priceDataHash": "sha256:40383ca27207d8104cb3e049da3d3d239334718ed0d9ca8be49d437994592ded",
   "lastFullValidationAt": "2026-12-16T12:32:52Z",
-  "updatedAt": "2026-12-19T13:18:50Z"
+  "updatedAt": "2026-12-22T16:46:41Z"
 }
