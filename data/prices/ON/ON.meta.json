@@ -2,14 +2,14 @@
   "ticker": "ON",
   "source": "yahoo",
   "firstDate": "2000-05-02",
-  "lastDate": "2026-12-18",
-  "records": 6699,
+  "lastDate": "2026-12-21",
+  "records": 6700,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:9bd1acc5b7cbef05a257eb1af0ac339e9d293f54d779af5e7a3583a8370e2a0c",
+  "priceDataHash": "sha256:9af6018fbf5eacea09d18a067a1d523f3787a93be69120d526182a9cf58ec5cd",
   "lastFullValidationAt": "2026-12-19T17:48:19Z",
-  "updatedAt": "2026-12-19T17:48:19Z"
+  "updatedAt": "2026-12-22T22:10:08Z"
 }

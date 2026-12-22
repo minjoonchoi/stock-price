@@ -2,14 +2,14 @@
   "ticker": "PPLI",
   "source": "yahoo",
   "firstDate": "1993-01-19",
-  "lastDate": "2026-12-18",
-  "records": 8533,
+  "lastDate": "2026-12-21",
+  "records": 8534,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2025-04-01",
   "lastSplitDate": "2025-04-01",
   "corporateActionHash": "sha256:bfdc19599c3be3956b243f055e3cd58572b3d9bd1b0d98fec0d8b8d6a0393f1a",
-  "priceDataHash": "sha256:9751b64d67aedd4aa6c080fecff60f6f67db56910dd4539e6a1721754fb36049",
+  "priceDataHash": "sha256:53c39b21ec49c83603177dd9afe9cde81271803b2df813055883509785280be4",
   "lastFullValidationAt": "2026-12-19T17:54:35Z",
-  "updatedAt": "2026-12-19T17:54:35Z"
+  "updatedAt": "2026-12-22T22:13:16Z"
 }

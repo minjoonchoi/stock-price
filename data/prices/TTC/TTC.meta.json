@@ -2,14 +2,14 @@
   "ticker": "TTC",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-18",
-  "records": 11549,
+  "lastDate": "2026-12-21",
+  "records": 11550,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-10-06",
+  "lastCorporateActionDate": "2026-12-21",
   "lastSplitDate": "2016-09-19",
-  "corporateActionHash": "sha256:0dadf4c3a3a23aa0c6f916212571322a8cba2d6843b0788ed252c5a6052618a4",
-  "priceDataHash": "sha256:a3bf36d2ac08c8a23be8e403a79afb3ee9320278e810c0bbefa0eff9c715e098",
+  "corporateActionHash": "sha256:9f61394f66601c635346e018b0ac82113b4b45a3a853f9fbe5865cf3033940b9",
+  "priceDataHash": "sha256:c918728ce0c3dc9f007f237c1e57a8f2053ef7c933aaec797b7d1e4e84251079",
   "lastFullValidationAt": "2026-12-19T18:13:15Z",
-  "updatedAt": "2026-12-19T18:13:15Z"
+  "updatedAt": "2026-12-22T22:22:36Z"
 }

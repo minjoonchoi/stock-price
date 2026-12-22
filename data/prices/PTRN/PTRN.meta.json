@@ -2,14 +2,14 @@
   "ticker": "PTRN",
   "source": "yahoo",
   "firstDate": "2025-09-19",
-  "lastDate": "2026-12-18",
-  "records": 315,
+  "lastDate": "2026-12-21",
+  "records": 316,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:49a307305c3cc2455def197e945c4f2f756f009bdb90b58857043ef32b7c02b8",
+  "priceDataHash": "sha256:ac8cd4db9d78917e04c6b1113af7626f141c41f9457138189f1351f59928275a",
   "lastFullValidationAt": "2026-12-19T17:56:03Z",
-  "updatedAt": "2026-12-19T17:56:03Z"
+  "updatedAt": "2026-12-22T22:14:00Z"
 }

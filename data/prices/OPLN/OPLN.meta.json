@@ -2,14 +2,14 @@
   "ticker": "OPLN",
   "source": "yahoo",
   "firstDate": "2009-12-11",
-  "lastDate": "2026-12-18",
-  "records": 4280,
+  "lastDate": "2026-12-21",
+  "records": 4281,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2020-03-19",
   "lastSplitDate": "2019-06-28",
   "corporateActionHash": "sha256:a4f7ddcc27f7f10bb8ce6bee95de04171b18fb86a1c7503d952e0a6ca2e1b38e",
-  "priceDataHash": "sha256:a463b95b84abb61fb6cf7760d44b80de47ca543712edfa46eeb68a87e44b5602",
+  "priceDataHash": "sha256:8573bc19f78d6479fe94890fe07e70319310067ee7b015e95241ffc32274776c",
   "lastFullValidationAt": "2026-12-19T17:48:39Z",
-  "updatedAt": "2026-12-19T17:48:39Z"
+  "updatedAt": "2026-12-22T22:10:18Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "RBC",
   "source": "yahoo",
   "firstDate": "2005-08-10",
-  "lastDate": "2026-12-18",
-  "records": 5374,
+  "lastDate": "2026-12-21",
+  "records": 5375,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2022-09-29",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:309bb07313dc747b1b3b1dd81392cab9cda34c958c00b6ee94fd7be938d5e6d2",
-  "priceDataHash": "sha256:daabca7e292a3a1b7a6a2a2033158ec4c6eeb937e6b66e1815b6683a189dd8fe",
+  "priceDataHash": "sha256:23886ad53c990c8c12053f3157e59590d750ab6c077e8f0035efe95b6c8f9f13",
   "lastFullValidationAt": "2026-12-19T17:57:15Z",
-  "updatedAt": "2026-12-19T17:57:15Z"
+  "updatedAt": "2026-12-22T22:14:36Z"
 }

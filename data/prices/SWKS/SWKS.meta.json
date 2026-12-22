@@ -2,14 +2,14 @@
   "ticker": "SWKS",
   "source": "yahoo",
   "firstDate": "1984-09-07",
-  "lastDate": "2026-12-18",
-  "records": 10591,
+  "lastDate": "2026-12-21",
+  "records": 10592,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-05-26",
   "lastSplitDate": "2000-04-20",
   "corporateActionHash": "sha256:4bf705a057cbededd43474c3ca33bbc00fc95b51b7834951fb0a69d33731e3ae",
-  "priceDataHash": "sha256:0e6e02f0b163c40d5f8b51f0b3b14a60668051f20b3696796edaf7af0d414854",
+  "priceDataHash": "sha256:1432402aa72e0e8c0727c43ac2331e8c4960b546c69f9f03970dcdc960797787",
   "lastFullValidationAt": "2026-12-19T18:08:47Z",
-  "updatedAt": "2026-12-19T18:08:47Z"
+  "updatedAt": "2026-12-22T22:20:22Z"
 }

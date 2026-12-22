@@ -2,14 +2,14 @@
   "ticker": "SNPS",
   "source": "yahoo",
   "firstDate": "1992-02-26",
-  "lastDate": "2026-12-18",
-  "records": 8766,
+  "lastDate": "2026-12-21",
+  "records": 8767,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2003-09-24",
   "lastSplitDate": "2003-09-24",
   "corporateActionHash": "sha256:633386b13271a17123341c3c1b700ad243a02d4438474df27810641f973d7179",
-  "priceDataHash": "sha256:aba484d497d2e6799f502f65cf5299a5b386027a4522195ca45c6a818296438b",
+  "priceDataHash": "sha256:0a6bbb2ba38e4ed1ac17324c9559321bb99da45799bfad9ad476f2e534e539d8",
   "lastFullValidationAt": "2026-12-19T18:05:55Z",
-  "updatedAt": "2026-12-19T18:05:55Z"
+  "updatedAt": "2026-12-22T22:18:56Z"
 }

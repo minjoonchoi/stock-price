@@ -2,14 +2,14 @@
   "ticker": "SYRE",
   "source": "yahoo",
   "firstDate": "2016-04-07",
-  "lastDate": "2026-12-18",
-  "records": 2692,
+  "lastDate": "2026-12-21",
+  "records": 2693,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2023-09-08",
   "lastSplitDate": "2023-09-08",
   "corporateActionHash": "sha256:197dcb53aa0984653aa444d13fe356f20f9957b093f05a35fd82a2b43e7f4a7b",
-  "priceDataHash": "sha256:027c39a22352047f52e03e732c19dbcbb53ac762a8ea6f9387b06f99fa4db423",
+  "priceDataHash": "sha256:bd6cc49fb2321e52a852c5fa56e7bb52c1080df46ae2d5043b815258898cb3db",
   "lastFullValidationAt": "2026-12-19T18:09:23Z",
-  "updatedAt": "2026-12-19T18:09:23Z"
+  "updatedAt": "2026-12-22T22:20:40Z"
 }
