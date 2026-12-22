@@ -2,14 +2,14 @@
   "ticker": "CENTA",
   "source": "yahoo",
   "firstDate": "2007-02-06",
-  "lastDate": "2026-12-18",
-  "records": 5000,
+  "lastDate": "2026-12-21",
+  "records": 5001,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2024-02-09",
   "lastSplitDate": "2024-02-09",
   "corporateActionHash": "sha256:9749174a85855d7fa973ea0888349accc0a5ab603cc9d93157a50d30cbeda794",
-  "priceDataHash": "sha256:b605c3fa137894c16698e5a3a49d3c8fe21b03daabd602ddee902e1de21b48a8",
-  "lastFullValidationAt": "2026-12-13T01:33:49Z",
-  "updatedAt": "2026-12-19T06:23:51Z"
+  "priceDataHash": "sha256:d934e80aad8677a9c9a93d3b733594b72fd94e94ce2de9f41b6088412e1e9ffa",
+  "lastFullValidationAt": "2026-12-22T07:59:12Z",
+  "updatedAt": "2026-12-22T07:59:12Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "BRKR",
   "source": "yahoo",
   "firstDate": "2000-08-04",
-  "lastDate": "2026-12-18",
-  "records": 6633,
+  "lastDate": "2026-12-21",
+  "records": 6634,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-21",
+  "lastCorporateActionDate": "2026-12-21",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:2e59ed8e40488eff6df16f2edf8e7f30b6aa4a5ad34222f11b55d2550c79a595",
-  "priceDataHash": "sha256:5037b1a44e684baa49e80f0592a706652cbd979b11e05e13194a72e316f438b2",
-  "lastFullValidationAt": "2026-12-13T01:29:41Z",
-  "updatedAt": "2026-12-19T06:21:47Z"
+  "corporateActionHash": "sha256:8b7fd1d98e4ea56a8923a275ac3a64befa346f65f826374e1d3becee648738f1",
+  "priceDataHash": "sha256:bf208d5c2a13aa1df7bcd664a47001812743b97d72caace5b8524c0743604f96",
+  "lastFullValidationAt": "2026-12-22T07:55:04Z",
+  "updatedAt": "2026-12-22T07:55:04Z"
 }

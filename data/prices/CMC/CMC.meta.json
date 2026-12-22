@@ -2,14 +2,14 @@
   "ticker": "CMC",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-18",
-  "records": 11613,
+  "lastDate": "2026-12-21",
+  "records": 11635,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-28",
   "lastSplitDate": "2006-05-23",
   "corporateActionHash": "sha256:0237e0ee6790f60f72236a32afb174aac09bb1e565fa8afaf7996bbcb838f005",
-  "priceDataHash": "sha256:e01b51ac90923afebe5dc5fbc1fef70782195d53c04e4ae7a609c7f8a3af398e",
-  "lastFullValidationAt": "2026-12-13T01:35:49Z",
-  "updatedAt": "2026-12-19T06:24:51Z"
+  "priceDataHash": "sha256:ba8cb0ae8bc98b0563a1c446989b20eae0fed795bc6277f49a2a042d4387f9e8",
+  "lastFullValidationAt": "2026-12-22T08:01:12Z",
+  "updatedAt": "2026-12-22T08:01:12Z"
 }
