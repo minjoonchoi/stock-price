@@ -1,15 +1,15 @@
 {
   "ticker": "LAMR",
   "source": "yahoo",
-  "firstDate": "1996-08-05",
+  "firstDate": "1996-08-02",
   "lastDate": "2026-12-21",
-  "records": 7624,
+  "records": 7611,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-21",
   "lastSplitDate": "1998-03-02",
   "corporateActionHash": "sha256:eeadfeeef2c9caa0d55ee66d39e09db6351ea3806dbc526312200c5893cb9810",
-  "priceDataHash": "sha256:359933d788ccf6781b311a545653943abd5392a64f1907a9b15461c5dc99d103",
-  "lastFullValidationAt": "2026-12-16T12:42:22Z",
-  "updatedAt": "2026-12-22T16:51:29Z"
+  "priceDataHash": "sha256:b1f1f002c73c1b51716c947da8506cf35486189fc7f22fc6b62685aa5bfb40cd",
+  "lastFullValidationAt": "2026-12-23T15:18:53Z",
+  "updatedAt": "2026-12-23T15:18:53Z"
 }

@@ -1,15 +1,15 @@
 {
   "ticker": "GWW",
   "source": "yahoo",
-  "firstDate": "1973-02-22",
+  "firstDate": "1973-02-21",
   "lastDate": "2026-12-21",
-  "records": 13213,
+  "records": 13289,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-09",
   "lastSplitDate": "1998-06-15",
   "corporateActionHash": "sha256:a2ff453379d5f0cdad671076fef7401412f404ac05b4f8db5d06c219e50ac045",
-  "priceDataHash": "sha256:3f9479c83ee5f8f44624419a7c98ae0b87dd288e41afd091635fdce5ad7f462b",
-  "lastFullValidationAt": "2026-12-16T12:31:17Z",
-  "updatedAt": "2026-12-22T16:45:53Z"
+  "priceDataHash": "sha256:82b9cb378963eaecd25a59e30f5a8aaf6634b1462cdc49e6b0fa82359dcad3f8",
+  "lastFullValidationAt": "2026-12-23T15:07:47Z",
+  "updatedAt": "2026-12-23T15:07:47Z"
 }

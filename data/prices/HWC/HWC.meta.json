@@ -1,15 +1,15 @@
 {
   "ticker": "HWC",
   "source": "yahoo",
-  "firstDate": "1991-06-07",
+  "firstDate": "1991-06-04",
   "lastDate": "2026-12-21",
-  "records": 8852,
+  "records": 8880,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2004-03-19",
   "corporateActionHash": "sha256:42267c88233e3e7a2173744d6e36bf1edcc2e331a7b605e16950dc43298bf023",
-  "priceDataHash": "sha256:8a26c7a35293648b0d7dd4f7fa0bc08a268d6fb3b0154268e1bc2b37f8c421ef",
-  "lastFullValidationAt": "2026-12-16T12:35:12Z",
-  "updatedAt": "2026-12-22T16:47:51Z"
+  "priceDataHash": "sha256:62c698a037b4b4cc309e4086005bbd95723fb978d8262388e05baebba826dcd0",
+  "lastFullValidationAt": "2026-12-23T15:11:43Z",
+  "updatedAt": "2026-12-23T15:11:43Z"
 }

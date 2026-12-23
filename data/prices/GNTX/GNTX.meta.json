@@ -1,15 +1,15 @@
 {
   "ticker": "GNTX",
   "source": "yahoo",
-  "firstDate": "1981-12-23",
+  "firstDate": "1981-12-22",
   "lastDate": "2026-12-21",
-  "records": 11176,
+  "records": 11171,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-07",
   "lastSplitDate": "2015-01-02",
   "corporateActionHash": "sha256:b3030d99db477ecf64127c9edb2d68fd6f8b5e1673f8c7a7a8be70b30fd0ac1d",
-  "priceDataHash": "sha256:dd92f6d49265cf960f09a34d185923b12eb7d1fce3c832d0f9736af11f842088",
-  "lastFullValidationAt": "2026-12-16T12:29:46Z",
-  "updatedAt": "2026-12-22T16:45:05Z"
+  "priceDataHash": "sha256:f0a1dfd08ba5ddd65c67b25100ddcf1ce241db1173cbe7041a0d0346b4a8b9f3",
+  "lastFullValidationAt": "2026-12-23T15:06:15Z",
+  "updatedAt": "2026-12-23T15:06:15Z"
 }
