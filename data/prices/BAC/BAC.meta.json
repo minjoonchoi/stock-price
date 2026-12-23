@@ -2,14 +2,14 @@
   "ticker": "BAC",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-21",
-  "records": 13313,
+  "lastDate": "2026-12-22",
+  "records": 13314,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2004-08-30",
   "corporateActionHash": "sha256:ea117236770c7589452f525f47fb6d2eb08daa4120cfd072d7a5c0d20a990a70",
-  "priceDataHash": "sha256:a561a44203fbe2228b7815d192f69e24de5e94a7c1b1ffe3ea792cf46baf71b9",
+  "priceDataHash": "sha256:979a8c43561d29ac73255eb09b268bf530cd734757986c0d4533ce57f22eb502",
   "lastFullValidationAt": "2026-12-22T07:50:36Z",
-  "updatedAt": "2026-12-22T07:50:36Z"
+  "updatedAt": "2026-12-23T07:13:25Z"
 }

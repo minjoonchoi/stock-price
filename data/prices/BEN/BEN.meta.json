@@ -2,14 +2,14 @@
   "ticker": "BEN",
   "source": "yahoo",
   "firstDate": "1983-09-23",
-  "lastDate": "2026-12-21",
-  "records": 10869,
+  "lastDate": "2026-12-22",
+  "records": 10870,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-30",
   "lastSplitDate": "2013-07-26",
   "corporateActionHash": "sha256:1c4e85a6b2ad2f524daa57d08e821245cceef4d1ecea36ff0c7fbeca9e4d953d",
-  "priceDataHash": "sha256:4cd8e77f5ba534285878fc20deb9ee2fafed1cb45f846b810ff923d9347f1118",
+  "priceDataHash": "sha256:2e28ccc23ab11eb3fbaf81091be5eacee169cae21fd6bd9c8214e4bc181dc054",
   "lastFullValidationAt": "2026-12-22T07:52:12Z",
-  "updatedAt": "2026-12-22T07:52:12Z"
+  "updatedAt": "2026-12-23T07:14:13Z"
 }

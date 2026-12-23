@@ -2,14 +2,14 @@
   "ticker": "COLM",
   "source": "yahoo",
   "firstDate": "1998-03-27",
-  "lastDate": "2026-12-21",
-  "records": 7222,
+  "lastDate": "2026-12-22",
+  "records": 7223,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-19",
   "lastSplitDate": "2014-09-29",
   "corporateActionHash": "sha256:7e616e10aac8e1fa741ae727ec198fe30af6fabee1c2426cc61a108e52914054",
-  "priceDataHash": "sha256:cd3f6302e46b5891b6452a2ed4188321012cfd2242b6f8e85dc49da86e623ec2",
+  "priceDataHash": "sha256:b0a86acd3d3091d000260e02ea35d2190bd9b2a30e05a05fdda0a8bab5c195bd",
   "lastFullValidationAt": "2026-12-22T08:02:48Z",
-  "updatedAt": "2026-12-22T08:02:48Z"
+  "updatedAt": "2026-12-23T07:19:31Z"
 }

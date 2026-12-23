@@ -2,14 +2,14 @@
   "ticker": "CINF",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-21",
-  "records": 11574,
+  "lastDate": "2026-12-22",
+  "records": 11575,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-23",
   "lastSplitDate": "2005-04-04",
   "corporateActionHash": "sha256:5c5076ec2c46a1837a3871dadd3b221681134ef478dfbe26d855425eff10227d",
-  "priceDataHash": "sha256:40e6b210a944280c7e1a864d4c2e9576d3fd9ce2c75be5c0043aac4dc2b1081f",
+  "priceDataHash": "sha256:cd658d8ce5bceaeea90aa439495d7de21a7a348c45498ecfe85a418a9c31ac19",
   "lastFullValidationAt": "2026-12-22T08:00:36Z",
-  "updatedAt": "2026-12-22T08:00:36Z"
+  "updatedAt": "2026-12-23T07:18:25Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "DIS",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-21",
-  "records": 16236,
+  "lastDate": "2026-12-22",
+  "records": 16237,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-16",
   "lastSplitDate": "2007-06-13",
   "corporateActionHash": "sha256:219d7367d0e916fd5c77ec83610a35cb4c033b4274a0400d913d9b13bcf0a031",
-  "priceDataHash": "sha256:12f64a83b9405659fd76cf1d3f1d5c6d8d1effe7bf0781b2f6fc75f973647ff8",
+  "priceDataHash": "sha256:b32b7278e362e9c830235c8e0fc465402df79139f1800322fbec516caf442244",
   "lastFullValidationAt": "2026-12-22T08:08:16Z",
-  "updatedAt": "2026-12-22T08:08:16Z"
+  "updatedAt": "2026-12-23T07:22:15Z"
 }
