@@ -2,14 +2,14 @@
   "ticker": "AMG",
   "source": "yahoo",
   "firstDate": "1997-11-21",
-  "lastDate": "2026-12-21",
-  "records": 7314,
+  "lastDate": "2026-12-23",
+  "records": 7316,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-19",
   "lastSplitDate": "2004-03-30",
   "corporateActionHash": "sha256:352fb497c59d2b9b49488418ebcc73aceff1d4b2f8bdaaa8ee28036f070d7447",
-  "priceDataHash": "sha256:3a58a367e51c08a1ead521895f70d65e264725562cdb9f4c7bca341d660e13c1",
+  "priceDataHash": "sha256:d28d63b8d346fee9a50b549f1cb6613f832ceeb04f42e7f573c02be6eb765ff2",
   "lastFullValidationAt": "2026-12-22T07:44:42Z",
-  "updatedAt": "2026-12-22T07:44:42Z"
+  "updatedAt": "2026-12-24T07:23:40Z"
 }

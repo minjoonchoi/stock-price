@@ -2,14 +2,14 @@
   "ticker": "DOC",
   "source": "yahoo",
   "firstDate": "1985-05-23",
-  "lastDate": "2026-12-22",
-  "records": 10322,
+  "lastDate": "2026-12-23",
+  "records": 10323,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-18",
   "lastSplitDate": "2016-11-01",
   "corporateActionHash": "sha256:f10c38da8f2ff21a91a266dd27346c0225212780a2365b66e44cb07d113c934c",
-  "priceDataHash": "sha256:05d5955ed91b2f18c2eba0e6b92d9ffadcd4ee6931dad4c6463ddf033e3d10a9",
+  "priceDataHash": "sha256:9f6536001401b80755a713aea1e555829fb4db5903a123b49a50b60bf37738d5",
   "lastFullValidationAt": "2026-12-22T08:09:00Z",
-  "updatedAt": "2026-12-23T07:22:37Z"
+  "updatedAt": "2026-12-24T07:35:50Z"
 }

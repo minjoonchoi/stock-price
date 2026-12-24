@@ -2,14 +2,14 @@
   "ticker": "CALY",
   "source": "yahoo",
   "firstDate": "1992-02-28",
-  "lastDate": "2026-12-22",
-  "records": 8760,
+  "lastDate": "2026-12-23",
+  "records": 8761,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2020-05-26",
   "lastSplitDate": "1995-03-13",
   "corporateActionHash": "sha256:ec56d1fa5deaebf9162431315ea813fb337e26e7fb5528124db3fd38cf2348f7",
-  "priceDataHash": "sha256:24ab5ff83ee6bb394de14a2dab824471701db6694c9c56c76c6ab5a9b7bdede1",
+  "priceDataHash": "sha256:7688ebedf8e676ed9c38722152e35240879167c3c6d9abb4b9da0e763f76f712",
   "lastFullValidationAt": "2026-12-22T07:57:04Z",
-  "updatedAt": "2026-12-23T07:16:39Z"
+  "updatedAt": "2026-12-24T07:29:52Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "EMN",
   "source": "yahoo",
   "firstDate": "1993-12-14",
-  "lastDate": "2026-12-21",
-  "records": 8293,
+  "lastDate": "2026-12-23",
+  "records": 8295,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-14",
   "lastSplitDate": "2011-10-04",
   "corporateActionHash": "sha256:7a7069591feb5c8d6503a5f85a54df700db8e663a1d59f19d2a051a900a3b7db",
-  "priceDataHash": "sha256:885ea32660a0e001d653cb70014fe91adf39d52ef62c482b012435a76cd667be",
+  "priceDataHash": "sha256:ce7f002229db4331965df52c36e45f4edfc1c01ce90d78f55631cd3a533429db",
   "lastFullValidationAt": "2026-12-23T07:25:19Z",
-  "updatedAt": "2026-12-23T07:25:19Z"
+  "updatedAt": "2026-12-24T07:37:18Z"
 }

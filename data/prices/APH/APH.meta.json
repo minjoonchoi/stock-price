@@ -2,14 +2,14 @@
   "ticker": "APH",
   "source": "yahoo",
   "firstDate": "1991-11-13",
-  "lastDate": "2026-12-22",
-  "records": 8833,
+  "lastDate": "2026-12-23",
+  "records": 8834,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-22",
+  "lastCorporateActionDate": "2026-12-22",
   "lastSplitDate": "2026-09-03",
-  "corporateActionHash": "sha256:04b51e58a3d2fd2bf08ef221ca0a8e24e47ed44b8a624aaa19d15357b4b3628f",
-  "priceDataHash": "sha256:7a2952246b7608babd48736f0422efd96d063f4e7602d7f7473a3e46ad42bc86",
+  "corporateActionHash": "sha256:3b2eb687215175cd0d2176cdab582e9773384a05d85180068ec29a0130488dde",
+  "priceDataHash": "sha256:53abc60ae4269bd673f26cd03931c546134577d2256ecf8527f977addeaad230",
   "lastFullValidationAt": "2026-12-22T07:46:14Z",
-  "updatedAt": "2026-12-23T07:11:13Z"
+  "updatedAt": "2026-12-24T07:24:26Z"
 }

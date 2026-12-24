@@ -2,14 +2,14 @@
   "ticker": "DY",
   "source": "yahoo",
   "firstDate": "1984-06-04",
-  "lastDate": "2026-12-21",
-  "records": 10721,
+  "lastDate": "2026-12-23",
+  "records": 10723,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2000-02-17",
   "lastSplitDate": "2000-02-17",
   "corporateActionHash": "sha256:3adfc42d863bb73dffbc3d4f0125ef8da315c2c141671d69725d4047f9660f58",
-  "priceDataHash": "sha256:e8166327247570e29c20a8ba51bde03855afabb765292318efdd15022bc92c79",
+  "priceDataHash": "sha256:59246edf3063212e36e415b042165b0440f9fd25f4289d3a8d683c6758eb554c",
   "lastFullValidationAt": "2026-12-23T07:23:47Z",
-  "updatedAt": "2026-12-23T07:23:47Z"
+  "updatedAt": "2026-12-24T07:36:32Z"
 }

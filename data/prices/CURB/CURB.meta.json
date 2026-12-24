@@ -2,14 +2,14 @@
   "ticker": "CURB",
   "source": "yahoo",
   "firstDate": "2024-09-26",
-  "lastDate": "2026-12-22",
-  "records": 562,
+  "lastDate": "2026-12-23",
+  "records": 563,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-29",
+  "lastCorporateActionDate": "2026-12-22",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:b2cdd68aa11177dca033ea1adcafdd6371ccd6e2d50ea255b0b7f2bf0d19d4dd",
-  "priceDataHash": "sha256:eb74425f9478cf597224b31fbfbb0ac57dc6df3cb05313016f438db27762384b",
+  "corporateActionHash": "sha256:2d8e1c36bd05d574f79e46dd24db3f35b16b035e4d3068f1f11853312b2b8205",
+  "priceDataHash": "sha256:e0764fb8ede8e9a8a4b3bca1280d56281968be567f61af16a1816aa886dee6f0",
   "lastFullValidationAt": "2026-12-22T08:05:28Z",
-  "updatedAt": "2026-12-23T07:20:51Z"
+  "updatedAt": "2026-12-24T07:34:04Z"
 }

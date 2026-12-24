@@ -2,14 +2,14 @@
   "ticker": "AMZN",
   "source": "yahoo",
   "firstDate": "1997-05-15",
-  "lastDate": "2026-12-22",
-  "records": 7448,
+  "lastDate": "2026-12-23",
+  "records": 7449,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2022-06-06",
   "lastSplitDate": "2022-06-06",
   "corporateActionHash": "sha256:2353760571ab0989da925f5bb512c3a68cfb5c7485efd82293499394699e6e20",
-  "priceDataHash": "sha256:79c0b69a85f6354e8294d06c0f9e1f8bddaae39d988bd7e44f506be7179018ec",
+  "priceDataHash": "sha256:187af0ffe61d4a4971c22fd19c0fbda6422b0a7fd792659ace999ec7be402821",
   "lastFullValidationAt": "2026-12-22T07:45:22Z",
-  "updatedAt": "2026-12-23T07:10:47Z"
+  "updatedAt": "2026-12-24T07:24:00Z"
 }

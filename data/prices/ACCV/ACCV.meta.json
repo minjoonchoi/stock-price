@@ -2,14 +2,14 @@
   "ticker": "ACCV",
   "source": "yahoo",
   "firstDate": "2026-10-06",
-  "lastDate": "2026-12-22",
-  "records": 55,
+  "lastDate": "2026-12-23",
+  "records": 56,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:44dfc31c7d0ff7ff6c417091ccb6ea47bf451aa909ed07211cd702f252aed20e",
+  "priceDataHash": "sha256:38f6ed88d86857d56b81ea658518c7430c88d2a2519c553ac763a6b53cfd3c59",
   "lastFullValidationAt": "2026-12-22T07:40:02Z",
-  "updatedAt": "2026-12-23T07:08:07Z"
+  "updatedAt": "2026-12-24T07:21:20Z"
 }

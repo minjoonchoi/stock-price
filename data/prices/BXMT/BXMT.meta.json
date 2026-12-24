@@ -2,14 +2,14 @@
   "ticker": "BXMT",
   "source": "yahoo",
   "firstDate": "1980-12-29",
-  "lastDate": "2026-12-22",
-  "records": 11181,
+  "lastDate": "2026-12-23",
+  "records": 11182,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-30",
   "lastSplitDate": "2013-05-07",
   "corporateActionHash": "sha256:4af6dd2ec34d331d18686e9b501b81d20ce2378f57bcbfe42cbdade5a65f98e5",
-  "priceDataHash": "sha256:d58a46a351837ee9a88d19fb02bc72d156df788fd845351ed9ffd08b26c6b0e1",
+  "priceDataHash": "sha256:205f77c2a288b2d5230ec438848886d4a96f42af2e215c286f44de99482bc15b",
   "lastFullValidationAt": "2026-12-22T07:56:20Z",
-  "updatedAt": "2026-12-23T07:16:17Z"
+  "updatedAt": "2026-12-24T07:29:30Z"
 }

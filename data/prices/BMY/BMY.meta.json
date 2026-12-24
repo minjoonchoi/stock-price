@@ -2,14 +2,14 @@
   "ticker": "BMY",
   "source": "yahoo",
   "firstDate": "1972-06-01",
-  "lastDate": "2026-12-22",
-  "records": 13676,
+  "lastDate": "2026-12-23",
+  "records": 13677,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-02",
   "lastSplitDate": "2001-08-07",
   "corporateActionHash": "sha256:9788b45bc28529f41bf40f0fcc39775dbbb38a36f37319d135e904006c69dbe7",
-  "priceDataHash": "sha256:7287dd2d7d34b724ce4d3bf8c71cc7b2c496fc66f61e621a677ff940586fff63",
+  "priceDataHash": "sha256:3d8afc2dc0357ed8a9540d8d139f47ec5ff60dd13f8f8f45e51aa7699f4f0320",
   "lastFullValidationAt": "2026-12-22T07:54:12Z",
-  "updatedAt": "2026-12-23T07:15:13Z"
+  "updatedAt": "2026-12-24T07:28:26Z"
 }

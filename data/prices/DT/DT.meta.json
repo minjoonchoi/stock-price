@@ -2,14 +2,14 @@
   "ticker": "DT",
   "source": "yahoo",
   "firstDate": "2019-08-01",
-  "lastDate": "2026-12-21",
-  "records": 1858,
+  "lastDate": "2026-12-23",
+  "records": 1860,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:ed898886708e2a1db28f93339159aba936e3a5098b669135123a522ea6ae8756",
+  "priceDataHash": "sha256:5eaa592c82e9a28318433d325e76de7242f5fe5464f47003f04c4ab53e1de5c4",
   "lastFullValidationAt": "2026-12-23T07:23:07Z",
-  "updatedAt": "2026-12-23T07:23:07Z"
+  "updatedAt": "2026-12-24T07:36:12Z"
 }
