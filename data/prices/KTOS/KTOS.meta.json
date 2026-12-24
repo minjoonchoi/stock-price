@@ -2,14 +2,14 @@
   "ticker": "KTOS",
   "source": "yahoo",
   "firstDate": "1999-11-05",
-  "lastDate": "2026-12-21",
-  "records": 6822,
+  "lastDate": "2026-12-23",
+  "records": 6824,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2009-09-11",
   "lastSplitDate": "2009-09-11",
   "corporateActionHash": "sha256:8cd2b9b6da32367863ad022c90b4ea0e81a368a4f3591b868aa1249519f64c3d",
-  "priceDataHash": "sha256:6ae810ead41bb570344925eaf8544150ba9d3ce411ad738f34379f17276f05dc",
+  "priceDataHash": "sha256:66a54a08e40e89696f796f2941ad270943ba255c9be2cb53f010273a90a2597e",
   "lastFullValidationAt": "2026-12-23T15:18:33Z",
-  "updatedAt": "2026-12-23T15:18:33Z"
+  "updatedAt": "2026-12-24T16:33:56Z"
 }

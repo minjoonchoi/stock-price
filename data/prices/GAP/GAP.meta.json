@@ -2,14 +2,14 @@
   "ticker": "GAP",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-21",
-  "records": 11722,
+  "lastDate": "2026-12-23",
+  "records": 11724,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-07",
   "lastSplitDate": "1999-06-22",
   "corporateActionHash": "sha256:c01063226660e09a154e8c7af13c56197d048309255744e7d3d8dfee3cc5efa5",
-  "priceDataHash": "sha256:e2e43fa9cd4908743767312c10e3e5e2f3beae264d93c7e4f3072bd935d31fe0",
+  "priceDataHash": "sha256:610efeb83f401c2bb045f04616a64f4a85dee54b667ee1cfbbfc34a5f674ff4b",
   "lastFullValidationAt": "2026-12-23T15:04:07Z",
-  "updatedAt": "2026-12-23T15:04:07Z"
+  "updatedAt": "2026-12-24T16:26:34Z"
 }

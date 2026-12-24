@@ -2,14 +2,14 @@
   "ticker": "GD",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-21",
-  "records": 16116,
+  "lastDate": "2026-12-23",
+  "records": 16118,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-09",
   "lastSplitDate": "2006-03-27",
   "corporateActionHash": "sha256:eb08eec6bb306ba95fad8da2d2515d66f4e3fafd32c95116bdf5f5df1b95209d",
-  "priceDataHash": "sha256:e876b494014178710399c363fb2664b877e5751894cf6123ee7c79d6d2cd9460",
+  "priceDataHash": "sha256:eee939ced27c12aeaafd5f7140d0003646f793c2080b008aa361524d6c1ec677",
   "lastFullValidationAt": "2026-12-23T15:04:31Z",
-  "updatedAt": "2026-12-23T15:04:31Z"
+  "updatedAt": "2026-12-24T16:26:46Z"
 }

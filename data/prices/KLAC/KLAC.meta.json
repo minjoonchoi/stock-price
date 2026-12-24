@@ -2,14 +2,14 @@
   "ticker": "KLAC",
   "source": "yahoo",
   "firstDate": "1980-10-08",
-  "lastDate": "2026-12-21",
-  "records": 11399,
+  "lastDate": "2026-12-23",
+  "records": 11401,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-16",
   "lastSplitDate": "2026-06-12",
   "corporateActionHash": "sha256:5f12b1d1418f4953fbf4756b8994c86739bbe0bbfbe588b715db53734cf6fda6",
-  "priceDataHash": "sha256:15b98dcfe40b65cd1ce356dc681ff1e5762114332f8d540b2898a5462a5d0b26",
+  "priceDataHash": "sha256:839c253655fcd8526af9bc9fd127142974f7831ce2cb84da898aee36cea5288d",
   "lastFullValidationAt": "2026-12-23T15:17:19Z",
-  "updatedAt": "2026-12-23T15:17:19Z"
+  "updatedAt": "2026-12-24T16:33:16Z"
 }

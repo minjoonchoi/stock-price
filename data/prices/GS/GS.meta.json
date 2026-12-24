@@ -2,14 +2,14 @@
   "ticker": "GS",
   "source": "yahoo",
   "firstDate": "1999-05-04",
-  "lastDate": "2026-12-21",
-  "records": 6941,
+  "lastDate": "2026-12-23",
+  "records": 6943,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-02",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:16e1fc505c41342305cea47729be5dac603b77580e898d4873aea610522ba1b2",
-  "priceDataHash": "sha256:69a1b8ee2d817ac3fa26a2c87d8f762c39032dbd7e98e8de85148b5955bb39ba",
+  "priceDataHash": "sha256:70c8cd113bed127096f39d7e39922d8bc0f1ad3ec2645ad2e13a3712e13abd17",
   "lastFullValidationAt": "2026-12-23T15:07:15Z",
-  "updatedAt": "2026-12-23T15:07:15Z"
+  "updatedAt": "2026-12-24T16:28:10Z"
 }

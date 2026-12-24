@@ -2,14 +2,14 @@
   "ticker": "FUL",
   "source": "yahoo",
   "firstDate": "1973-02-22",
-  "lastDate": "2026-12-21",
-  "records": 13217,
+  "lastDate": "2026-12-23",
+  "records": 13219,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-15",
   "lastSplitDate": "2006-08-07",
   "corporateActionHash": "sha256:685c701b5a1b7739968031e5b4b23ef8e028a7879644506fda39e885c016a462",
-  "priceDataHash": "sha256:a98e6a9559d65c9818a5dafd4c6c36bfba75e153abde46159063e0d8812dfe16",
+  "priceDataHash": "sha256:15d387cc33be37e5f6a58d88c9146dc070e5f24767f9dd22bd21ea81ab983de5",
   "lastFullValidationAt": "2026-12-23T15:03:47Z",
-  "updatedAt": "2026-12-23T15:03:47Z"
+  "updatedAt": "2026-12-24T16:26:24Z"
 }

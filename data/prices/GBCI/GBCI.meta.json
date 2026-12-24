@@ -2,14 +2,14 @@
   "ticker": "GBCI",
   "source": "yahoo",
   "firstDate": "1984-03-22",
-  "lastDate": "2026-12-21",
-  "records": 10499,
+  "lastDate": "2026-12-23",
+  "records": 10501,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-08",
   "lastSplitDate": "2006-12-15",
   "corporateActionHash": "sha256:92761124021ea7940e31b76575d21c1ce48b990edc33138b290591e640cdf95e",
-  "priceDataHash": "sha256:91bee1dafb01d2426c7ee9d197dcf38a36ece0f5f243522d24ff1bc05543188a",
+  "priceDataHash": "sha256:4eabaca64bfe657d79b38c5296eb31f644bacdf32e9102d2217f29ac7740eb39",
   "lastFullValidationAt": "2026-12-23T15:04:15Z",
-  "updatedAt": "2026-12-23T15:04:15Z"
+  "updatedAt": "2026-12-24T16:26:38Z"
 }

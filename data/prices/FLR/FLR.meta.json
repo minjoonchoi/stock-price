@@ -2,14 +2,14 @@
   "ticker": "FLR",
   "source": "yahoo",
   "firstDate": "2000-12-01",
-  "lastDate": "2026-12-21",
-  "records": 6551,
+  "lastDate": "2026-12-23",
+  "records": 6553,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2020-02-28",
   "lastSplitDate": "2008-07-17",
   "corporateActionHash": "sha256:19e4d6bfd3f2ce998ee1d7956e19a76c48e265290d6f2087ff2abd731609f21d",
-  "priceDataHash": "sha256:0bb1ca10ee3d3f174cf7ad4f03f4815e37dccc4c51157050c0f2d148b6c4e7b7",
+  "priceDataHash": "sha256:022bd4f98fa1324eb1baa95db3fc14476a04f7b71059e36fd21ac9372db7e384",
   "lastFullValidationAt": "2026-12-23T15:01:49Z",
-  "updatedAt": "2026-12-23T15:01:49Z"
+  "updatedAt": "2026-12-24T16:25:24Z"
 }

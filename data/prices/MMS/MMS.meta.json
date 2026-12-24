@@ -2,14 +2,14 @@
   "ticker": "MMS",
   "source": "yahoo",
   "firstDate": "1997-06-13",
-  "lastDate": "2026-12-21",
-  "records": 7421,
+  "lastDate": "2026-12-23",
+  "records": 7423,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "2013-07-01",
   "corporateActionHash": "sha256:199affb5eb064d40ed6d060ad32111625f9a69b8e8e9bcc04db54133305198f3",
-  "priceDataHash": "sha256:45a6082404fd08b91ff9c9c524a217afe96d8083fde94b26593d09404ef79e88",
+  "priceDataHash": "sha256:d3e672d303d9accc2f1728e788a49b87a6bbe704b98df09e4ed47b07a44ba9ad",
   "lastFullValidationAt": "2026-12-23T15:26:31Z",
-  "updatedAt": "2026-12-23T15:26:31Z"
+  "updatedAt": "2026-12-24T16:38:00Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "HTO",
   "source": "yahoo",
   "firstDate": "1972-06-01",
-  "lastDate": "2026-12-21",
-  "records": 13033,
+  "lastDate": "2026-12-23",
+  "records": 13035,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-09",
   "lastSplitDate": "2006-03-17",
   "corporateActionHash": "sha256:4c2be9b0d992958ecb9b2cdcabec13106ca8bec7211d23e4e2c8331bc1751011",
-  "priceDataHash": "sha256:e781bc4e5e527153264c136e06021c00b224ff05cf7e9a2bd47b12d202a77948",
+  "priceDataHash": "sha256:690c6fede7a5f02806dbaee498da4206ba87a0d347715bba5ccd3b96196a791e",
   "lastFullValidationAt": "2026-12-23T15:11:11Z",
-  "updatedAt": "2026-12-23T15:11:11Z"
+  "updatedAt": "2026-12-24T16:30:08Z"
 }

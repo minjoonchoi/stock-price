@@ -2,14 +2,14 @@
   "ticker": "GFS",
   "source": "yahoo",
   "firstDate": "2021-10-28",
-  "lastDate": "2026-12-21",
-  "records": 1292,
+  "lastDate": "2026-12-23",
+  "records": 1294,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-23",
+  "lastCorporateActionDate": "2026-12-22",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:715eaaed459de53243ccd4626aa8d0e4eb97fb3026b90914f6276cd9645b2369",
-  "priceDataHash": "sha256:e47174494747c7e2ee389fcb4035276fa13c38fcb74840393fd74c299a4745f1",
+  "corporateActionHash": "sha256:04a5c595f64591e4ae4f5fda348c7e8318a4ccaf9dcb7bb43933cb6850d5513a",
+  "priceDataHash": "sha256:a2492f1a2e7250a7e2acf299ace20fdc811ce497a34d0cfad64cd15f51f78de6",
   "lastFullValidationAt": "2026-12-23T15:05:11Z",
-  "updatedAt": "2026-12-23T15:05:11Z"
+  "updatedAt": "2026-12-24T16:27:06Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "MDGL",
   "source": "yahoo",
   "firstDate": "2007-02-06",
-  "lastDate": "2026-12-21",
-  "records": 5001,
+  "lastDate": "2026-12-23",
+  "records": 5003,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2016-07-25",
   "lastSplitDate": "2016-07-25",
   "corporateActionHash": "sha256:85dd464ac41eb30fe5da9b44215d7a62da6d3983b3bd67870594411ed43d9aee",
-  "priceDataHash": "sha256:6c05514e0b1633d5da4fc01028d95d56bf30d71086af0ac74ab52c6434df86da",
+  "priceDataHash": "sha256:9bd2b39a41dc1a5a908954aa887c8ad354dc0292162b3f1844cabacd2e0af078",
   "lastFullValidationAt": "2026-12-23T15:24:39Z",
-  "updatedAt": "2026-12-23T15:24:39Z"
+  "updatedAt": "2026-12-24T16:37:04Z"
 }

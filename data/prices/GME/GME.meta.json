@@ -2,14 +2,14 @@
   "ticker": "GME",
   "source": "yahoo",
   "firstDate": "2002-02-13",
-  "lastDate": "2026-12-21",
-  "records": 6245,
+  "lastDate": "2026-12-23",
+  "records": 6247,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2022-07-22",
   "lastSplitDate": "2022-07-22",
   "corporateActionHash": "sha256:677ba173c3a096430e863804c060ed83b1472fbbd831b268d735fb505d8e2854",
-  "priceDataHash": "sha256:6296ad83a682175bd047a40b3b28e44d52ffe13cac8b8c87f3b491f3d9d207fd",
+  "priceDataHash": "sha256:42b1cda0306d6979668678fee700c355d3ce78b7372a104f0a92a2a5369169ba",
   "lastFullValidationAt": "2026-12-23T15:05:59Z",
-  "updatedAt": "2026-12-23T15:05:59Z"
+  "updatedAt": "2026-12-24T16:27:30Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "INOD",
   "source": "yahoo",
   "firstDate": "1993-08-10",
-  "lastDate": "2026-12-21",
-  "records": 8399,
+  "lastDate": "2026-12-23",
+  "records": 8401,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2001-03-26",
   "lastSplitDate": "2001-03-26",
   "corporateActionHash": "sha256:9a8b5cb9e90b856ad13f646760ff8b860b7810e6d82a24f1c983c384dd2d75db",
-  "priceDataHash": "sha256:fd2d5c0b3d99e21cf1867af77c54a00f8ddc81c853df583678db6bac75f55782",
+  "priceDataHash": "sha256:b65bd938ce048867c66b932f665e68109e7e30ff91ea8d53a75f828822512584",
   "lastFullValidationAt": "2026-12-23T15:13:45Z",
-  "updatedAt": "2026-12-23T15:13:45Z"
+  "updatedAt": "2026-12-24T16:31:26Z"
 }

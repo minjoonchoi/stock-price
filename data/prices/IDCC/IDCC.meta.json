@@ -2,14 +2,14 @@
   "ticker": "IDCC",
   "source": "yahoo",
   "firstDate": "1981-11-12",
-  "lastDate": "2026-12-21",
-  "records": 11342,
+  "lastDate": "2026-12-23",
+  "records": 11344,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-14",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:73ac64412b08d4e5df495bc98f7c729a4a365598e40eecd8e31e7c43b9b09aed",
-  "priceDataHash": "sha256:d1512b8054265262f772cdc96061afc5979a8a2bd3f5c50ec72c10130136e21a",
+  "priceDataHash": "sha256:0c12ad79659d8d1156c068fbf43aeb4501dcd9b5d9d4f2fdda23670108a844df",
   "lastFullValidationAt": "2026-12-23T15:12:43Z",
-  "updatedAt": "2026-12-23T15:12:43Z"
+  "updatedAt": "2026-12-24T16:30:54Z"
 }

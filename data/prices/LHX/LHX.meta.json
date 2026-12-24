@@ -2,14 +2,14 @@
   "ticker": "LHX",
   "source": "yahoo",
   "firstDate": "1981-12-31",
-  "lastDate": "2026-12-21",
-  "records": 11296,
+  "lastDate": "2026-12-23",
+  "records": 11298,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2009-05-11",
   "corporateActionHash": "sha256:54b4d06da04b9cee9e4741c369bcf0df37c9182804460e021f046700a6e0057e",
-  "priceDataHash": "sha256:d4f6e41275a1f051a01a90bb40891eab5b0dc9bd7795afa9ad3be9e07f544771",
+  "priceDataHash": "sha256:c712cba620c48f8083d53ab66ec1323edfe25febc23945c3887a3112cab4812a",
   "lastFullValidationAt": "2026-12-23T15:20:01Z",
-  "updatedAt": "2026-12-23T15:20:01Z"
+  "updatedAt": "2026-12-24T16:34:40Z"
 }

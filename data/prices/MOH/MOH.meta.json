@@ -2,14 +2,14 @@
   "ticker": "MOH",
   "source": "yahoo",
   "firstDate": "2003-07-02",
-  "lastDate": "2026-12-21",
-  "records": 5906,
+  "lastDate": "2026-12-23",
+  "records": 5908,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2011-05-23",
   "lastSplitDate": "2011-05-23",
   "corporateActionHash": "sha256:40b2a8d7b56c4a34be0ced8ef8abb6562e0ee1e4e194b5db6a19fd1e063645a7",
-  "priceDataHash": "sha256:cdb861df795aacd639b30ed1661875fe628d2fcaf179be6a766f4665155afb37",
+  "priceDataHash": "sha256:8f002e268cf760ee189779bd2641bab7142851d8e8bc7272e1f8c042033e439b",
   "lastFullValidationAt": "2026-12-23T15:26:55Z",
-  "updatedAt": "2026-12-23T15:26:55Z"
+  "updatedAt": "2026-12-24T16:38:12Z"
 }

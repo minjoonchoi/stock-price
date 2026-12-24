@@ -2,14 +2,14 @@
   "ticker": "JBHT",
   "source": "yahoo",
   "firstDate": "1983-11-22",
-  "lastDate": "2026-12-21",
-  "records": 10802,
+  "lastDate": "2026-12-23",
+  "records": 10804,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-06",
   "lastSplitDate": "2005-05-24",
   "corporateActionHash": "sha256:49ece0fe928c3d73e0f0a19e0f8f16b93aacb11c14de653f233ca45c4d6f64ff",
-  "priceDataHash": "sha256:f1152fb426de1034b722e3b9347afff442825b7569c9cf7cd3ce6373e9b98646",
+  "priceDataHash": "sha256:ca86fd25eea66528fc1913b3684caacca3a161957e139677f12898af06a31691",
   "lastFullValidationAt": "2026-12-23T15:15:55Z",
-  "updatedAt": "2026-12-23T15:15:55Z"
+  "updatedAt": "2026-12-24T16:32:34Z"
 }

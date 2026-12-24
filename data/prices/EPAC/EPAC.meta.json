@@ -2,14 +2,14 @@
   "ticker": "EPAC",
   "source": "yahoo",
   "firstDate": "2000-07-24",
-  "lastDate": "2026-12-21",
-  "records": 6643,
+  "lastDate": "2026-12-23",
+  "records": 6645,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-06",
   "lastSplitDate": "2007-11-09",
   "corporateActionHash": "sha256:6325b76282cd734487bfffd3088532d0d2c1f7f66485dee36a24b0579cad606a",
-  "priceDataHash": "sha256:c6e1c21f86bf76afa95385d8da375b8f8bf290d60ca29a67f2c3ec9c8e6672f5",
+  "priceDataHash": "sha256:ed4cd20fd3373714c6de9176a2efabb25789e29fa5ca468e514daabae4748160",
   "lastFullValidationAt": "2026-12-19T13:12:24Z",
-  "updatedAt": "2026-12-22T16:40:21Z"
+  "updatedAt": "2026-12-24T16:22:52Z"
 }

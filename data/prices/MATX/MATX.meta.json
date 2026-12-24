@@ -2,14 +2,14 @@
   "ticker": "MATX",
   "source": "yahoo",
   "firstDate": "1973-05-03",
-  "lastDate": "2026-12-21",
-  "records": 13440,
+  "lastDate": "2026-12-23",
+  "records": 13442,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-05",
   "lastSplitDate": "2012-07-02",
   "corporateActionHash": "sha256:639f6c119f0d8d955e9bae0dfcb5fcee40675fce3381583dfbb5efeca8108835",
-  "priceDataHash": "sha256:166675854277751de4e112beee397a17234b379e9caa24ae9bb7c176544d07d9",
+  "priceDataHash": "sha256:439f7f6e1ca2a5a1d36261efb6aedbc4526644b7d256f5685bf0955d7065c23b",
   "lastFullValidationAt": "2026-12-23T15:23:39Z",
-  "updatedAt": "2026-12-23T15:23:39Z"
+  "updatedAt": "2026-12-24T16:36:34Z"
 }

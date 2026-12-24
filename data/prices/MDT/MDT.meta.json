@@ -2,14 +2,14 @@
   "ticker": "MDT",
   "source": "yahoo",
   "firstDate": "1973-05-02",
-  "lastDate": "2026-12-21",
-  "records": 13396,
+  "lastDate": "2026-12-23",
+  "records": 13398,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-25",
+  "lastCorporateActionDate": "2026-12-23",
   "lastSplitDate": "1999-09-27",
-  "corporateActionHash": "sha256:f63f7de5623e66a67cc714d7e94d49432b3aa3bd16c2542e4477ed8c4e1e7978",
-  "priceDataHash": "sha256:bcdd34c95fda5abcdd6a3b8bff39f7aaa47a6cb65d04ed8e6aa023b66df02370",
+  "corporateActionHash": "sha256:e6bbb860544b9bf78f3dbde8f6f7cd687eabefcc2f00d9e7606731e7cf7e780f",
+  "priceDataHash": "sha256:70b9af269fa145cb2ebb4fd2a38afdc49bc43d6c04b5dc61f8abb9e4b20a93d8",
   "lastFullValidationAt": "2026-12-23T15:24:51Z",
-  "updatedAt": "2026-12-23T15:24:51Z"
+  "updatedAt": "2026-12-24T16:37:10Z"
 }

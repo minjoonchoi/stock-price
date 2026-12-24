@@ -2,14 +2,14 @@
   "ticker": "FITB",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-21",
-  "records": 11668,
+  "lastDate": "2026-12-23",
+  "records": 11670,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-30",
   "lastSplitDate": "2000-07-17",
   "corporateActionHash": "sha256:5c582ff0107eae105d93e5f506d1bb6fd10e202f6d7dddf6bed4f31351dd469d",
-  "priceDataHash": "sha256:402835ff436b987b853bee550b0eb654e623a8bbd70813aa6b4cc90e0498da59",
+  "priceDataHash": "sha256:8fd22ca8fdc0b21c891a20185f5a2748c3e3e41a9dfc03771d020e4d59fcf386",
   "lastFullValidationAt": "2026-12-23T15:01:21Z",
-  "updatedAt": "2026-12-23T15:01:21Z"
+  "updatedAt": "2026-12-24T16:25:10Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "INCY",
   "source": "yahoo",
   "firstDate": "1993-11-04",
-  "lastDate": "2026-12-21",
-  "records": 8338,
+  "lastDate": "2026-12-23",
+  "records": 8340,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2000-09-01",
   "lastSplitDate": "2000-09-01",
   "corporateActionHash": "sha256:04a231fc935d691d171a299b936afcd55ca9f0ab25251dd06c1cf66c7ed3d03e",
-  "priceDataHash": "sha256:e97db5eb00ccf89cc5c666af24bdf054ceccfbbc09db029eee6e3d97b4522806",
+  "priceDataHash": "sha256:5137059339b6a7e6fc73aae775a1af41c9cdeb3b564aae5172c2c1c87cae872e",
   "lastFullValidationAt": "2026-12-23T15:13:27Z",
-  "updatedAt": "2026-12-23T15:13:27Z"
+  "updatedAt": "2026-12-24T16:31:16Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "FIS",
   "source": "yahoo",
   "firstDate": "2001-06-20",
-  "lastDate": "2026-12-21",
-  "records": 6407,
+  "lastDate": "2026-12-23",
+  "records": 6409,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-14",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:a58dff921e73d930cdc0ed2583a890d8912597262f04fa9468952dac27951372",
-  "priceDataHash": "sha256:b109ad44a8b60b53c242651e10cffdde8ec7f5d58bd64a2f0ab0d960a96660e6",
+  "priceDataHash": "sha256:5cdf85dbfb574a8f3f1f558461e7bb838c502ab4f53d3c8fe32251b1b7059972",
   "lastFullValidationAt": "2026-12-23T15:01:13Z",
-  "updatedAt": "2026-12-23T15:01:13Z"
+  "updatedAt": "2026-12-24T16:25:06Z"
 }

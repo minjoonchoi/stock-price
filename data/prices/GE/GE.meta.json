@@ -2,14 +2,14 @@
   "ticker": "GE",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-21",
-  "records": 16226,
+  "lastDate": "2026-12-23",
+  "records": 16228,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-05",
   "lastSplitDate": "2024-04-02",
   "corporateActionHash": "sha256:c67719683909bb45a2357001232a5ce3d2b401d052f7f8c8d60113c6bf582c00",
-  "priceDataHash": "sha256:1fc0c724ccc6d313247663b3967e4701e1fca9e5189eeda45c4a47f5741d7da4",
+  "priceDataHash": "sha256:52035904fe1cfa4ad1e512a50df772beac46f98440a7cfd986656f2ecfbf4138",
   "lastFullValidationAt": "2026-12-23T15:04:39Z",
-  "updatedAt": "2026-12-23T15:04:39Z"
+  "updatedAt": "2026-12-24T16:26:50Z"
 }

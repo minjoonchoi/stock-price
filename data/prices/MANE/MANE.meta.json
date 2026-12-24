@@ -2,14 +2,14 @@
   "ticker": "MANE",
   "source": "yahoo",
   "firstDate": "2026-02-04",
-  "lastDate": "2026-12-21",
-  "records": 222,
+  "lastDate": "2026-12-23",
+  "records": 224,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:76ffc9755b666b1106f91c84a09e385dc2fb7bee410cf01967467aa9373a5e99",
+  "priceDataHash": "sha256:dddadb7e2552bd19fd6206f6f8a709b782ebc5bce196f4338582678ce2c1f149",
   "lastFullValidationAt": "2026-12-19T13:25:58Z",
-  "updatedAt": "2026-12-22T16:53:41Z"
+  "updatedAt": "2026-12-24T16:36:22Z"
 }
