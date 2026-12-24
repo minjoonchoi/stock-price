@@ -2,14 +2,14 @@
   "ticker": "TPC",
   "source": "yahoo",
   "firstDate": "1973-05-03",
-  "lastDate": "2026-12-21",
-  "records": 13523,
+  "lastDate": "2026-12-23",
+  "records": 13525,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-19",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:1c4e10623fdc27fa6bceac56b283bf7d8f00d232e625fa2d30c249feb744233b",
-  "priceDataHash": "sha256:9ec9046e2db040cd1e8c27baaeb321323eaf963bb7c01f57e6391de1e2bca404",
+  "priceDataHash": "sha256:19a9ba39fe1b003a2ca10ef3eecec84611e44e5188651cfbcb202befe1dcdfc8",
   "lastFullValidationAt": "2026-12-19T18:11:55Z",
-  "updatedAt": "2026-12-22T22:21:56Z"
+  "updatedAt": "2026-12-24T22:18:19Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "ORKA",
   "source": "yahoo",
   "firstDate": "1997-08-08",
-  "lastDate": "2026-12-21",
-  "records": 7223,
+  "lastDate": "2026-12-23",
+  "records": 7225,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2024-09-03",
   "lastSplitDate": "2024-09-03",
   "corporateActionHash": "sha256:592db6d7e77396645fee8bfd9e479b497d8ca7d83e4fe2f93dcba8810402f1ac",
-  "priceDataHash": "sha256:8214f519860a90e38e3773318ee71df3bcc7d124b402ef4aa977403bfb9603ec",
+  "priceDataHash": "sha256:ad4e1b12af6465d7f4e1abb618c65168a85ed955663ca95c1e3e785c27ffbe80",
   "lastFullValidationAt": "2026-12-19T17:48:55Z",
-  "updatedAt": "2026-12-22T22:10:26Z"
+  "updatedAt": "2026-12-24T22:06:45Z"
 }

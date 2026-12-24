@@ -2,14 +2,14 @@
   "ticker": "NDSN",
   "source": "yahoo",
   "firstDate": "1980-03-18",
-  "lastDate": "2026-12-21",
-  "records": 11468,
+  "lastDate": "2026-12-23",
+  "records": 11470,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-17",
   "lastSplitDate": "2011-04-13",
   "corporateActionHash": "sha256:26fdd3b876e6b6ad8e254b1087bac10616447b9d000b215ab58dfd35989e2c0f",
-  "priceDataHash": "sha256:abef602cab82671682ca98d602e33fa642a05e69115b69b4eb64ab2ad9d8e75d",
+  "priceDataHash": "sha256:5dc9628bea6eb97c38254f1e3fc57d50fd2e81fe63e73a908dcc77544b761fb7",
   "lastFullValidationAt": "2026-12-19T17:42:47Z",
-  "updatedAt": "2026-12-22T22:07:22Z"
+  "updatedAt": "2026-12-24T22:03:41Z"
 }

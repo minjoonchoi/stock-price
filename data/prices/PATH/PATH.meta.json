@@ -2,14 +2,14 @@
   "ticker": "PATH",
   "source": "yahoo",
   "firstDate": "2021-04-21",
-  "lastDate": "2026-12-21",
-  "records": 1425,
+  "lastDate": "2026-12-23",
+  "records": 1427,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:19416b7ef02c9c240bfceca1cc0d17278228a3e80594fd8dac6a870937a9e7f0",
+  "priceDataHash": "sha256:175c89ed3f274915ab78dd28c93065aa3cd4426d9b02d8cef8e60737e4e9d08b",
   "lastFullValidationAt": "2026-12-19T17:50:15Z",
-  "updatedAt": "2026-12-22T22:11:06Z"
+  "updatedAt": "2026-12-24T22:07:25Z"
 }

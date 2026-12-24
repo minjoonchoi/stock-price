@@ -2,14 +2,14 @@
   "ticker": "NUE",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-21",
-  "records": 11764,
+  "lastDate": "2026-12-23",
+  "records": 11766,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-30",
   "lastSplitDate": "2006-06-01",
   "corporateActionHash": "sha256:7f62ae8f7f5795507833247a7a33206f0129761a88cd90a294a15f22faf717d3",
-  "priceDataHash": "sha256:062c5053c4ed67502838768f741b93dee99c916665720f0b76d08eae49d0952e",
+  "priceDataHash": "sha256:3b9d855cfabd45b869a05f30ae8ea92005ac1e88b7cfb57577cfd84b57c7ce09",
   "lastFullValidationAt": "2026-12-19T17:45:59Z",
-  "updatedAt": "2026-12-22T22:08:58Z"
+  "updatedAt": "2026-12-24T22:05:17Z"
 }

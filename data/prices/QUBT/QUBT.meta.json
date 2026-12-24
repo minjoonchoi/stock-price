@@ -2,14 +2,14 @@
   "ticker": "QUBT",
   "source": "yahoo",
   "firstDate": "2007-02-01",
-  "lastDate": "2026-12-21",
-  "records": 5004,
+  "lastDate": "2026-12-23",
+  "records": 5006,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2018-07-03",
   "lastSplitDate": "2018-07-03",
   "corporateActionHash": "sha256:2baccedcc6907e5a5f44652060acc0bfaf348a0b27f00fea9d8bbcc2c342937a",
-  "priceDataHash": "sha256:4585322560fc0f651f14dcfaa184fa56816eb0571acdae0c33c1c313431d7498",
+  "priceDataHash": "sha256:0690d8c2e7303722407ced211bbccd393d43e9c6adbae69e801924fef72b89b0",
   "lastFullValidationAt": "2026-12-19T17:56:51Z",
-  "updatedAt": "2026-12-22T22:14:24Z"
+  "updatedAt": "2026-12-24T22:10:47Z"
 }

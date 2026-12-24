@@ -2,14 +2,14 @@
   "ticker": "TGT",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-21",
-  "records": 13514,
+  "lastDate": "2026-12-23",
+  "records": 13516,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-10",
   "lastSplitDate": "2000-07-20",
   "corporateActionHash": "sha256:a1665fd666a741da4867b9980464a44f40e154e129bfd47c1f15afc22c2fa538",
-  "priceDataHash": "sha256:53925683ccbd50e96dc5f3deeaee5af3eac80b752f29e3fe7b8211c8bc684d83",
+  "priceDataHash": "sha256:4d664b6def77d9193edb3fa8f7fc15b2ea38565e74eb32676720e020409da0b5",
   "lastFullValidationAt": "2026-12-19T18:10:31Z",
-  "updatedAt": "2026-12-22T22:21:14Z"
+  "updatedAt": "2026-12-24T22:17:37Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "SO",
   "source": "yahoo",
   "firstDate": "1981-12-31",
-  "lastDate": "2026-12-21",
-  "records": 11216,
+  "lastDate": "2026-12-23",
+  "records": 11218,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-16",
   "lastSplitDate": "2001-04-03",
   "corporateActionHash": "sha256:b601080d120c299ede85abf3c6e301e04b8f704e024f9535fc6bece3c43bca89",
-  "priceDataHash": "sha256:00750f821cbfbed1aae18997a209212ecfacb27b6d683fa18520b793d80a3706",
+  "priceDataHash": "sha256:aea6151a6e5bf741cb364112f5fd63806ed6b5e56eb5eb6bd2a50c45664da229",
   "lastFullValidationAt": "2026-12-19T18:06:03Z",
-  "updatedAt": "2026-12-22T22:19:00Z"
+  "updatedAt": "2026-12-24T22:15:23Z"
 }

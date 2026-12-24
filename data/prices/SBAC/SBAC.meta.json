@@ -2,14 +2,14 @@
   "ticker": "SBAC",
   "source": "yahoo",
   "firstDate": "1999-06-16",
-  "lastDate": "2026-12-21",
-  "records": 6922,
+  "lastDate": "2026-12-23",
+  "records": 6924,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-12",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:6c91ed813dd05ce02b2df1c69422a44c5d2b6575c0937e522eff3df8b3780af7",
-  "priceDataHash": "sha256:20b43817104d7a62aebad27c7ab6c44f0d2acb7746d9709c425782ae97ecba03",
+  "priceDataHash": "sha256:9e247f40c0f5cc073399f0c9bcaa1c27522f8f58c624743aa5a9b6b4ef9e5850",
   "lastFullValidationAt": "2026-12-19T18:02:03Z",
-  "updatedAt": "2026-12-22T22:17:00Z"
+  "updatedAt": "2026-12-24T22:13:23Z"
 }

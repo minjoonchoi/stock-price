@@ -2,14 +2,14 @@
   "ticker": "SIRI",
   "source": "yahoo",
   "firstDate": "1994-09-13",
-  "lastDate": "2026-12-21",
-  "records": 8088,
+  "lastDate": "2026-12-23",
+  "records": 8090,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-06",
   "lastSplitDate": "2024-09-10",
   "corporateActionHash": "sha256:90f407efe51ab0cd2963e85509c848f2da26a26c1351116c34e2e54263fe2fa9",
-  "priceDataHash": "sha256:c2bfab95921ecceb5b892fb76a10771ebe6759452e2129beff6ca13a391b0b8a",
+  "priceDataHash": "sha256:dcf7943db2ff561ad3edd7a6522aff99d8ec94377b08c24248a32df3f8876af0",
   "lastFullValidationAt": "2026-12-19T18:03:55Z",
-  "updatedAt": "2026-12-22T22:17:56Z"
+  "updatedAt": "2026-12-24T22:14:19Z"
 }

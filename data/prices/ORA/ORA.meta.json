@@ -2,14 +2,14 @@
   "ticker": "ORA",
   "source": "yahoo",
   "firstDate": "2004-11-11",
-  "lastDate": "2026-12-21",
-  "records": 5562,
+  "lastDate": "2026-12-23",
+  "records": 5564,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-18",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:1497a784b7ce1336cf04cadafe1e9c33dd36350790150fdb09a0244534f21d64",
-  "priceDataHash": "sha256:44d070c8c98533cab2ff45fb99bb046242f7b21ebea9e0f87541d21ffa916414",
+  "priceDataHash": "sha256:2c80ee7dc6da5520c04b2fb08eb9d29a861bf98c1e52551671641fd9f1c69016",
   "lastFullValidationAt": "2026-12-19T17:48:43Z",
-  "updatedAt": "2026-12-22T22:10:20Z"
+  "updatedAt": "2026-12-24T22:06:39Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "POR",
   "source": "yahoo",
   "firstDate": "2006-03-31",
-  "lastDate": "2026-12-21",
-  "records": 5201,
+  "lastDate": "2026-12-23",
+  "records": 5203,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-25",
+  "lastCorporateActionDate": "2026-12-22",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:ff8aaca38ea33c885276bee31cdfd0c861ab18d6a79affb2f88d3438af226271",
-  "priceDataHash": "sha256:4a88aa9c3f5223e5607cefc819f133d9d8d6f65bf99b0a00e29160c6737e9c82",
+  "corporateActionHash": "sha256:dd9ce11a2aec9b644302b92b25e6f67c2ba40524f7992fec29c0f6cbb7da0ca7",
+  "priceDataHash": "sha256:4bb95379602cb92802fb47fddcbbd30ae2d0809ccf31db0dcea76ba664ab2882",
   "lastFullValidationAt": "2026-12-19T17:54:07Z",
-  "updatedAt": "2026-12-22T22:13:02Z"
+  "updatedAt": "2026-12-24T22:09:21Z"
 }

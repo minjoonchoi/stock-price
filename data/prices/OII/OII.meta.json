@@ -2,14 +2,14 @@
   "ticker": "OII",
   "source": "yahoo",
   "firstDate": "1975-10-31",
-  "lastDate": "2026-12-21",
-  "records": 12888,
+  "lastDate": "2026-12-23",
+  "records": 12890,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2017-08-23",
   "lastSplitDate": "2011-06-13",
   "corporateActionHash": "sha256:65a6b63c307c00737678d930ca66e48582924d0d2a58ff0bcdd0af9516f9416b",
-  "priceDataHash": "sha256:3f3728b34f7f803b9ddbf9d11f7c86d6f4a4ecff965abb05633323582a0616e8",
+  "priceDataHash": "sha256:0effea64d528d6bba31537e7593ccd82a1d962537a07f8db731307fbf500b971",
   "lastFullValidationAt": "2026-12-19T17:47:39Z",
-  "updatedAt": "2026-12-22T22:09:48Z"
+  "updatedAt": "2026-12-24T22:06:07Z"
 }

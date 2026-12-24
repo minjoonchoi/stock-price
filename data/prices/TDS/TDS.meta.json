@@ -2,14 +2,14 @@
   "ticker": "TDS",
   "source": "yahoo",
   "firstDate": "1981-12-15",
-  "lastDate": "2026-12-21",
-  "records": 11283,
+  "lastDate": "2026-12-23",
+  "records": 11285,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-16",
   "lastSplitDate": "2012-01-25",
   "corporateActionHash": "sha256:db4cc77a37d8305460e62bbbb4a67e7501997ada823d9ca29d1e08eedd4ed6a3",
-  "priceDataHash": "sha256:f36725df2731bc46a449ad526816eecba2e86ff4e80921fb0ae8bf849e6d5eae",
+  "priceDataHash": "sha256:5b58834636f539bd6a35cb2284b9772131c73a6aa934938719b374ebdbe91f5e",
   "lastFullValidationAt": "2026-12-19T18:09:55Z",
-  "updatedAt": "2026-12-22T22:20:56Z"
+  "updatedAt": "2026-12-24T22:17:19Z"
 }

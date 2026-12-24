@@ -1,6 +1,15 @@
 {
-  "lastDate": "2026-07-02",
-  "records": 45,
-  "updatedAt": "2026-07-04T17:23:59Z",
-  "source": "yahoo"
+  "ticker": "PS",
+  "source": "yahoo",
+  "firstDate": "2026-04-29",
+  "lastDate": "2026-12-23",
+  "records": 166,
+  "backfillCompleted": true,
+  "adjustedSeriesValidated": true,
+  "lastCorporateActionDate": "2026-10-09",
+  "lastSplitDate": "",
+  "corporateActionHash": "sha256:f94a2ba70ac3725f57d622bdff442c58fcdcaa0cd00e1468b54887028b84d9f3",
+  "priceDataHash": "sha256:755edab8da5a39e4cb208b3afa8ef45a92b80a01b82cf6e6856a647e44f785b6",
+  "lastFullValidationAt": "2026-12-24T22:10:03Z",
+  "updatedAt": "2026-12-24T22:10:03Z"
 }

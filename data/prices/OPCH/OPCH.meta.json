@@ -2,14 +2,14 @@
   "ticker": "OPCH",
   "source": "yahoo",
   "firstDate": "1996-08-15",
-  "lastDate": "2026-12-21",
-  "records": 7636,
+  "lastDate": "2026-12-23",
+  "records": 7638,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2020-02-03",
   "lastSplitDate": "2020-02-03",
   "corporateActionHash": "sha256:3025fb293e722cfdff095346c7c59fb3eb689f3b0ce87e86a62c764584694f63",
-  "priceDataHash": "sha256:b1429a4dc707aaac51280e57dc6dde79d33f0d74121220c937485780e2e8f40f",
+  "priceDataHash": "sha256:b2d4ae2a9f273bd2ab3e1668a3155dfedfd559979a91136369b7dbd08b73462e",
   "lastFullValidationAt": "2026-12-19T17:48:35Z",
-  "updatedAt": "2026-12-22T22:10:16Z"
+  "updatedAt": "2026-12-24T22:06:35Z"
 }

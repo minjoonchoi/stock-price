@@ -2,14 +2,14 @@
   "ticker": "SJM",
   "source": "yahoo",
   "firstDate": "1994-10-31",
-  "lastDate": "2026-12-21",
-  "records": 8073,
+  "lastDate": "2026-12-23",
+  "records": 8075,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:fc3fe0b3cf05cf737dcfcef31f78f6c027327c7665a73ddba467625293c30f22",
-  "priceDataHash": "sha256:2b56c341fb7c8f3ae1b928b7907dde1374e34fe4e6151b5f75c906270bfda3d6",
+  "priceDataHash": "sha256:8f1cd4f24dbfc3c9d5772b24e2ea1a009c22ee88fe03b6ada52e2d7163de060e",
   "lastFullValidationAt": "2026-12-19T18:04:07Z",
-  "updatedAt": "2026-12-22T22:18:02Z"
+  "updatedAt": "2026-12-24T22:14:25Z"
 }

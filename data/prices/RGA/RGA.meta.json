@@ -2,14 +2,14 @@
   "ticker": "RGA",
   "source": "yahoo",
   "firstDate": "2008-09-12",
-  "lastDate": "2026-12-21",
-  "records": 4597,
+  "lastDate": "2026-12-23",
+  "records": 4599,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-17",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:700a90f0af236d21388231af2a160006a3bea5b4d1eef04a24f60f3d1d9f89ec",
-  "priceDataHash": "sha256:9d1ab51d0e6780506e2793e40f3c4723d4c30eec9c9353537f5fed94a9b16013",
+  "priceDataHash": "sha256:0d7eb21176f95d5b6ff27630bf8d44bf25256c31c296e1625e08633bbf72b23c",
   "lastFullValidationAt": "2026-12-19T17:58:23Z",
-  "updatedAt": "2026-12-22T22:15:10Z"
+  "updatedAt": "2026-12-24T22:11:33Z"
 }

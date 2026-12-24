@@ -2,14 +2,14 @@
   "ticker": "NSIT",
   "source": "yahoo",
   "firstDate": "1995-01-24",
-  "lastDate": "2026-12-21",
-  "records": 8031,
+  "lastDate": "2026-12-23",
+  "records": 8033,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2000-09-19",
   "lastSplitDate": "2000-09-19",
   "corporateActionHash": "sha256:fd43281c63a545350481892332fb404036a3b53205559e3c7a2ac4d57191cabb",
-  "priceDataHash": "sha256:be0dfe759c58a826909898992930c444d5e8743bccc69c451d69e66feb45378b",
+  "priceDataHash": "sha256:20efbbb49d88fae6de46d3cdd07acda933204eb368eb26a759a66060bc6884d1",
   "lastFullValidationAt": "2026-12-19T17:45:23Z",
-  "updatedAt": "2026-12-22T22:08:40Z"
+  "updatedAt": "2026-12-24T22:04:59Z"
 }

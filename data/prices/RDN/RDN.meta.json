@@ -2,14 +2,14 @@
   "ticker": "RDN",
   "source": "yahoo",
   "firstDate": "1992-10-30",
-  "lastDate": "2026-12-21",
-  "records": 8580,
+  "lastDate": "2026-12-23",
+  "records": 8582,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-23",
   "lastSplitDate": "2001-06-21",
   "corporateActionHash": "sha256:72dac901f9c98ba7190ff557734ae3fbddc5ad697ad41f0c3254720556f8209f",
-  "priceDataHash": "sha256:87f07280a7964f39516002ae8fff12fe3e247e6ede690652d645b3dcf7dc40b1",
+  "priceDataHash": "sha256:fbe1e7c5c0871410039b6aa8fb7d711ac27b63f06c2d3649c620147f7f470f4d",
   "lastFullValidationAt": "2026-12-19T17:57:39Z",
-  "updatedAt": "2026-12-22T22:14:48Z"
+  "updatedAt": "2026-12-24T22:11:11Z"
 }

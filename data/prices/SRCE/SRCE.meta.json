@@ -2,14 +2,14 @@
   "ticker": "SRCE",
   "source": "yahoo",
   "firstDate": "1983-08-12",
-  "lastDate": "2026-12-21",
-  "records": 10747,
+  "lastDate": "2026-12-23",
+  "records": 10749,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-03",
   "lastSplitDate": "2006-08-03",
   "corporateActionHash": "sha256:4d2fdc4635c4f7b4dde43bed4eaebff246480598e23361c73216ae7f159532fc",
-  "priceDataHash": "sha256:b1a8572ab75ea1b2e4f77d04471127200a9744852b801e13a04c47c7b6eb024a",
+  "priceDataHash": "sha256:fb234dc9312b1d0b8fe13754b8fde9ea29ea166302feb51abdf25fa8db88f2b8",
   "lastFullValidationAt": "2026-12-19T18:07:03Z",
-  "updatedAt": "2026-12-22T22:19:30Z"
+  "updatedAt": "2026-12-24T22:15:53Z"
 }

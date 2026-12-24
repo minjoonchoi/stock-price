@@ -2,14 +2,14 @@
   "ticker": "UAL",
   "source": "yahoo",
   "firstDate": "2006-02-06",
-  "lastDate": "2026-12-21",
-  "records": 5252,
+  "lastDate": "2026-12-23",
+  "records": 5254,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2008-01-07",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:3b3bd685cec9dffc9a0d3105effb499057869b98c65525c10de1c45daddb9c48",
-  "priceDataHash": "sha256:dc177a41f95b7072dfe8d47c5bc4f1114b0aaf99736bb28e7215e6fed4d7dc26",
+  "priceDataHash": "sha256:d0ed46c77c26d9471a5fc36f41415a27d81327e9a68eab5712808b81b6274429",
   "lastFullValidationAt": "2026-12-19T18:14:19Z",
-  "updatedAt": "2026-12-22T22:23:08Z"
+  "updatedAt": "2026-12-24T22:19:31Z"
 }

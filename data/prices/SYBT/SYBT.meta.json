@@ -2,14 +2,14 @@
   "ticker": "SYBT",
   "source": "yahoo",
   "firstDate": "1993-03-24",
-  "lastDate": "2026-12-21",
-  "records": 8198,
+  "lastDate": "2026-12-23",
+  "records": 8200,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-21",
   "lastSplitDate": "2016-05-31",
   "corporateActionHash": "sha256:159a9003dda07c1d27c404e79a992ffe361f26a423e3827e382a0e6deb675314",
-  "priceDataHash": "sha256:5b6d2ccdecbbbf2677f196d575fa1df003a8abb50bcebab20d217b7023a80348",
+  "priceDataHash": "sha256:00b1eee13c36850670095aca0b0b4ab7076f9595642b2973fe0d542b92364e87",
   "lastFullValidationAt": "2026-12-19T18:09:03Z",
-  "updatedAt": "2026-12-22T22:20:30Z"
+  "updatedAt": "2026-12-24T22:16:53Z"
 }

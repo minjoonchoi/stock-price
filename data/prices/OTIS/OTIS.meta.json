@@ -2,14 +2,14 @@
   "ticker": "OTIS",
   "source": "yahoo",
   "firstDate": "2020-03-19",
-  "lastDate": "2026-12-21",
-  "records": 1699,
+  "lastDate": "2026-12-23",
+  "records": 1701,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:b6572e12da1184b2eefd5345f7172aae12a5eb4e743ceb4f638645e4764f0101",
-  "priceDataHash": "sha256:c169a860983a32ffc2319d51421a5b0a4a44b3544344fcfa8ac604b5e7126a55",
+  "priceDataHash": "sha256:e2e02a3f14f55e9448eab7cc91e18e050a380e1b0ac2f5ff0b60f9cdd84417ed",
   "lastFullValidationAt": "2026-12-19T17:49:19Z",
-  "updatedAt": "2026-12-22T22:10:38Z"
+  "updatedAt": "2026-12-24T22:06:57Z"
 }

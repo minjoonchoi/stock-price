@@ -2,14 +2,14 @@
   "ticker": "PBLS",
   "source": "yahoo",
   "firstDate": "2026-06-10",
-  "lastDate": "2026-12-21",
-  "records": 135,
+  "lastDate": "2026-12-23",
+  "records": 137,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:4fa6607144a5776d269222601826ecfca529b2c621746129b69bffa19a79eb1c",
+  "priceDataHash": "sha256:0295a213d568626c77026b1928f47bcb5d233bbe542318730b2e897bb10fc3d0",
   "lastFullValidationAt": "2026-12-19T17:50:51Z",
-  "updatedAt": "2026-12-22T22:11:24Z"
+  "updatedAt": "2026-12-24T22:07:43Z"
 }
