@@ -2,14 +2,14 @@
   "ticker": "NLY",
   "source": "yahoo",
   "firstDate": "1997-10-08",
-  "lastDate": "2026-12-23",
-  "records": 7278,
+  "lastDate": "2026-12-24",
+  "records": 7279,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-30",
   "lastSplitDate": "2022-09-26",
   "corporateActionHash": "sha256:eb6f9ec62e529ddb7698a03804424eceaec93fe168aa143e2c485827d184be40",
-  "priceDataHash": "sha256:b25658fdb6c5e62e5dd50e6fcdb3906cf0e2eccb03eadeb9e80212ecb8c3eb45",
+  "priceDataHash": "sha256:7b0e56dab96077c2248f8a5c6b03612103e791e4acbb2fbf90013459290edf69",
   "lastFullValidationAt": "2026-12-19T17:44:23Z",
-  "updatedAt": "2026-12-24T22:04:29Z"
+  "updatedAt": "2026-12-25T22:05:21Z"
 }

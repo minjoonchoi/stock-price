@@ -2,14 +2,14 @@
   "ticker": "PG",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-23",
-  "records": 16254,
+  "lastDate": "2026-12-24",
+  "records": 16255,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-23",
   "lastSplitDate": "2004-06-21",
   "corporateActionHash": "sha256:5404b26fd5f0abf425b27589ebc9be67cb406dcf8018ce1143118ec499af2bd6",
-  "priceDataHash": "sha256:d67c52c7f30d0db01ea7253888043a5c460308d29349176f3fd99e011a28bc49",
+  "priceDataHash": "sha256:ba59f18d3fb216eb12483cbd0143c1a71ffd7424fd77bf2f3e1aade739052ec4",
   "lastFullValidationAt": "2026-12-19T17:52:07Z",
-  "updatedAt": "2026-12-24T22:08:21Z"
+  "updatedAt": "2026-12-25T22:09:14Z"
 }

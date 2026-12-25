@@ -2,14 +2,14 @@
   "ticker": "PFE",
   "source": "yahoo",
   "firstDate": "1972-06-01",
-  "lastDate": "2026-12-23",
-  "records": 13636,
+  "lastDate": "2026-12-24",
+  "records": 13637,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-06",
   "lastSplitDate": "2020-11-17",
   "corporateActionHash": "sha256:522cae3cd88dbfb51d80f5e12c8a6cde1d4129169a2ef5a1eb4a71c77b2914c4",
-  "priceDataHash": "sha256:65185900c1f3a27584f141ce7a6dec5e05f12d279e4bdffb1355d75812a19c0e",
+  "priceDataHash": "sha256:60d35edd49d806b507d207fa90e47361ec92681975dacb038093bb884688986d",
   "lastFullValidationAt": "2026-12-19T17:51:51Z",
-  "updatedAt": "2026-12-24T22:08:13Z"
+  "updatedAt": "2026-12-25T22:09:06Z"
 }

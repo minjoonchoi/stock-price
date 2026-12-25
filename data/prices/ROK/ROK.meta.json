@@ -2,14 +2,14 @@
   "ticker": "ROK",
   "source": "yahoo",
   "firstDate": "1981-12-31",
-  "lastDate": "2026-12-23",
-  "records": 11282,
+  "lastDate": "2026-12-24",
+  "records": 11283,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-16",
   "lastSplitDate": "1987-04-14",
   "corporateActionHash": "sha256:fefcdfec0fed33e39611c07e2a1889d9e570a59548f92523a417b1875056a89f",
-  "priceDataHash": "sha256:fd29a705037888bd2c23b3f013e21f680e98dfae0cd3968181176c200505c1c3",
+  "priceDataHash": "sha256:ac2e999b57b6b334a54489fbaabfd2eb9577fbfcbcb60107ae8c00da2fe423d2",
   "lastFullValidationAt": "2026-12-19T17:59:55Z",
-  "updatedAt": "2026-12-24T22:12:19Z"
+  "updatedAt": "2026-12-25T22:13:09Z"
 }

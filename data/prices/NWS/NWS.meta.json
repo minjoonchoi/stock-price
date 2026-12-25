@@ -2,14 +2,14 @@
   "ticker": "NWS",
   "source": "yahoo",
   "firstDate": "2013-06-19",
-  "lastDate": "2026-12-23",
-  "records": 3400,
+  "lastDate": "2026-12-24",
+  "records": 3401,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-09",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:c95d582283f6fb49c69cde68d6490d97ab8a3358f130f6564dbbb841795c2761",
-  "priceDataHash": "sha256:91e497f4168fb44d00e94a95e4b640af6d0a5f39ec1910c9a2b58d48343f37b2",
+  "priceDataHash": "sha256:46fc5e7a055f5f387d1048603cb29dd763a26806d8724c59566edf686a3f5fb3",
   "lastFullValidationAt": "2026-12-19T17:46:39Z",
-  "updatedAt": "2026-12-24T22:05:37Z"
+  "updatedAt": "2026-12-25T22:06:29Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "PRK",
   "source": "yahoo",
   "firstDate": "1990-09-05",
-  "lastDate": "2026-12-23",
-  "records": 8745,
+  "lastDate": "2026-12-24",
+  "records": 8746,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-20",
   "lastSplitDate": "2004-11-29",
   "corporateActionHash": "sha256:bc39f6cd45415fa84927ea383aabb250f87b4261b834249e1d6329e7f6e5efa7",
-  "priceDataHash": "sha256:be9a6b214892c9461dc7c5a6f15abe0471708509f3f0c7733144674c8ecaef0f",
+  "priceDataHash": "sha256:85ba46ae26a3153bab8d46dd4c837bf164557285a6eebded6fbf35e3d1839311",
   "lastFullValidationAt": "2026-12-19T17:55:07Z",
-  "updatedAt": "2026-12-24T22:09:51Z"
+  "updatedAt": "2026-12-25T22:10:44Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "PRDO",
   "source": "yahoo",
   "firstDate": "1998-01-29",
-  "lastDate": "2026-12-23",
-  "records": 7271,
+  "lastDate": "2026-12-24",
+  "records": 7272,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-27",
   "lastSplitDate": "2003-08-25",
   "corporateActionHash": "sha256:02b970cad3e16152edadc0d54e65c0c13e74acfad176106bcca46d38c1ae39e8",
-  "priceDataHash": "sha256:c2815840aa636f3c5fb2b813299173e9e6ef6990b81c3650dd086c6968d25deb",
+  "priceDataHash": "sha256:69bd5077d00d1a1d76411ad985041cdbccae001da29eb9ecc2a0920a7855e371",
   "lastFullValidationAt": "2026-12-19T17:54:51Z",
-  "updatedAt": "2026-12-24T22:09:43Z"
+  "updatedAt": "2026-12-25T22:10:35Z"
 }

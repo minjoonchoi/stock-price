@@ -2,14 +2,14 @@
   "ticker": "SNEX",
   "source": "yahoo",
   "firstDate": "1995-03-06",
-  "lastDate": "2026-12-23",
-  "records": 8005,
+  "lastDate": "2026-12-24",
+  "records": 8006,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-07-20",
   "lastSplitDate": "2026-07-20",
   "corporateActionHash": "sha256:ef0489cb7ecbe2130b70be6e065ed3e9bf47000e1d76e117bbc8d74fff344de9",
-  "priceDataHash": "sha256:7c94ce144cd93461a06161cf41e4f08ed95dbf9ac695ce33ae6ddcee38c21314",
+  "priceDataHash": "sha256:07c2b4e579f1eba9bc674a43504f63affaa01b159e668accc7666acc87b39e9d",
   "lastFullValidationAt": "2026-12-19T18:05:47Z",
-  "updatedAt": "2026-12-24T22:15:15Z"
+  "updatedAt": "2026-12-25T22:16:05Z"
 }

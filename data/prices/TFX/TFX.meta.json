@@ -2,14 +2,14 @@
   "ticker": "TFX",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-23",
-  "records": 11603,
+  "lastDate": "2026-12-24",
+  "records": 11604,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-16",
   "lastSplitDate": "1997-06-17",
   "corporateActionHash": "sha256:4fbc446ea0e6536f61b9bfa7443e88e5742397da472d820ac27c9fbdbabd1dc1",
-  "priceDataHash": "sha256:faec011afea3024787b2a491d936756504c120d3eda760f4170e425e0feab3dd",
+  "priceDataHash": "sha256:1bf79417f9a6a665672782229de39ba867a6c27fc96b0ca64cec8cc6d95cdf5b",
   "lastFullValidationAt": "2026-12-19T18:10:27Z",
-  "updatedAt": "2026-12-24T22:17:35Z"
+  "updatedAt": "2026-12-25T22:18:25Z"
 }

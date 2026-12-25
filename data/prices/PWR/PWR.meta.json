@@ -2,14 +2,14 @@
   "ticker": "PWR",
   "source": "yahoo",
   "firstDate": "1998-02-12",
-  "lastDate": "2026-12-23",
-  "records": 7261,
+  "lastDate": "2026-12-24",
+  "records": 7262,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-01",
   "lastSplitDate": "2000-04-10",
   "corporateActionHash": "sha256:9e18f703574c28d600be809bc52ee963decfe2e2e1c82647acb7f87b0f065f8c",
-  "priceDataHash": "sha256:d965e7470702e9ec59402f7f194590fb2a9a9507308868c9ffe96ff9a8885bfa",
+  "priceDataHash": "sha256:227159cb2b21d04826940c55ead7c2bbd3a8874836ee3c3e8bacc303812269ee",
   "lastFullValidationAt": "2026-12-19T17:56:19Z",
-  "updatedAt": "2026-12-24T22:10:31Z"
+  "updatedAt": "2026-12-25T22:11:21Z"
 }

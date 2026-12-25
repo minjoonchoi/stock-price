@@ -2,14 +2,14 @@
   "ticker": "PAYX",
   "source": "yahoo",
   "firstDate": "1983-08-26",
-  "lastDate": "2026-12-23",
-  "records": 10875,
+  "lastDate": "2026-12-24",
+  "records": 10876,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-26",
   "lastSplitDate": "2000-05-23",
   "corporateActionHash": "sha256:1338f92aa2d3ff9594bf6a60166b3a888731706b716ddad06a0cf13cc71982c8",
-  "priceDataHash": "sha256:17c4c59b6c142e0148e24e711a723685d451763a4061bb540a6079354b76eedc",
+  "priceDataHash": "sha256:a8e77ccdc39badca8e4404f4c95f31e59199c291bc3caae844da1c17c33cd1e4",
   "lastFullValidationAt": "2026-12-19T17:50:35Z",
-  "updatedAt": "2026-12-24T22:07:35Z"
+  "updatedAt": "2026-12-25T22:08:27Z"
 }

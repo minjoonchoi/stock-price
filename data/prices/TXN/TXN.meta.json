@@ -2,14 +2,14 @@
   "ticker": "TXN",
   "source": "yahoo",
   "firstDate": "1972-06-01",
-  "lastDate": "2026-12-23",
-  "records": 13686,
+  "lastDate": "2026-12-24",
+  "records": 13687,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-30",
   "lastSplitDate": "2000-05-23",
   "corporateActionHash": "sha256:26fdeee683e07a322aced0887b33ca00d1ce8bf072d2340a1b98e7b3f4e9c3f6",
-  "priceDataHash": "sha256:d374050c09d9945aea0e088cee8c9cfa0d045b713b9bb052732679e16c8125ce",
+  "priceDataHash": "sha256:1824d8ad8894567af9426fdea8849f4874535b28c75238cb903fe456c7f1a334",
   "lastFullValidationAt": "2026-12-19T18:13:55Z",
-  "updatedAt": "2026-12-24T22:19:19Z"
+  "updatedAt": "2026-12-25T22:20:09Z"
 }
