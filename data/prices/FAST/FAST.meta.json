@@ -2,14 +2,14 @@
   "ticker": "FAST",
   "source": "yahoo",
   "firstDate": "1987-08-20",
-  "lastDate": "2026-12-23",
-  "records": 9806,
+  "lastDate": "2026-12-24",
+  "records": 9807,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-28",
   "lastSplitDate": "2025-05-22",
   "corporateActionHash": "sha256:49896d27b8277e90001b7f638b5609f7e6d4280671692436d676ad25adc9f52a",
-  "priceDataHash": "sha256:63a98f2869bb64095838dbac47e258c88e53ff08cac1bd23ba70413388238a15",
+  "priceDataHash": "sha256:9190baf7169f1f36a1e2a68bebf85d68bb3b2227830d5e257cbea4579bebad90",
   "lastFullValidationAt": "2026-12-23T14:59:37Z",
-  "updatedAt": "2026-12-24T16:24:18Z"
+  "updatedAt": "2026-12-25T16:32:34Z"
 }

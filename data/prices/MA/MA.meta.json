@@ -2,14 +2,14 @@
   "ticker": "MA",
   "source": "yahoo",
   "firstDate": "2006-05-25",
-  "lastDate": "2026-12-23",
-  "records": 5178,
+  "lastDate": "2026-12-24",
+  "records": 5179,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-09",
   "lastSplitDate": "2014-01-22",
   "corporateActionHash": "sha256:041b8ff1c9b2585e7119caee4755fa1c661605b7bd9e1162dcd8012d65cd8342",
-  "priceDataHash": "sha256:2a0f6071c6489a4f31effdc4e1c87069313fa87867296a6d14c327d7b711938c",
+  "priceDataHash": "sha256:35ab2ff6e4dff98fbc202e91889e19b9b2458f5b793c364fabbdd9e7662acbdd",
   "lastFullValidationAt": "2026-12-23T15:22:55Z",
-  "updatedAt": "2026-12-24T16:36:10Z"
+  "updatedAt": "2026-12-25T16:44:24Z"
 }

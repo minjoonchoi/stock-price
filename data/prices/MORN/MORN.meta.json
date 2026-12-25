@@ -2,14 +2,14 @@
   "ticker": "MORN",
   "source": "yahoo",
   "firstDate": "2005-05-03",
-  "lastDate": "2026-12-23",
-  "records": 5446,
+  "lastDate": "2026-12-24",
+  "records": 5447,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-02",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:990221985f85822fa310c3722e5e248728eeab0798c7c42bd7d7de845abeddec",
-  "priceDataHash": "sha256:5fa2807a976ba047c9ac41a311c35e942082cfc48e6ce2d34a839068519d72c6",
+  "priceDataHash": "sha256:f7d40fd7f79ca6d2b66cf1c86d5b198abd1567e1795f18673a6a12be1657c2f1",
   "lastFullValidationAt": "2026-12-23T15:26:59Z",
-  "updatedAt": "2026-12-24T16:38:14Z"
+  "updatedAt": "2026-12-25T16:46:28Z"
 }

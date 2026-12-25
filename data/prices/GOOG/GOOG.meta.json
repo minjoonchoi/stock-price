@@ -2,14 +2,14 @@
   "ticker": "GOOG",
   "source": "yahoo",
   "firstDate": "2004-08-19",
-  "lastDate": "2026-12-23",
-  "records": 5623,
+  "lastDate": "2026-12-24",
+  "records": 5624,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-07",
   "lastSplitDate": "2022-07-18",
   "corporateActionHash": "sha256:09afc600f60f63bc9bffd0b3acb1f0e167aed8b7532a607b75814ab8f56d96f1",
-  "priceDataHash": "sha256:b6d844662bbc190887299f15dbe597437731ba2a05e2fb3dd0fe823abfdb3311",
+  "priceDataHash": "sha256:0fbaea6d1aabc6f5b922710d02a586c533782048f2cffca84510910b174e13e7",
   "lastFullValidationAt": "2026-12-23T15:06:25Z",
-  "updatedAt": "2026-12-24T16:27:44Z"
+  "updatedAt": "2026-12-25T16:36:02Z"
 }

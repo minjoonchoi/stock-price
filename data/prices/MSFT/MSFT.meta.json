@@ -2,14 +2,14 @@
   "ticker": "MSFT",
   "source": "yahoo",
   "firstDate": "1986-03-13",
-  "lastDate": "2026-12-23",
-  "records": 10234,
+  "lastDate": "2026-12-24",
+  "records": 10235,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-19",
   "lastSplitDate": "2003-02-18",
   "corporateActionHash": "sha256:df56ba7dc00d4de9eb6bfa933ea819e2c3a802cc1012e979d40d1b86b93287ce",
-  "priceDataHash": "sha256:9d9ae75996a1125a2a8e5944ae34b179bd90b916eb815c146f7d0e5e8d67bf09",
+  "priceDataHash": "sha256:95602345651f88c65a1db163821810ce6f954f190da11a84c0222d37d79882ea",
   "lastFullValidationAt": "2026-12-23T15:28:09Z",
-  "updatedAt": "2026-12-24T16:38:50Z"
+  "updatedAt": "2026-12-25T16:47:04Z"
 }

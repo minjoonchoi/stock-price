@@ -2,14 +2,14 @@
   "ticker": "INVX",
   "source": "yahoo",
   "firstDate": "1997-10-23",
-  "lastDate": "2026-12-23",
-  "records": 7337,
+  "lastDate": "2026-12-24",
+  "records": 7338,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2006-10-06",
   "lastSplitDate": "2006-10-06",
   "corporateActionHash": "sha256:54f9215916325322c4f459c3114d44960746087e94b76aa6b7879baeb8f47034",
-  "priceDataHash": "sha256:236b3cb62b7d2ccb527dd4ed1a15aebf41ff767348e345e8abc45da2929e4cb0",
+  "priceDataHash": "sha256:fb89adb53679e4a3aa2cbffaa936a7536777c0f82b65244405ee98ab86f266f4",
   "lastFullValidationAt": "2026-12-23T15:14:17Z",
-  "updatedAt": "2026-12-24T16:31:42Z"
+  "updatedAt": "2026-12-25T16:40:00Z"
 }

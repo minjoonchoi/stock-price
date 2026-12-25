@@ -2,14 +2,14 @@
   "ticker": "IP",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-23",
-  "records": 16169,
+  "lastDate": "2026-12-24",
+  "records": 16170,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-07",
   "lastSplitDate": "2026-12-07",
   "corporateActionHash": "sha256:3936a98cde466c80b5453bd7856a3b19067d1b1c7d4bebe17e50a121d1329581",
-  "priceDataHash": "sha256:7f68b5b6b70323ebf8ba862e5cbf527afbc97fda5edfb6ebbdddea48f27e4065",
+  "priceDataHash": "sha256:05f830e66014e1ca8deee35ed595729118fcc5f85ca52c74bdf4f6614341b045",
   "lastFullValidationAt": "2026-12-23T15:14:45Z",
-  "updatedAt": "2026-12-24T16:31:56Z"
+  "updatedAt": "2026-12-25T16:40:15Z"
 }

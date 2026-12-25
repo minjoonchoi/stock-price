@@ -2,14 +2,14 @@
   "ticker": "FLS",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-23",
-  "records": 11447,
+  "lastDate": "2026-12-24",
+  "records": 11448,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-25",
+  "lastCorporateActionDate": "2026-12-24",
   "lastSplitDate": "2013-06-24",
-  "corporateActionHash": "sha256:80644b50e8700b67bede7a546e95bac328f065767dc6fb5143c947714855dbee",
-  "priceDataHash": "sha256:d15483fe81b023cd35452c9aed2250a4c7e37f20f6cd102b9696fcb1fe4cf1b9",
+  "corporateActionHash": "sha256:bb71a4ba6d045d89a38c40c5c06373e02045f65accb63ebae83d4185d799b2fb",
+  "priceDataHash": "sha256:4cf017c4c2ac48b9837f33b0c4f0c46ea1a89a360ca5065c163b751387bb4ec2",
   "lastFullValidationAt": "2026-12-23T15:01:53Z",
-  "updatedAt": "2026-12-24T16:25:26Z"
+  "updatedAt": "2026-12-25T16:33:42Z"
 }

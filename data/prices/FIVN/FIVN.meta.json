@@ -2,14 +2,14 @@
   "ticker": "FIVN",
   "source": "yahoo",
   "firstDate": "2014-04-04",
-  "lastDate": "2026-12-23",
-  "records": 3200,
+  "lastDate": "2026-12-24",
+  "records": 3201,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:b054b7f40f6a147397d63ee61e13a5c1bf74fdfb872f5e59101f656073db523c",
+  "priceDataHash": "sha256:0d35b43b8299248e05029a18bd325c9f67bdc38edf9dfbfe0fccc67f5b602de8",
   "lastFullValidationAt": "2026-12-23T15:01:29Z",
-  "updatedAt": "2026-12-24T16:25:14Z"
+  "updatedAt": "2026-12-25T16:33:30Z"
 }

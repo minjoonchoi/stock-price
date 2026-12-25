@@ -2,14 +2,14 @@
   "ticker": "IBOC",
   "source": "yahoo",
   "firstDate": "1995-08-30",
-  "lastDate": "2026-12-23",
-  "records": 7641,
+  "lastDate": "2026-12-24",
+  "records": 7642,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-08-14",
   "lastSplitDate": "2007-05-17",
   "corporateActionHash": "sha256:f2ec58f99b08355e56f15c76e741b0696e1f8e7612796c7af6ff10501fa0796a",
-  "priceDataHash": "sha256:443a3b10b30b9a89625fdd1394c098dc9fe3818967249b18c19de8e7dad5e261",
+  "priceDataHash": "sha256:ab38f65b51bc30de080350e520ad0fe297c7e9220616c7b2f59d2f4517ab0244",
   "lastFullValidationAt": "2026-12-23T15:12:15Z",
-  "updatedAt": "2026-12-24T16:30:40Z"
+  "updatedAt": "2026-12-25T16:38:58Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "HBAN",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-23",
-  "records": 11625,
+  "lastDate": "2026-12-24",
+  "records": 11626,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-18",
   "lastSplitDate": "2000-07-12",
   "corporateActionHash": "sha256:22c8e41508934f871d9df0f296cef32085ec0acf3b20bffdf4a0b063888f1896",
-  "priceDataHash": "sha256:2031e2b0e225195f4811ddb9b526057f9c2f763eb46c5a46067d37ff325a83b4",
+  "priceDataHash": "sha256:2b8c68abff18d91057ac97984aa1a3a03a8006617f1b03ffce083269b454c315",
   "lastFullValidationAt": "2026-12-23T15:08:31Z",
-  "updatedAt": "2026-12-24T16:28:48Z"
+  "updatedAt": "2026-12-25T16:37:06Z"
 }

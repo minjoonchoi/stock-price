@@ -2,14 +2,14 @@
   "ticker": "FISV",
   "source": "yahoo",
   "firstDate": "1986-09-25",
-  "lastDate": "2026-12-23",
-  "records": 10139,
+  "lastDate": "2026-12-24",
+  "records": 10140,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2018-03-20",
   "lastSplitDate": "2018-03-20",
   "corporateActionHash": "sha256:f45bb04e64633ac6ac001698d67185331af7786298a422040a0617eadc93c8a5",
-  "priceDataHash": "sha256:9f6dd79ac0bca75df3e8ec0c67d893cbce4ea9991eb53d96f8c4713a87fe6a91",
+  "priceDataHash": "sha256:3068fa3242a5c798d529952a43915bdeb4850c5a7bb53f0a2ca989e3452b0a49",
   "lastFullValidationAt": "2026-12-23T15:01:17Z",
-  "updatedAt": "2026-12-24T16:25:08Z"
+  "updatedAt": "2026-12-25T16:33:24Z"
 }
