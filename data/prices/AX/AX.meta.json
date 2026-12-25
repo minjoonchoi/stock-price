@@ -2,14 +2,14 @@
   "ticker": "AX",
   "source": "yahoo",
   "firstDate": "2005-03-16",
-  "lastDate": "2026-12-23",
-  "records": 5479,
+  "lastDate": "2026-12-24",
+  "records": 5480,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2015-11-18",
   "lastSplitDate": "2015-11-18",
   "corporateActionHash": "sha256:a2d4788bea9fa97409d4909a245e59dc1fd87f363983269c3ec8e7991911d475",
-  "priceDataHash": "sha256:21e007ff5f242a3740e88a5ead5b940a8c7e54b99c76fc2c72dfc7db0ebbe131",
+  "priceDataHash": "sha256:e8479df23ed6a42727686f3a2cfdf52fcdb631901967bfb2732e4da04d22e23d",
   "lastFullValidationAt": "2026-12-22T07:49:48Z",
-  "updatedAt": "2026-12-24T07:26:14Z"
+  "updatedAt": "2026-12-25T07:48:49Z"
 }

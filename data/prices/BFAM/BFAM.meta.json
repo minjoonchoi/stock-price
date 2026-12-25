@@ -2,14 +2,14 @@
   "ticker": "BFAM",
   "source": "yahoo",
   "firstDate": "2013-01-25",
-  "lastDate": "2026-12-23",
-  "records": 3500,
+  "lastDate": "2026-12-24",
+  "records": 3501,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:3707fc0e4f48bf2afaeb49a8dc48c55761807037cf8bcfb026a77a5d6534d6c3",
+  "priceDataHash": "sha256:b62a457e3d4f5cdee10caf47e1080c6ee2e3c2b0c6c5c8a2637461ca5af41078",
   "lastFullValidationAt": "2026-12-22T07:52:24Z",
-  "updatedAt": "2026-12-24T07:27:32Z"
+  "updatedAt": "2026-12-25T07:50:07Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "ATEX",
   "source": "yahoo",
   "firstDate": "2015-02-03",
-  "lastDate": "2026-12-23",
-  "records": 2991,
+  "lastDate": "2026-12-24",
+  "records": 2992,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:57838e813c1086d96b2368bc8be859817d40bf7075a6998e8a1ec1aab3ccacd4",
+  "priceDataHash": "sha256:c8898c01d4107c2238ccd0d40e79419c82affadf3b20428cf4106c06f814fe54",
   "lastFullValidationAt": "2026-12-22T07:48:18Z",
-  "updatedAt": "2026-12-24T07:25:28Z"
+  "updatedAt": "2026-12-25T07:48:03Z"
 }

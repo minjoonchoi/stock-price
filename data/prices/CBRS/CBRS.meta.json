@@ -2,14 +2,14 @@
   "ticker": "CBRS",
   "source": "yahoo",
   "firstDate": "2026-05-14",
-  "lastDate": "2026-12-23",
-  "records": 155,
+  "lastDate": "2026-12-24",
+  "records": 156,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:2285df87ef68ffabbd3d82757450d2712ddd9718072c87cedb47832ddba47522",
+  "priceDataHash": "sha256:210dbbe0f3535ab36bf97e3959231f1b922575e2c9b681c4061efca42883bfa3",
   "lastFullValidationAt": "2026-12-22T07:57:44Z",
-  "updatedAt": "2026-12-24T07:30:12Z"
+  "updatedAt": "2026-12-25T07:52:47Z"
 }
