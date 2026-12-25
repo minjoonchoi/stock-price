@@ -2,14 +2,14 @@
   "api": "screener/stocks",
   "canonicalRows": 1678,
   "country": "united_states",
-  "githubRunId": "51484005507",
-  "lastCollectedAt": "2026-12-24T01:51:09Z",
+  "githubRunId": "51701981699",
+  "lastCollectedAt": "2026-12-25T01:42:30Z",
   "lastError": null,
   "lastStatus": "success",
   "limit": 1500,
   "marketcap": "mega|large|mid",
   "recommendation": "strong_buy|buy",
-  "rowsFetched": 1412,
-  "snapshotFile": "data/nasdaq/screener/snapshots/2026-12-24.jsonl",
+  "rowsFetched": 1411,
+  "snapshotFile": "data/nasdaq/screener/snapshots/2026-12-25.jsonl",
   "source": "nasdaq"
 }
