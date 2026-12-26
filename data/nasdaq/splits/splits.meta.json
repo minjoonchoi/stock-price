@@ -1,12 +1,12 @@
 {
   "api": "calendar/splits",
-  "asOf": "2026-12-25",
-  "canonicalRows": 671,
-  "githubRunId": "51700012148",
-  "lastCollectedAt": "2026-12-25T01:28:58Z",
+  "asOf": "2026-12-26",
+  "canonicalRows": 681,
+  "githubRunId": "51874872181",
+  "lastCollectedAt": "2026-12-26T01:16:49Z",
   "lastError": null,
   "lastStatus": "success",
-  "rowsFetched": 17,
-  "snapshotFile": "data/nasdaq/splits/snapshots/2026-12-25.jsonl",
+  "rowsFetched": 27,
+  "snapshotFile": "data/nasdaq/splits/snapshots/2026-12-26.jsonl",
   "source": "nasdaq"
 }
