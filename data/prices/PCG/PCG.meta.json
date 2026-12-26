@@ -1,15 +1,15 @@
 {
   "ticker": "PCG",
   "source": "yahoo",
-  "firstDate": "1972-06-02",
+  "firstDate": "1972-06-01",
   "lastDate": "2026-12-24",
-  "records": 13583,
+  "records": 13581,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-30",
   "lastSplitDate": "1983-07-18",
   "corporateActionHash": "sha256:2659892b083576619f367452e5ce33996661fa12a23f3fc1e81fcdad1d0743e6",
-  "priceDataHash": "sha256:225ab84f732c7cdccf650a5058e0cdaeaf98673146ee1aadfb3d100254034cbc",
-  "lastFullValidationAt": "2026-12-19T17:50:59Z",
-  "updatedAt": "2026-12-25T22:08:39Z"
+  "priceDataHash": "sha256:bcc97b59c951c457e7724065b4a2aecfa82c2104459fa58174e25d644547b2b3",
+  "lastFullValidationAt": "2026-12-26T20:57:25Z",
+  "updatedAt": "2026-12-26T20:57:25Z"
 }

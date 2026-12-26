@@ -1,15 +1,15 @@
 {
   "ticker": "SR",
   "source": "yahoo",
-  "firstDate": "1973-02-21",
+  "firstDate": "1973-02-22",
   "lastDate": "2026-12-24",
-  "records": 13167,
+  "records": 13131,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-11",
   "lastSplitDate": "1994-03-08",
   "corporateActionHash": "sha256:0f7965afd879ab569499cab844e2f85ef6eadc98f58dcda4a6609da1d2de101c",
-  "priceDataHash": "sha256:47c3d91a1bbef365cdbc4acf1942e2ff4cfd50d707e4ae5230b6bfbdca2a7e7c",
-  "lastFullValidationAt": "2026-12-19T18:06:59Z",
-  "updatedAt": "2026-12-25T22:16:41Z"
+  "priceDataHash": "sha256:7abd7183bb05cb5335e3d52f32091119611f2a85a364a25f86817adc28d88fb7",
+  "lastFullValidationAt": "2026-12-26T21:13:27Z",
+  "updatedAt": "2026-12-26T21:13:27Z"
 }
