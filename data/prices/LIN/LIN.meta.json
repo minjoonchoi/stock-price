@@ -2,14 +2,14 @@
   "ticker": "LIN",
   "source": "yahoo",
   "firstDate": "1992-06-17",
-  "lastDate": "2026-12-24",
-  "records": 8655,
+  "lastDate": "2026-12-28",
+  "records": 8656,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-03",
   "lastSplitDate": "2003-12-16",
   "corporateActionHash": "sha256:54baab845119cbd6128497a7a6a501a3dca2350e46928df5e21b18f8368f61a1",
-  "priceDataHash": "sha256:49013c797c399b5ba7ccea9c713936ed3e29ea18bd97624a31c4e92eaf059a52",
+  "priceDataHash": "sha256:29eaad5d95fe8452fbc3b54c7ae7a7041a5607febbe59316921c7df16f6bc05f",
   "lastFullValidationAt": "2026-12-23T15:20:25Z",
-  "updatedAt": "2026-12-25T16:43:08Z"
+  "updatedAt": "2026-12-29T17:22:55Z"
 }
