@@ -2,14 +2,14 @@
   "ticker": "CVBF",
   "source": "yahoo",
   "firstDate": "1983-04-04",
-  "lastDate": "2026-12-24",
-  "records": 10789,
+  "lastDate": "2026-12-28",
+  "records": 10823,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-28",
   "lastSplitDate": "2007-01-03",
-  "corporateActionHash": "sha256:97ffc4c7070ca5d405575f8c2204414458bc1ed53e92d917a34ef862e54e9389",
-  "priceDataHash": "sha256:c0c30aa632a541df62bb0be1e302df36e5d3db34c0414f108a7507353d6b4761",
-  "lastFullValidationAt": "2026-12-22T08:05:36Z",
-  "updatedAt": "2026-12-25T07:56:43Z"
+  "corporateActionHash": "sha256:3e208c1f75b57f2b966172e9aeae30648d64e54b79cd726e573a734cc98b1ba0",
+  "priceDataHash": "sha256:90bcd360b9c56db7f5cab09f5b100d23979f59e73a82f62ef10828aff24711b9",
+  "lastFullValidationAt": "2026-12-29T08:31:43Z",
+  "updatedAt": "2026-12-29T08:31:43Z"
 }

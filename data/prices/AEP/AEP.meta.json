@@ -1,15 +1,15 @@
 {
   "ticker": "AEP",
   "source": "yahoo",
-  "firstDate": "1962-01-03",
-  "lastDate": "2026-12-24",
-  "records": 16182,
+  "firstDate": "1962-01-02",
+  "lastDate": "2026-12-28",
+  "records": 16202,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-10",
   "lastSplitDate": "1962-10-31",
   "corporateActionHash": "sha256:922f09e0242a6bb63170b41625f088321bf3e1a1d2b2bc5eeb159b4fb16f6eb8",
-  "priceDataHash": "sha256:ac5c76be7bd1e6a9b4de174e0829b5ab421d64252406c73068c5f3abd808057b",
-  "lastFullValidationAt": "2026-12-22T07:41:42Z",
-  "updatedAt": "2026-12-25T07:44:45Z"
+  "priceDataHash": "sha256:1dd3a090b08c9ea7903ff254f469aa9d81c0eb919db26e4efa5d317bf1061eb5",
+  "lastFullValidationAt": "2026-12-29T08:07:49Z",
+  "updatedAt": "2026-12-29T08:07:49Z"
 }

@@ -1,15 +1,15 @@
 {
   "ticker": "BELFB",
   "source": "yahoo",
-  "firstDate": "1998-07-13",
-  "lastDate": "2026-12-24",
-  "records": 7145,
+  "firstDate": "1998-07-10",
+  "lastDate": "2026-12-28",
+  "records": 7143,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-15",
   "lastSplitDate": "1999-12-02",
   "corporateActionHash": "sha256:93be87797409e35fafae4a28fd732edd4b843fbcb40d3d252d19ccfe7f8dadc1",
-  "priceDataHash": "sha256:59a168d347d9d38919d70a5fabe6e24f56beb10191f245d3fd7ffc59bfe3992a",
-  "lastFullValidationAt": "2026-12-22T07:52:08Z",
-  "updatedAt": "2026-12-25T07:49:59Z"
+  "priceDataHash": "sha256:33baf6da2c31954d76a89713275502c0b61497c9122164e4abca8bf2e7db7429",
+  "lastFullValidationAt": "2026-12-29T08:18:15Z",
+  "updatedAt": "2026-12-29T08:18:15Z"
 }

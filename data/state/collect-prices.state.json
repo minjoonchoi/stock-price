@@ -1,14 +1,14 @@
 {
   "jobName": "collect-prices",
-  "runId": "2026-12-26",
-  "totalTargets": 1648,
-  "processedTargets": 1500,
-  "lastProcessedTicker": "ULTA",
-  "cursorIndex": 1500,
+  "runId": "2026-12-29",
+  "totalTargets": 1647,
+  "processedTargets": 500,
+  "lastProcessedTicker": "ENS",
+  "cursorIndex": 500,
   "completed": false,
-  "secTickerHash": "sha256:2fb9e15af921509c7c486133bfb8298075277ff48c68b638d6e7232acd91ada1",
-  "universeHash": "sha256:5ce8de23773b719018b0d59680e251cba42af2b5aa3d13c774427ac8165136b2",
+  "secTickerHash": "sha256:25f6a89b6bcd8e99a3fe017b9287bea5e19bc21062e45b20a56caa97f63ede1d",
+  "universeHash": "sha256:d220effb5d64d96b0e666c2501fbbf361e9ab791d541d9ea5210db1158474c3a",
   "shardCount": 1,
-  "startedAt": "2026-12-26T07:14:34Z",
-  "updatedAt": "2026-12-26T21:21:43Z"
+  "startedAt": "2026-12-29T08:04:57Z",
+  "updatedAt": "2026-12-29T08:36:55Z"
 }

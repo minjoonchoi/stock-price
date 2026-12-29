@@ -2,14 +2,14 @@
   "ticker": "AGX",
   "source": "yahoo",
   "firstDate": "1995-08-18",
-  "lastDate": "2026-12-24",
-  "records": 7767,
+  "lastDate": "2026-12-28",
+  "records": 7703,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-22",
   "lastSplitDate": "2001-10-09",
   "corporateActionHash": "sha256:4a77e09b7048e96613731004cab0e2f6ca7414a58fe194e94785d9b03a66a95d",
-  "priceDataHash": "sha256:a1c3518bb359aa8de319e0c486877210f9619c1c9c9d9e5ef71dee88143d87d1",
-  "lastFullValidationAt": "2026-12-22T07:42:18Z",
-  "updatedAt": "2026-12-25T07:45:03Z"
+  "priceDataHash": "sha256:859a43acc3373e02a27e639dc8dded83010682c50db2ffc6b1fb08caae194ea1",
+  "lastFullValidationAt": "2026-12-29T08:08:25Z",
+  "updatedAt": "2026-12-29T08:08:25Z"
 }

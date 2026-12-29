@@ -2,14 +2,14 @@
   "ticker": "CART",
   "source": "yahoo",
   "firstDate": "2023-09-19",
-  "lastDate": "2026-12-24",
-  "records": 821,
+  "lastDate": "2026-12-28",
+  "records": 822,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:166268b240bdf052fd36c34371f03f842220773f719347053e780dc355e97e02",
-  "lastFullValidationAt": "2026-12-22T07:57:16Z",
-  "updatedAt": "2026-12-25T07:52:33Z"
+  "priceDataHash": "sha256:33ccac5c59680da2cf004789ba7d9e742e39e5539ba99742f67f4f500cff6066",
+  "lastFullValidationAt": "2026-12-29T08:23:23Z",
+  "updatedAt": "2026-12-29T08:23:23Z"
 }
