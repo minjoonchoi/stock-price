@@ -2,14 +2,14 @@
   "ticker": "HP",
   "source": "yahoo",
   "firstDate": "1980-10-16",
-  "lastDate": "2026-12-28",
-  "records": 11502,
+  "lastDate": "2026-12-29",
+  "records": 11503,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-18",
   "lastSplitDate": "2006-07-10",
   "corporateActionHash": "sha256:9ec23ac457bf541a69dbc1a4a600c2af01eb741a780e219708a0139d12221435",
-  "priceDataHash": "sha256:0b31a33068bb35ceb6afbc0ecbe1d6540cd02848e0f42e29362a2736cba2cf33",
+  "priceDataHash": "sha256:f8f8d59151ea7da07515607d5450a0e61d21f2fe1e13439f5fcf4f96c66e454d",
   "lastFullValidationAt": "2026-12-23T15:10:15Z",
-  "updatedAt": "2026-12-29T17:17:49Z"
+  "updatedAt": "2026-12-30T08:01:37Z"
 }

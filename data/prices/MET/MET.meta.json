@@ -2,14 +2,14 @@
   "ticker": "MET",
   "source": "yahoo",
   "firstDate": "2000-04-05",
-  "lastDate": "2026-12-28",
-  "records": 6696,
+  "lastDate": "2026-12-29",
+  "records": 6697,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-03",
   "lastSplitDate": "2017-08-07",
   "corporateActionHash": "sha256:0724c8a1bb4bd6a7fca497880085b203f84c61eb50c462c2890af436c4e6821f",
-  "priceDataHash": "sha256:6524a6ca31eefdb105552f7751ddc2d8a2282ee7cd7a0535422b576f5a485bb3",
+  "priceDataHash": "sha256:718314dbb3e63e51fde8890a0b58f4c09be298be974e42b5dc5a1613f1965ada",
   "lastFullValidationAt": "2026-12-23T15:25:03Z",
-  "updatedAt": "2026-12-29T17:25:17Z"
+  "updatedAt": "2026-12-30T08:09:05Z"
 }

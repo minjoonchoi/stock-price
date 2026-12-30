@@ -2,14 +2,14 @@
   "ticker": "ET",
   "source": "yahoo",
   "firstDate": "2006-02-03",
-  "lastDate": "2026-12-28",
-  "records": 5249,
+  "lastDate": "2026-12-29",
+  "records": 5250,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-06",
   "lastSplitDate": "2015-07-27",
   "corporateActionHash": "sha256:0892918855b9184c80a8c8fd2b004a9f5dcbdd3b165a34218e28d94e96daf9bc",
-  "priceDataHash": "sha256:96da1c9dc1d877fcc7e6bc2b3292c432ab86146d3c591a323b98f8064eb6d490",
+  "priceDataHash": "sha256:df554e27a2014c022617ed9a6a58694284ae69cc5582008bd808e21a4d05bf31",
   "lastFullValidationAt": "2026-12-23T14:57:59Z",
-  "updatedAt": "2026-12-29T17:11:37Z"
+  "updatedAt": "2026-12-30T07:55:21Z"
 }

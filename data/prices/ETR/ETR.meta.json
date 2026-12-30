@@ -2,14 +2,14 @@
   "ticker": "ETR",
   "source": "yahoo",
   "firstDate": "1972-06-01",
-  "lastDate": "2026-12-28",
-  "records": 13657,
+  "lastDate": "2026-12-29",
+  "records": 13658,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "2024-12-13",
   "corporateActionHash": "sha256:967a01d4454b526b92df0c2883e26538cf0824d3b107dd7a9df3c483d1a6a7de",
-  "priceDataHash": "sha256:04a5812141695beca6e80614b6be845e260bb6fa99cd967e59db8c86e7bf541d",
+  "priceDataHash": "sha256:c44b42d5c1738623922466c0bf45cdcbb6a40b0347b37812e07ac4d520af8390",
   "lastFullValidationAt": "2026-12-23T14:58:05Z",
-  "updatedAt": "2026-12-29T17:11:41Z"
+  "updatedAt": "2026-12-30T07:55:25Z"
 }

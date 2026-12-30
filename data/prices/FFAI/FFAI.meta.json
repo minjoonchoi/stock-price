@@ -2,14 +2,14 @@
   "ticker": "FFAI",
   "source": "yahoo",
   "firstDate": "2020-09-02",
-  "lastDate": "2026-12-28",
-  "records": 1587,
+  "lastDate": "2026-12-29",
+  "records": 1588,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-07-24",
-  "lastSplitDate": "2026-07-24",
-  "corporateActionHash": "sha256:402efca29b2d918442298c5fbb2dbcb62f49153b05923dd885f6b3202ae794a1",
-  "priceDataHash": "sha256:0a7bf8f0c90ef8863a3e05c915529c24b032471b78b615e768209850ffa41678",
-  "lastFullValidationAt": "2026-12-23T15:00:37Z",
-  "updatedAt": "2026-12-29T17:12:57Z"
+  "lastCorporateActionDate": "2026-12-29",
+  "lastSplitDate": "2026-12-29",
+  "corporateActionHash": "sha256:102b355d086464e4de87fbeeba2d7911ec3cf88ff2b1f436507b714769c011c0",
+  "priceDataHash": "sha256:4546109af9ab5203f8efe24025e28419f60010bbe254ba5cf2810a95377f90f7",
+  "lastFullValidationAt": "2026-12-30T07:56:45Z",
+  "updatedAt": "2026-12-30T07:56:45Z"
 }
