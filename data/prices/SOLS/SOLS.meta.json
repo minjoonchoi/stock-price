@@ -2,14 +2,14 @@
   "ticker": "SOLS",
   "source": "yahoo",
   "firstDate": "2025-10-20",
-  "lastDate": "2026-12-24",
-  "records": 298,
+  "lastDate": "2026-12-29",
+  "records": 300,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-25",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:90a40f3d332374eeeb74108adfbafab9d2b381e6fb45d1cd1935f44aef717952",
-  "priceDataHash": "sha256:fc6a6c886baaee514f407fb8b4f0ae91e8d682c5320943d8eff8922f3c00e7a4",
+  "priceDataHash": "sha256:a6df8bec84707eade01d2f5412d8c1fef9c10e0c113578613f38c69f3442b2c6",
   "lastFullValidationAt": "2026-12-26T21:12:39Z",
-  "updatedAt": "2026-12-26T21:12:39Z"
+  "updatedAt": "2026-12-30T17:14:58Z"
 }

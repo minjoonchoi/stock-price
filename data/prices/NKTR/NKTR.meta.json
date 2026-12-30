@@ -2,14 +2,14 @@
   "ticker": "NKTR",
   "source": "yahoo",
   "firstDate": "1994-05-03",
-  "lastDate": "2026-12-24",
-  "records": 8218,
+  "lastDate": "2026-12-29",
+  "records": 8220,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2025-06-09",
   "lastSplitDate": "2025-06-09",
   "corporateActionHash": "sha256:71bfac38ffb63b6fc9e3c61c51f0b49603e56b58b0928f0af581d2f688652527",
-  "priceDataHash": "sha256:5e194fd5905645e196ddd35ec942d34a2d002cb7fb19854afe4396789cfc21d5",
+  "priceDataHash": "sha256:716ba0d260bc9eda337227adf030eaa468ad5d6c62dafadc33ae95844f3be68c",
   "lastFullValidationAt": "2026-12-26T20:50:41Z",
-  "updatedAt": "2026-12-26T20:50:41Z"
+  "updatedAt": "2026-12-30T17:03:58Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "PK",
   "source": "yahoo",
   "firstDate": "2017-01-04",
-  "lastDate": "2026-12-24",
-  "records": 2505,
+  "lastDate": "2026-12-29",
+  "records": 2507,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-30",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:210edf418d408dcd3edcef5c4aeaa4846d7f8767988c3547b612c6c31be178f5",
-  "priceDataHash": "sha256:6ef253db0fdbb631e34c1be1ebc2c128ed3314bfe4cd58c50f2d78c00993a4b5",
+  "priceDataHash": "sha256:f0bcb6c902e45aac7cea4e72bb594d166c9bff4c83aa42ab864d0e09cbf1e09b",
   "lastFullValidationAt": "2026-12-26T20:59:21Z",
-  "updatedAt": "2026-12-26T20:59:21Z"
+  "updatedAt": "2026-12-30T17:08:18Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "PENN",
   "source": "yahoo",
   "firstDate": "1994-05-26",
-  "lastDate": "2026-12-24",
-  "records": 8201,
+  "lastDate": "2026-12-29",
+  "records": 8203,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2013-11-04",
   "lastSplitDate": "2013-11-04",
   "corporateActionHash": "sha256:f62e670f3a4c13460049a9eceea57568782385f9ee1eeb772e074b817fb814fc",
-  "priceDataHash": "sha256:f424d4f5a6d4ace2d6a8ade512fbacca14c6f83bc890074cdb55c117780c4c43",
+  "priceDataHash": "sha256:fb2c337afe6781a955243e594dfe0db33f7225b77956a6f08184e56e7b99c645",
   "lastFullValidationAt": "2026-12-26T20:58:09Z",
-  "updatedAt": "2026-12-26T20:58:09Z"
+  "updatedAt": "2026-12-30T17:07:42Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "PI",
   "source": "yahoo",
   "firstDate": "2016-07-21",
-  "lastDate": "2026-12-24",
-  "records": 2623,
+  "lastDate": "2026-12-29",
+  "records": 2625,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:ce6642575de96186168ab5f1fbed4327aad2d57fa0f2a95dba00b92f06a82eb7",
+  "priceDataHash": "sha256:2d1c9d57c13d52d16f011fe1f8851f047184ae204d3a8fb16433aec76cb0d608",
   "lastFullValidationAt": "2026-12-26T20:59:01Z",
-  "updatedAt": "2026-12-26T20:59:01Z"
+  "updatedAt": "2026-12-30T17:08:08Z"
 }

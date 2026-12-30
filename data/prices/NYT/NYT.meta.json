@@ -2,14 +2,14 @@
   "ticker": "NYT",
   "source": "yahoo",
   "firstDate": "1973-05-03",
-  "lastDate": "2026-12-24",
-  "records": 13228,
+  "lastDate": "2026-12-29",
+  "records": 13230,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-07",
   "lastSplitDate": "1998-07-02",
   "corporateActionHash": "sha256:c2834d2a638af596b9e8f17d4332724220bb3e0a3890f6757082b25687284022",
-  "priceDataHash": "sha256:b23866c886ac12ddb8b745d031c11fd88949a6db6bc5779172d3af5eb9dc897e",
+  "priceDataHash": "sha256:39b25f434c1c4f7c44d571ecb4350950b59fe86252bef292c641121d5dfdf6c3",
   "lastFullValidationAt": "2026-12-26T20:53:21Z",
-  "updatedAt": "2026-12-26T20:53:21Z"
+  "updatedAt": "2026-12-30T17:05:18Z"
 }

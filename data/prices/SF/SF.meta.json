@@ -2,14 +2,14 @@
   "ticker": "SF",
   "source": "yahoo",
   "firstDate": "1983-07-19",
-  "lastDate": "2026-12-24",
-  "records": 10838,
+  "lastDate": "2026-12-29",
+  "records": 10840,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2026-02-27",
   "corporateActionHash": "sha256:46e45603c335c03854aa87bb1225b60596a6428f5289f63ff541a4f4508010a0",
-  "priceDataHash": "sha256:cde002f388045fe7469c5907a12310859a7e3641b3e59e1df14aa4ad23e3cfe8",
+  "priceDataHash": "sha256:f8e32452e8b4ec69b5fa7b37a13d6a0c3ffd55eb665196841f29cb8fe43b801b",
   "lastFullValidationAt": "2026-12-26T21:09:23Z",
-  "updatedAt": "2026-12-26T21:09:23Z"
+  "updatedAt": "2026-12-30T17:13:20Z"
 }

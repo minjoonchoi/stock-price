@@ -2,14 +2,14 @@
   "ticker": "NFLX",
   "source": "yahoo",
   "firstDate": "2002-05-23",
-  "lastDate": "2026-12-24",
-  "records": 6188,
+  "lastDate": "2026-12-29",
+  "records": 6190,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2025-11-17",
   "lastSplitDate": "2025-11-17",
   "corporateActionHash": "sha256:9d65540e5cd2716f5d668c1fb7cae625ad419a2da0117d54611705713ef1e117",
-  "priceDataHash": "sha256:0468e565abfe653af40cfe084879acf550e921c1fef64630a991d785ae603ea8",
+  "priceDataHash": "sha256:15c69acf6a977f25deea77cdc284f24df7c27111354119c8e03f8881ff95c7a8",
   "lastFullValidationAt": "2026-12-26T20:49:53Z",
-  "updatedAt": "2026-12-26T20:49:53Z"
+  "updatedAt": "2026-12-30T17:03:34Z"
 }

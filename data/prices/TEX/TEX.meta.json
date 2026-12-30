@@ -2,14 +2,14 @@
   "ticker": "TEX",
   "source": "yahoo",
   "firstDate": "1980-03-19",
-  "lastDate": "2026-12-24",
-  "records": 10966,
+  "lastDate": "2026-12-29",
+  "records": 10968,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-09",
   "lastSplitDate": "2006-07-17",
   "corporateActionHash": "sha256:98bc2291a3fdc14dd72474c0b1ddfddb06f0e8d06170287aabf6af8f3765e48e",
-  "priceDataHash": "sha256:7067fd34ae37f9448ad110c21ba676407ff1371e266a65cc7317b8abcfd20dfb",
+  "priceDataHash": "sha256:6b3f797b66e32867a24bfb8e388025b981fb1371ea6be3d38d248f060998d55e",
   "lastFullValidationAt": "2026-12-26T21:16:47Z",
-  "updatedAt": "2026-12-26T21:16:47Z"
+  "updatedAt": "2026-12-30T17:17:02Z"
 }

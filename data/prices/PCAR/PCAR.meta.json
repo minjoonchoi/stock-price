@@ -2,14 +2,14 @@
   "ticker": "PCAR",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-24",
-  "records": 11465,
+  "lastDate": "2026-12-29",
+  "records": 11467,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-18",
   "lastSplitDate": "2023-02-08",
   "corporateActionHash": "sha256:89d45be5c60b4ef16ea0099534bac5a62a7abba6197202c3b998697bd62b9f47",
-  "priceDataHash": "sha256:701c4ac7b37bfc53313f306b8c5db29fa7bd49310dc927ca950abbc9cbb5407c",
+  "priceDataHash": "sha256:b06d32a80c737881a0a46d3a08870ab21800a6acea91b7b7698bd345ba7efb0b",
   "lastFullValidationAt": "2026-12-26T20:57:21Z",
-  "updatedAt": "2026-12-26T20:57:21Z"
+  "updatedAt": "2026-12-30T17:07:18Z"
 }

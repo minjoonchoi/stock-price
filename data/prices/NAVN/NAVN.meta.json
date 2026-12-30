@@ -2,14 +2,14 @@
   "ticker": "NAVN",
   "source": "yahoo",
   "firstDate": "2025-10-30",
-  "lastDate": "2026-12-24",
-  "records": 290,
+  "lastDate": "2026-12-29",
+  "records": 292,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:578bf490748ad24714f294ddb79e716be72abc57e5c57527781760393274ebf7",
+  "priceDataHash": "sha256:ae8706f8e969b0b0c14cf2e9d211b5ffbf202a73b5a8e0d4484975d32b5cae35",
   "lastFullValidationAt": "2026-12-24T22:03:25Z",
-  "updatedAt": "2026-12-25T22:04:19Z"
+  "updatedAt": "2026-12-30T17:03:00Z"
 }

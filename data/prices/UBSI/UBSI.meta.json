@@ -2,14 +2,14 @@
   "ticker": "UBSI",
   "source": "yahoo",
   "firstDate": "1987-06-04",
-  "lastDate": "2026-12-24",
-  "records": 9777,
+  "lastDate": "2026-12-29",
+  "records": 9779,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-11",
   "lastSplitDate": "1998-03-30",
   "corporateActionHash": "sha256:7d91e664bf0509e7433fc8118de48e4364412c4fe3f988118d05d7e710bccf3c",
-  "priceDataHash": "sha256:32bdb62cff28e2f5fe56d0d3778ac3b674dc6b43f3158ec27b8524e637185dd9",
+  "priceDataHash": "sha256:cc5c86e84f341db6ecab27cd2b57bf65dd39890802a92f2ca575b928029cb8e4",
   "lastFullValidationAt": "2026-12-26T21:20:55Z",
-  "updatedAt": "2026-12-26T21:20:55Z"
+  "updatedAt": "2026-12-30T17:19:06Z"
 }

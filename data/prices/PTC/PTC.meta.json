@@ -2,14 +2,14 @@
   "ticker": "PTC",
   "source": "yahoo",
   "firstDate": "1989-12-08",
-  "lastDate": "2026-12-24",
-  "records": 9329,
+  "lastDate": "2026-12-29",
+  "records": 9331,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2006-02-28",
   "lastSplitDate": "2006-02-28",
   "corporateActionHash": "sha256:18bf8ccf615cc834acd3d7d140394778a200f02ed775c85fbc43fe2c32f1c8b6",
-  "priceDataHash": "sha256:267017cbb300f6e095f662b4eceb9a0a97c42b206039709b4b6816ebbbf006c0",
+  "priceDataHash": "sha256:aa077be8bec0ca36014f9695f4f51de74a1705a4e0332c6dc1fd686f5906262a",
   "lastFullValidationAt": "2026-12-26T21:02:11Z",
-  "updatedAt": "2026-12-26T21:02:11Z"
+  "updatedAt": "2026-12-30T17:09:44Z"
 }

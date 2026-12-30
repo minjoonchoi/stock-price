@@ -2,13 +2,13 @@
   "jobName": "collect-prices",
   "runId": "2026-12-29",
   "totalTargets": 1647,
-  "processedTargets": 1000,
-  "lastProcessedTicker": "MWH",
-  "cursorIndex": 1000,
+  "processedTargets": 1500,
+  "lastProcessedTicker": "UMBF",
+  "cursorIndex": 1500,
   "completed": false,
   "secTickerHash": "sha256:dba5268d30bd9476ae0f2764c6cd15c43d97ffc6137b7e04b090e7e12b5ad8d9",
   "universeHash": "sha256:d220effb5d64d96b0e666c2501fbbf361e9ab791d541d9ea5210db1158474c3a",
   "shardCount": 1,
   "startedAt": "2026-12-29T22:55:41Z",
-  "updatedAt": "2026-12-30T08:11:21Z"
+  "updatedAt": "2026-12-30T17:19:35Z"
 }

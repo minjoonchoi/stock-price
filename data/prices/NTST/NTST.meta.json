@@ -2,14 +2,14 @@
   "ticker": "NTST",
   "source": "yahoo",
   "firstDate": "2020-08-13",
-  "lastDate": "2026-12-24",
-  "records": 1599,
+  "lastDate": "2026-12-29",
+  "records": 1601,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:60dd0e64225ac0a8d41eefd6bc9fd6700c8f2dac987c666ac30987ba15b0cccd",
-  "priceDataHash": "sha256:f63220e9aff9bd84f9e65ca8bd90f46f9c4ddcb3d4aac1b3ca059fb5906893d3",
+  "priceDataHash": "sha256:ac4a5ce673442e2c3465bffb447b4e326e40e196246ce5f5158376b435620ec3",
   "lastFullValidationAt": "2026-12-26T20:52:21Z",
-  "updatedAt": "2026-12-26T20:52:21Z"
+  "updatedAt": "2026-12-30T17:04:48Z"
 }

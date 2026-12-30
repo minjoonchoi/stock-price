@@ -2,14 +2,14 @@
   "ticker": "NTAP",
   "source": "yahoo",
   "firstDate": "1995-11-21",
-  "lastDate": "2026-12-24",
-  "records": 7815,
+  "lastDate": "2026-12-29",
+  "records": 7817,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-09",
   "lastSplitDate": "2000-03-23",
   "corporateActionHash": "sha256:f10f07a9e29f2f522a8360d99b4081b26cf79bd70aa5735c151361b13b8285d5",
-  "priceDataHash": "sha256:16b42028cc7c7b4fcf890b5136e21972508d32e506eec57060cf044df1c94e52",
+  "priceDataHash": "sha256:ed2c6d3d5af22dd600a85cc0ca05572a106cbb420e79fa6992d41b32839bb97c",
   "lastFullValidationAt": "2026-12-26T20:51:53Z",
-  "updatedAt": "2026-12-26T20:51:53Z"
+  "updatedAt": "2026-12-30T17:04:34Z"
 }

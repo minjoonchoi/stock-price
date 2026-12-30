@@ -2,14 +2,14 @@
   "ticker": "TTMI",
   "source": "yahoo",
   "firstDate": "2000-09-25",
-  "lastDate": "2026-12-24",
-  "records": 6602,
+  "lastDate": "2026-12-29",
+  "records": 6604,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:5de04438e4441a1b30da59e08da48e367bfb2c59d160c5d12e502ef1302a7c23",
+  "priceDataHash": "sha256:d101669d1e5ce95c593ccd81dab3fe3954fd111051c0e86a1a61795ed162e00c",
   "lastFullValidationAt": "2026-12-26T21:19:55Z",
-  "updatedAt": "2026-12-26T21:19:55Z"
+  "updatedAt": "2026-12-30T17:18:36Z"
 }

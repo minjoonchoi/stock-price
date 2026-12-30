@@ -2,14 +2,14 @@
   "ticker": "PKG",
   "source": "yahoo",
   "firstDate": "2000-01-28",
-  "lastDate": "2026-12-24",
-  "records": 6756,
+  "lastDate": "2026-12-29",
+  "records": 6758,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-28",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:2c0d6403b834823582a55c832f2c14351d3c92716cd236bae3270ff6f70ffa9b",
-  "priceDataHash": "sha256:2b39a842a1fb377594741926a7ce44f335bc4a0eed9664a7128c426a45977f34",
+  "corporateActionHash": "sha256:969a1e321bf894bf41e3fabb90a7623e1a7ae961b2bd5899c82d34439b24d02e",
+  "priceDataHash": "sha256:6ed002cc97d306be2cbb9d0c702a0043d49e4d129250d0646640b411bb79da0b",
   "lastFullValidationAt": "2026-12-26T20:59:25Z",
-  "updatedAt": "2026-12-26T20:59:25Z"
+  "updatedAt": "2026-12-30T17:08:20Z"
 }

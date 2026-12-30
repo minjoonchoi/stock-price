@@ -2,14 +2,14 @@
   "ticker": "POOL",
   "source": "yahoo",
   "firstDate": "1995-10-13",
-  "lastDate": "2026-12-24",
-  "records": 7812,
+  "lastDate": "2026-12-29",
+  "records": 7814,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-10",
   "lastSplitDate": "2004-09-13",
   "corporateActionHash": "sha256:5279a9d01eda392f3335e418777e0750a76ea32a0f73af6ee4205e5e9a137bcc",
-  "priceDataHash": "sha256:7398c50c043de88c8caec746d1be145ccf673a94f99af193e6c6685375be19a1",
+  "priceDataHash": "sha256:5bda5dbad64a8a53961dd5f586c38db784c6aee866f8b9ef3a5a252850ef2429",
   "lastFullValidationAt": "2026-12-26T21:00:29Z",
-  "updatedAt": "2026-12-26T21:00:29Z"
+  "updatedAt": "2026-12-30T17:08:52Z"
 }

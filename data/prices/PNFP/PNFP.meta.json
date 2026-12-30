@@ -2,14 +2,14 @@
   "ticker": "PNFP",
   "source": "yahoo",
   "firstDate": "2000-08-22",
-  "lastDate": "2026-12-24",
-  "records": 6622,
+  "lastDate": "2026-12-29",
+  "records": 6624,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-06",
   "lastSplitDate": "2004-05-11",
   "corporateActionHash": "sha256:4156c1c26e1e9094d0dd11d774b332d41b12f8495a8633becf038195d0dade3d",
-  "priceDataHash": "sha256:d8fa928103abf7140b7e9ca1efed3dc89227355dba36cf67ad8248509aa50d66",
+  "priceDataHash": "sha256:c01e3dedff8f85cb46872cd91bcd9310dc235ca1cabf42060e27dde00cb778e3",
   "lastFullValidationAt": "2026-12-26T21:00:17Z",
-  "updatedAt": "2026-12-26T21:00:17Z"
+  "updatedAt": "2026-12-30T17:08:46Z"
 }
