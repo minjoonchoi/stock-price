@@ -2,14 +2,14 @@
   "ticker": "BOBS",
   "source": "yahoo",
   "firstDate": "2026-02-05",
-  "lastDate": "2026-12-28",
-  "records": 225,
+  "lastDate": "2026-12-29",
+  "records": 226,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:997d8c94bc8d721230ff7a1afeede26e5eabde4590e01c06c005fcafe29e0046",
+  "priceDataHash": "sha256:27989b243789c6232f904b408272bc828ebbfcd12f09ce86b172db285abe083f",
   "lastFullValidationAt": "2026-12-29T08:20:31Z",
-  "updatedAt": "2026-12-29T08:20:31Z"
+  "updatedAt": "2026-12-30T23:09:15Z"
 }

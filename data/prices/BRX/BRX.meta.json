@@ -2,14 +2,14 @@
   "ticker": "BRX",
   "source": "yahoo",
   "firstDate": "2013-10-30",
-  "lastDate": "2026-12-28",
-  "records": 3301,
+  "lastDate": "2026-12-29",
+  "records": 3302,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-02",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:48bb5bf0c4a638cd18b33131da7f67692224f0a1d6601f00c001228a430c7d15",
-  "priceDataHash": "sha256:27caad38b4467a6e5bcf882878a671dad05161a4dc63761fe28d38a655d7a0f8",
+  "priceDataHash": "sha256:a97a56161aaaf96cf78339f7b5e126737384bb0248302f73dc951ea93b27cd63",
   "lastFullValidationAt": "2026-12-29T08:21:31Z",
-  "updatedAt": "2026-12-29T08:21:31Z"
+  "updatedAt": "2026-12-30T23:09:45Z"
 }

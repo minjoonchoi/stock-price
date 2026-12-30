@@ -2,14 +2,14 @@
   "ticker": "BETA",
   "source": "yahoo",
   "firstDate": "2025-11-04",
-  "lastDate": "2026-12-28",
-  "records": 288,
+  "lastDate": "2026-12-29",
+  "records": 289,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:f115bdd10b4ef2d85544d70484590e2f246c8bb8261e537ec7bde15aa0318e44",
+  "priceDataHash": "sha256:358ed7679535f48958c76ccc9008f4c808bdbde616db95a0ccef9414b2eae1d6",
   "lastFullValidationAt": "2026-12-29T08:18:27Z",
-  "updatedAt": "2026-12-29T08:18:27Z"
+  "updatedAt": "2026-12-30T23:08:13Z"
 }

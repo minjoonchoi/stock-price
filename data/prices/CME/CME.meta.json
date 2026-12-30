@@ -2,14 +2,14 @@
   "ticker": "CME",
   "source": "yahoo",
   "firstDate": "2002-12-06",
-  "lastDate": "2026-12-28",
-  "records": 6048,
+  "lastDate": "2026-12-29",
+  "records": 6049,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-11",
   "lastSplitDate": "2012-07-23",
   "corporateActionHash": "sha256:4d454718d1c7b19144fccd9ee83b9675a8cabd544d52d8e71265bf8f047ba35c",
-  "priceDataHash": "sha256:40fcf410b7662b7025ba4dab0f9c67e9e7308372d75d5d0a4953b5669985e1d3",
+  "priceDataHash": "sha256:e8eb55b1474ec2f6ed717c1bb47106c72e087927918703b432ff8c04baecd58d",
   "lastFullValidationAt": "2026-12-29T08:27:27Z",
-  "updatedAt": "2026-12-29T08:27:27Z"
+  "updatedAt": "2026-12-30T23:12:43Z"
 }

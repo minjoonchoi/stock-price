@@ -2,14 +2,14 @@
   "ticker": "BOX",
   "source": "yahoo",
   "firstDate": "2015-01-23",
-  "lastDate": "2026-12-28",
-  "records": 3000,
+  "lastDate": "2026-12-29",
+  "records": 3001,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:332fc9fdbcc6d38a3f7298df71f94b260e847a4e7c3760e789f626303c07a735",
+  "priceDataHash": "sha256:882a2495f02e26701b469e06f5dd19c3aa5deeed91252fc3db85e9e3547203c9",
   "lastFullValidationAt": "2026-12-29T08:20:47Z",
-  "updatedAt": "2026-12-29T08:20:47Z"
+  "updatedAt": "2026-12-30T23:09:23Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "DOW",
   "source": "yahoo",
   "firstDate": "2019-03-20",
-  "lastDate": "2026-12-28",
-  "records": 1955,
+  "lastDate": "2026-12-29",
+  "records": 1956,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:d9d814611bffb71293d22056116cedcad5e8bbded50717a0f66ab7e1b80449c6",
-  "priceDataHash": "sha256:32b5d9506aa9b353bee317d2ef0f9646b92a4286caafbe667a48971e2f779250",
+  "priceDataHash": "sha256:073b98af53ce77e2d162514bb71df057afcb0d103587ed3152d5fdc974f33e1a",
   "lastFullValidationAt": "2026-12-29T08:35:31Z",
-  "updatedAt": "2026-12-29T08:35:31Z"
+  "updatedAt": "2026-12-30T23:16:45Z"
 }

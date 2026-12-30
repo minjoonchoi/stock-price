@@ -2,14 +2,14 @@
   "ticker": "BNY",
   "source": "yahoo",
   "firstDate": "1973-05-03",
-  "lastDate": "2026-12-28",
-  "records": 13390,
+  "lastDate": "2026-12-29",
+  "records": 13391,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-26",
   "lastSplitDate": "2007-07-02",
   "corporateActionHash": "sha256:e9bd9da0e5b843b0322a1c9d742abcfb3686f04e1bc397478cd446b76de1eeb3",
-  "priceDataHash": "sha256:42bcb5973563bd93cca866d6df6bbb91f257060fcfc60585317e6b6bf01b7779",
+  "priceDataHash": "sha256:0b461fca1e05b61e19354d54163d263e97651b4253a956e1d94311ee0fcc441a",
   "lastFullValidationAt": "2026-12-29T08:20:27Z",
-  "updatedAt": "2026-12-29T08:20:27Z"
+  "updatedAt": "2026-12-30T23:09:13Z"
 }
