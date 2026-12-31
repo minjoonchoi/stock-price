@@ -1,15 +1,15 @@
 {
   "ticker": "MOD",
   "source": "yahoo",
-  "firstDate": "1982-09-20",
-  "lastDate": "2026-12-29",
-  "records": 10904,
+  "firstDate": "1982-09-22",
+  "lastDate": "2026-12-30",
+  "records": 10989,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-02",
   "lastSplitDate": "2026-10-02",
   "corporateActionHash": "sha256:e7be2c18bea0ae926e6fe7e62706fa9bfbbf12d7436e8888881586f201ec98cf",
-  "priceDataHash": "sha256:2420033ce0462d4a6cd5c7fa64db93c538cd97e8e8d8b0f6d33fe6e7344195a8",
-  "lastFullValidationAt": "2026-12-23T15:26:51Z",
-  "updatedAt": "2026-12-30T08:09:59Z"
+  "priceDataHash": "sha256:ee9c4744be604474a37e9d4c8ea4c5b6220f76c4aff2fbbfd79f13345693207b",
+  "lastFullValidationAt": "2026-12-31T08:28:35Z",
+  "updatedAt": "2026-12-31T08:28:35Z"
 }

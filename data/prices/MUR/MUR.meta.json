@@ -1,15 +1,15 @@
 {
   "ticker": "MUR",
   "source": "yahoo",
-  "firstDate": "1980-03-17",
-  "lastDate": "2026-12-29",
-  "records": 11603,
+  "firstDate": "1980-03-19",
+  "lastDate": "2026-12-30",
+  "records": 11619,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-16",
   "lastSplitDate": "2013-09-03",
   "corporateActionHash": "sha256:48b321fb3e6810d3d221ac2a3a9bdad661e4d55eb7e3838fff1e768c70cceed8",
-  "priceDataHash": "sha256:97f03a5a27ce2bfa13eaeaa1e40679ae6de7aacd414481e28c243329417d2bf6",
-  "lastFullValidationAt": "2026-12-23T15:29:19Z",
-  "updatedAt": "2026-12-30T08:11:15Z"
+  "priceDataHash": "sha256:80a79312f44e9a937b5955f186c30929f3982ba5979826e6227bc70c18434fd3",
+  "lastFullValidationAt": "2026-12-31T08:31:03Z",
+  "updatedAt": "2026-12-31T08:31:03Z"
 }

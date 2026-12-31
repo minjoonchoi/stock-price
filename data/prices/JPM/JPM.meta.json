@@ -2,14 +2,14 @@
   "ticker": "JPM",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-29",
-  "records": 11742,
+  "lastDate": "2026-12-30",
+  "records": 11758,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-06",
   "lastSplitDate": "2000-06-12",
   "corporateActionHash": "sha256:f3ed4ae7a4d322dcd3d62938462c443dd7fde02184aed3f01fcfdc66a6c061fb",
-  "priceDataHash": "sha256:4dea01fee95758e784d856c94c1461ad1d4a2a7ae6ef6ed3e89d6e032e9045cf",
-  "lastFullValidationAt": "2026-12-23T15:16:23Z",
-  "updatedAt": "2026-12-30T08:04:41Z"
+  "priceDataHash": "sha256:1a458103df918721b7e06d21d7262a3ef6da55c2154c28bc12c07cae9dc484d0",
+  "lastFullValidationAt": "2026-12-31T08:18:07Z",
+  "updatedAt": "2026-12-31T08:18:07Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "KRSA",
   "source": "yahoo",
   "firstDate": "2019-03-18",
-  "lastDate": "2026-12-29",
-  "records": 1958,
+  "lastDate": "2026-12-30",
+  "records": 1959,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-09",
   "lastSplitDate": "2026-09-09",
   "corporateActionHash": "sha256:4a9a529aeafd9b03a96046223bf6694291792aa78c1c813d1ad38487c4ddf0a2",
-  "priceDataHash": "sha256:730d21bbb6dffc6e39a055ba9813a039143aad065ec044c2f088f17d4b43a525",
+  "priceDataHash": "sha256:82c14f47917fc45a02b94f458f1735ff90c0509a76f1d6fca950160075ebc4c8",
   "lastFullValidationAt": "2026-12-24T16:33:50Z",
-  "updatedAt": "2026-12-30T08:05:41Z"
+  "updatedAt": "2026-12-31T08:20:05Z"
 }
