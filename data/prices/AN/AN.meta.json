@@ -2,14 +2,14 @@
   "ticker": "AN",
   "source": "yahoo",
   "firstDate": "1990-05-11",
-  "lastDate": "2026-12-29",
-  "records": 9224,
+  "lastDate": "2026-12-30",
+  "records": 9225,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2000-07-03",
   "lastSplitDate": "1996-06-10",
   "corporateActionHash": "sha256:1260bf4aced4e562ac8fcafbced6f62293b7562c28039e2bcc939010cb2e1ab5",
-  "priceDataHash": "sha256:fdcef7a979543149249a6a1d9efe095fff780047fc0d5933c1ff865b959ccc76",
+  "priceDataHash": "sha256:a22c0d2457ae262c337b4b1cb0000af2f8c15bfd4cb30e83c689291bd5877b42",
   "lastFullValidationAt": "2026-12-29T08:11:33Z",
-  "updatedAt": "2026-12-30T23:04:45Z"
+  "updatedAt": "2026-12-31T22:51:48Z"
 }

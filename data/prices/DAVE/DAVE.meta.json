@@ -2,14 +2,14 @@
   "ticker": "DAVE",
   "source": "yahoo",
   "firstDate": "2021-04-26",
-  "lastDate": "2026-12-29",
-  "records": 1427,
+  "lastDate": "2026-12-30",
+  "records": 1428,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2023-01-06",
   "lastSplitDate": "2023-01-06",
   "corporateActionHash": "sha256:0ec1d238c57f1b9af027d846b1a681aef79781779aeecfa5525e3694901d0ab1",
-  "priceDataHash": "sha256:94b72b411ab8997774f0846d9151b772d6379f3e0c628ce39fb2f46b856ed7fd",
+  "priceDataHash": "sha256:397fc5c1c0f663ec98249330eb8f7952e6c4cbbd2a26d4dfdcefe938160be372",
   "lastFullValidationAt": "2026-12-29T08:33:07Z",
-  "updatedAt": "2026-12-30T23:15:33Z"
+  "updatedAt": "2026-12-31T23:02:36Z"
 }

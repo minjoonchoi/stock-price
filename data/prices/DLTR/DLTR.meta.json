@@ -2,14 +2,14 @@
   "ticker": "DLTR",
   "source": "yahoo",
   "firstDate": "1995-03-07",
-  "lastDate": "2026-12-29",
-  "records": 8007,
+  "lastDate": "2026-12-30",
+  "records": 8008,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2012-06-27",
   "lastSplitDate": "2012-06-27",
   "corporateActionHash": "sha256:ed9278294bd45184f71dd445a91559fb867626016be3137dd0016349b0b5f3b5",
-  "priceDataHash": "sha256:d5654f03a1c220d96842d7073a9ef2d3e8e5e2b2192cc3f1ffd1fa9684446bcc",
+  "priceDataHash": "sha256:9650003af845e480c46a16d973675e81b90fc9a00ce6d094bf104484ca9b97c4",
   "lastFullValidationAt": "2026-12-29T08:34:51Z",
-  "updatedAt": "2026-12-30T23:16:25Z"
+  "updatedAt": "2026-12-31T23:03:28Z"
 }

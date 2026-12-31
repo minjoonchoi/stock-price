@@ -2,14 +2,14 @@
   "ticker": "CBT",
   "source": "yahoo",
   "firstDate": "1980-11-05",
-  "lastDate": "2026-12-29",
-  "records": 11487,
+  "lastDate": "2026-12-30",
+  "records": 11488,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-27",
   "lastSplitDate": "1996-03-25",
   "corporateActionHash": "sha256:81565cb29916d158286ab208f51d2702323eef3e1d6736d2931e9de3250e86b8",
-  "priceDataHash": "sha256:ebb56aaed1f60e735d86a938fc90f005a8d5f387a7137d53d068c1fafa7ef86d",
+  "priceDataHash": "sha256:0904700a6a0796450f7df4246f302b5ec25f38430c54cc344924f7737bde2f10",
   "lastFullValidationAt": "2026-12-29T08:23:59Z",
-  "updatedAt": "2026-12-30T23:10:59Z"
+  "updatedAt": "2026-12-31T22:58:02Z"
 }

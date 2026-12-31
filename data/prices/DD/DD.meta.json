@@ -2,14 +2,14 @@
   "ticker": "DD",
   "source": "yahoo",
   "firstDate": "1972-06-01",
-  "lastDate": "2026-12-29",
-  "records": 13647,
+  "lastDate": "2026-12-30",
+  "records": 13648,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "2026-06-24",
   "corporateActionHash": "sha256:2e521dbb3346586e0ab739ddcdb9e6d50616a987d532d19de89e5b57a0970260",
-  "priceDataHash": "sha256:2dcd59d3ad93396b1fe647ffb3d84ad0f71b5e630ae33cf53515f0b03984d67f",
+  "priceDataHash": "sha256:fd59cebe0fde168fbbd62c3673a3121da2713802def4bdc6e8e41dd3939e5817",
   "lastFullValidationAt": "2026-12-29T08:33:23Z",
-  "updatedAt": "2026-12-30T23:15:41Z"
+  "updatedAt": "2026-12-31T23:02:44Z"
 }

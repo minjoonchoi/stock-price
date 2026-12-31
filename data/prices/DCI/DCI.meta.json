@@ -2,14 +2,14 @@
   "ticker": "DCI",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-29",
-  "records": 11520,
+  "lastDate": "2026-12-30",
+  "records": 11521,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-09",
   "lastSplitDate": "2012-03-26",
   "corporateActionHash": "sha256:cd21d7f998758043b5848d2d58b622fb2af58e6ab62e11acfff830fc9e3ed732",
-  "priceDataHash": "sha256:49020ddda73e93c3c567e4970193e7a70cbf5666208e99574a179a4261872cc8",
+  "priceDataHash": "sha256:279be4dcea8dc0f8a28e377fc05ef4d20ff259c3dbb76ea08b5a52d9b9ac3559",
   "lastFullValidationAt": "2026-12-29T08:33:15Z",
-  "updatedAt": "2026-12-30T23:15:37Z"
+  "updatedAt": "2026-12-31T23:02:40Z"
 }

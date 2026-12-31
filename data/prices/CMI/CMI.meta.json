@@ -2,14 +2,14 @@
   "ticker": "CMI",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-29",
-  "records": 13435,
+  "lastDate": "2026-12-30",
+  "records": 13436,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-20",
   "lastSplitDate": "2008-01-03",
   "corporateActionHash": "sha256:0a69591146cded8ecb655f1a7da66b9f0dceb367318b27ed4cd1cb15a28cc28a",
-  "priceDataHash": "sha256:73fb5f4754d51d1223a93e1dfa26ccfcdb51f2b6726514269e462510ce95e914",
+  "priceDataHash": "sha256:daf9bce2917979b49b8deacb72f5dffed09e2b4bffbc500693b380ffa7106005",
   "lastFullValidationAt": "2026-12-29T08:27:35Z",
-  "updatedAt": "2026-12-30T23:12:47Z"
+  "updatedAt": "2026-12-31T22:59:50Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "COMP",
   "source": "yahoo",
   "firstDate": "2021-04-01",
-  "lastDate": "2026-12-29",
-  "records": 1443,
+  "lastDate": "2026-12-30",
+  "records": 1444,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:e889afa11eac27c5937d3cf08324275847dbb8826208cfc8b92bfe207204e76d",
+  "priceDataHash": "sha256:68bf57fee3994e24865fec1da82e9514259127762d594270e76317a0c33c4e36",
   "lastFullValidationAt": "2026-12-29T08:28:59Z",
-  "updatedAt": "2026-12-30T23:13:29Z"
+  "updatedAt": "2026-12-31T23:00:32Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "C",
   "source": "yahoo",
   "firstDate": "1977-01-03",
-  "lastDate": "2026-12-29",
-  "records": 12571,
+  "lastDate": "2026-12-30",
+  "records": 12572,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-02",
   "lastSplitDate": "2011-05-09",
   "corporateActionHash": "sha256:5241846e09697e298b136d11ba7d65881aa00e7d42b499e5ba62c118e0336bc5",
-  "priceDataHash": "sha256:0f18b6db388300873fa9b15e01538729baa1815b24de8fe76d1aeeba1922d0a2",
+  "priceDataHash": "sha256:c6cdb323dcf03458cfe0712b14c7d9e679a66e9b38c556e04edd8b3c898f602f",
   "lastFullValidationAt": "2026-12-29T08:22:39Z",
-  "updatedAt": "2026-12-30T23:10:19Z"
+  "updatedAt": "2026-12-31T22:57:22Z"
 }

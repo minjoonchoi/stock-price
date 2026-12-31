@@ -2,14 +2,14 @@
   "ticker": "DTE",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-29",
-  "records": 15997,
+  "lastDate": "2026-12-30",
+  "records": 15998,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-21",
   "lastSplitDate": "2021-07-01",
   "corporateActionHash": "sha256:0ffb7555f86b8b035ef586f04858c8af02ff6171e60cbade42ee30313694a1e1",
-  "priceDataHash": "sha256:82d52b6a366ed39d0d59af760a7ad2d07edff2fee1204aa2402c6c92f5057246",
+  "priceDataHash": "sha256:e7b769d3473c1e5f829a5cd691ca3dad29a8a26b479c896a72e2e7560117a0fd",
   "lastFullValidationAt": "2026-12-30T23:17:07Z",
-  "updatedAt": "2026-12-30T23:17:07Z"
+  "updatedAt": "2026-12-31T23:04:00Z"
 }

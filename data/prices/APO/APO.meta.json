@@ -2,14 +2,14 @@
   "ticker": "APO",
   "source": "yahoo",
   "firstDate": "2011-03-30",
-  "lastDate": "2026-12-29",
-  "records": 3961,
+  "lastDate": "2026-12-30",
+  "records": 3962,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-18",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:6d6a5806a77357e6d9959d26ba9d9e1037a9da02d6100e825c652d5f14d6b7d0",
-  "priceDataHash": "sha256:8a04d07c361d0d66b554047dadac95e1630ec928682824711698b9e4f9d0fc5a",
+  "priceDataHash": "sha256:ea32eac434e6198fb5e8f39d07eb6c6e06795c2f1a0943fcfeff6696fc609a95",
   "lastFullValidationAt": "2026-12-29T08:12:33Z",
-  "updatedAt": "2026-12-30T23:05:15Z"
+  "updatedAt": "2026-12-31T22:52:18Z"
 }

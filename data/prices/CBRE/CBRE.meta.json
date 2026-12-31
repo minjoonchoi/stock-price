@@ -2,14 +2,14 @@
   "ticker": "CBRE",
   "source": "yahoo",
   "firstDate": "2004-06-10",
-  "lastDate": "2026-12-29",
-  "records": 5674,
+  "lastDate": "2026-12-30",
+  "records": 5675,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2006-06-02",
   "lastSplitDate": "2006-06-02",
   "corporateActionHash": "sha256:a7608d523f75bad3cd7fe5cf8a31fd6dae536f3074e6a536b88d20373bca599b",
-  "priceDataHash": "sha256:f9d6c3c13efe128bcae68854f943d1ed74c354d910542301c34874d8c64bdb9c",
+  "priceDataHash": "sha256:21d2e19a996dd5425f68d697cdd704ed1919b533ad2c9bb486d65df08b68ee6d",
   "lastFullValidationAt": "2026-12-29T08:23:47Z",
-  "updatedAt": "2026-12-30T23:10:53Z"
+  "updatedAt": "2026-12-31T22:57:56Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "CUBI",
   "source": "yahoo",
   "firstDate": "2012-03-14",
-  "lastDate": "2026-12-29",
-  "records": 3720,
+  "lastDate": "2026-12-30",
+  "records": 3721,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2014-05-22",
   "lastSplitDate": "2014-05-22",
   "corporateActionHash": "sha256:7773f03297db5504b95e2972f16474e1db4cc9aee80d2d61ad5c5764fc1de22b",
-  "priceDataHash": "sha256:563a296019b5356188eccad718bc1960a08517635a5a5834041e16cc6398b240",
+  "priceDataHash": "sha256:cc5d260e72fd94b6721d3cf2eca258e1428e0b568a6756c9dc05f5a3858a74f9",
   "lastFullValidationAt": "2026-12-29T08:31:31Z",
-  "updatedAt": "2026-12-30T23:14:45Z"
+  "updatedAt": "2026-12-31T23:01:49Z"
 }

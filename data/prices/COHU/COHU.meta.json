@@ -2,14 +2,14 @@
   "ticker": "COHU",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-29",
-  "records": 11574,
+  "lastDate": "2026-12-30",
+  "records": 11575,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2020-02-24",
   "lastSplitDate": "1999-09-27",
   "corporateActionHash": "sha256:a728f555dd9b415e2c839e81cbafb74778191722ca391176e5fd49f3bb75f12c",
-  "priceDataHash": "sha256:4290db6ef98f015e0aee2bf17def2adf0ace5a34b56eda1a5e71204ebf92aac0",
+  "priceDataHash": "sha256:dd4597b1aff3a2dc7a4f249048302e1ad72608af74a79f82a9697cbd2c34928c",
   "lastFullValidationAt": "2026-12-29T08:28:39Z",
-  "updatedAt": "2026-12-30T23:13:19Z"
+  "updatedAt": "2026-12-31T23:00:22Z"
 }

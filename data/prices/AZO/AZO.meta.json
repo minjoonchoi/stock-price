@@ -2,14 +2,14 @@
   "ticker": "AZO",
   "source": "yahoo",
   "firstDate": "1991-04-02",
-  "lastDate": "2026-12-29",
-  "records": 9001,
+  "lastDate": "2026-12-30",
+  "records": 9002,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "1994-04-21",
   "lastSplitDate": "1994-04-21",
   "corporateActionHash": "sha256:02cbe32b04817fdfe1e615f6811bbbd46101bebd557eab7f82c77783cd9642cc",
-  "priceDataHash": "sha256:2fb6cbb2280785ac33c14464cd0cc5c6cb01d92fef2ffff27b5ef102079d3649",
+  "priceDataHash": "sha256:8fe196ccf40bd1e29580d4a999013083f32a393e751305bc4f40b8476cedd29b",
   "lastFullValidationAt": "2026-12-29T08:16:27Z",
-  "updatedAt": "2026-12-30T23:07:13Z"
+  "updatedAt": "2026-12-31T22:54:16Z"
 }

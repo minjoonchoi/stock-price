@@ -2,14 +2,14 @@
   "ticker": "DIOD",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-29",
-  "records": 13578,
+  "lastDate": "2026-12-30",
+  "records": 13579,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2007-07-31",
   "lastSplitDate": "2007-07-31",
   "corporateActionHash": "sha256:b8240fdf94d36a0a4df69a4b4959b3ecba87d08bcd41f0eafecee64c371c233c",
-  "priceDataHash": "sha256:bca8a219ed8febb454014b22791c6ff5ffdf2b76495bb7e620da755812f20db6",
+  "priceDataHash": "sha256:13d74d108a610793f958faa3ff259bba0d5542ec04093b2952f1e639e7918608",
   "lastFullValidationAt": "2026-12-29T08:34:19Z",
-  "updatedAt": "2026-12-30T23:16:09Z"
+  "updatedAt": "2026-12-31T23:03:12Z"
 }

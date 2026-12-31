@@ -2,14 +2,14 @@
   "ticker": "BBT",
   "source": "yahoo",
   "firstDate": "2000-06-28",
-  "lastDate": "2026-12-29",
-  "records": 6588,
+  "lastDate": "2026-12-30",
+  "records": 6589,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-06",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:233c0d822944e4b8e2850a682866b6e96ba6f1a34d0fc61878e491794dd6dc04",
-  "priceDataHash": "sha256:e74cef21ffc79d84db99edcacd94a2dce656b8dd39dc1dd68f227e471369d2d2",
+  "priceDataHash": "sha256:6eb169f0f75a5c64a8cacdfb9afa8127ca2839c7d4ef1d895fff823aa1859d83",
   "lastFullValidationAt": "2026-12-29T08:17:27Z",
-  "updatedAt": "2026-12-30T23:07:43Z"
+  "updatedAt": "2026-12-31T22:54:46Z"
 }
