@@ -2,14 +2,14 @@
   "ticker": "RMD",
   "source": "yahoo",
   "firstDate": "1995-06-02",
-  "lastDate": "2026-12-29",
-  "records": 7929,
+  "lastDate": "2026-12-30",
+  "records": 7930,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-12",
   "lastSplitDate": "2010-08-31",
   "corporateActionHash": "sha256:03eefe186df33e1966018e2b6560e9384ca9d54a72d6f7b32d57fc82126a7219",
-  "priceDataHash": "sha256:518f105e05ad9a1b4488e0d7f6d228f456468c0abaf52642542031cf814aafd9",
+  "priceDataHash": "sha256:cab246762b9851491aacc6efd2175c42f1149b856ab185c1084a331f4b6625ef",
   "lastFullValidationAt": "2026-12-26T21:06:03Z",
-  "updatedAt": "2026-12-30T17:11:40Z"
+  "updatedAt": "2026-12-31T17:23:20Z"
 }

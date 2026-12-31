@@ -2,14 +2,14 @@
   "ticker": "PRMB",
   "source": "yahoo",
   "firstDate": "1992-06-16",
-  "lastDate": "2026-12-29",
-  "records": 8666,
+  "lastDate": "2026-12-30",
+  "records": 8667,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-24",
   "lastSplitDate": "1993-07-26",
   "corporateActionHash": "sha256:a4441d44fff46e5423bc99b5bd812412f59adab1d0d841e2aa448fcf5f72bc42",
-  "priceDataHash": "sha256:48d56a307a1975603df079d80eae5e4b6379617c02c31ff91ce2797844aca56c",
+  "priceDataHash": "sha256:181ab010c8938d577c521cac6c0f502a5961a3b1ef59b76b7798865b0fe61f0c",
   "lastFullValidationAt": "2026-12-26T21:01:45Z",
-  "updatedAt": "2026-12-30T17:09:30Z"
+  "updatedAt": "2026-12-31T17:21:10Z"
 }

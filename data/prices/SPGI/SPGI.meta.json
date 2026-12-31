@@ -2,14 +2,14 @@
   "ticker": "SPGI",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-29",
-  "records": 13499,
+  "lastDate": "2026-12-30",
+  "records": 13500,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-25",
   "lastSplitDate": "2026-07-01",
   "corporateActionHash": "sha256:11e95c61c33a17dfecce681128456d3abfab86fb2d53fd4ebc956f295e028904",
-  "priceDataHash": "sha256:122fc310730c763cc410c51b1a3dbdca147c5fa9bb31855ae14a265b4ad66d22",
+  "priceDataHash": "sha256:2fa945ff173fe878f3831edae951c1ac97105e16d7b9cd3738509134a7096263",
   "lastFullValidationAt": "2026-12-26T21:13:11Z",
-  "updatedAt": "2026-12-30T17:15:14Z"
+  "updatedAt": "2026-12-31T17:26:54Z"
 }

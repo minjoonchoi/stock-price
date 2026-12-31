@@ -2,14 +2,14 @@
   "ticker": "SFBS",
   "source": "yahoo",
   "firstDate": "2014-05-14",
-  "lastDate": "2026-12-29",
-  "records": 3175,
+  "lastDate": "2026-12-30",
+  "records": 3176,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-01",
   "lastSplitDate": "2026-08-21",
   "corporateActionHash": "sha256:285ab15d804f474cc39476159d4f9dfd88d0c9218e89fe526bfba913a05a0e61",
-  "priceDataHash": "sha256:13799fd45bc4948555d58d11b15ecad9a90f07e9906820dfb7b3fc8aac723186",
+  "priceDataHash": "sha256:f908adc9cacca2bf53955b4d78de3fd3cf9e81c97d18134890e0a81879f0e7f2",
   "lastFullValidationAt": "2026-12-26T21:09:27Z",
-  "updatedAt": "2026-12-30T17:13:22Z"
+  "updatedAt": "2026-12-31T17:25:02Z"
 }

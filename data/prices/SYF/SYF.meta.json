@@ -2,14 +2,14 @@
   "ticker": "SYF",
   "source": "yahoo",
   "firstDate": "2014-07-31",
-  "lastDate": "2026-12-29",
-  "records": 3122,
+  "lastDate": "2026-12-30",
+  "records": 3123,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-05",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:a3ce335fe0d9c58e0364bfe1b078d5d4b5e915ac2bd188d578ed2fd188755dd6",
-  "priceDataHash": "sha256:8460f08f7495cc6d38f9f5a233b1cdbee3599158b05f957aa2aaec8b62b247fd",
+  "priceDataHash": "sha256:5eae4b0dad8e7f6c19ab0cb134e0184e51634054b806705e74dbbb5f83f9aebd",
   "lastFullValidationAt": "2026-12-26T21:15:35Z",
-  "updatedAt": "2026-12-30T17:16:26Z"
+  "updatedAt": "2026-12-31T17:28:06Z"
 }

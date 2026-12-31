@@ -2,14 +2,14 @@
   "ticker": "PFS",
   "source": "yahoo",
   "firstDate": "2003-01-16",
-  "lastDate": "2026-12-29",
-  "records": 6005,
+  "lastDate": "2026-12-30",
+  "records": 6006,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:b83a1e3740cfd2dbdf30d0cc2a2475139c8cd41cfa34bc7a200d862a5940769b",
-  "priceDataHash": "sha256:7ff63cac6452d44207a2684b92cba5cdd3b5c6e595386976c203cf584e901466",
+  "priceDataHash": "sha256:7b7964af20ba2ef0959b4e0b019b92165f1848ac82cb7f38922d7e7ef5c612d4",
   "lastFullValidationAt": "2026-12-26T20:58:25Z",
-  "updatedAt": "2026-12-30T17:07:50Z"
+  "updatedAt": "2026-12-31T17:19:30Z"
 }

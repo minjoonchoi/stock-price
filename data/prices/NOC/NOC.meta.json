@@ -2,14 +2,14 @@
   "ticker": "NOC",
   "source": "yahoo",
   "firstDate": "1981-12-31",
-  "lastDate": "2026-12-29",
-  "records": 11259,
+  "lastDate": "2026-12-30",
+  "records": 11260,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "2011-03-31",
   "corporateActionHash": "sha256:fbd2d5ce425c84d92a19204b0f5d5c0e27e8f1615e25494b1854bb6ab823a36d",
-  "priceDataHash": "sha256:28f88b376949597d9a71730350556386d9bc19950535f1344335b904adb15d07",
+  "priceDataHash": "sha256:b704e19df1c784cf19db5aa96cfed9077dcec1ef6f969bcce2aff7cd85841558",
   "lastFullValidationAt": "2026-12-26T20:51:09Z",
-  "updatedAt": "2026-12-30T17:04:12Z"
+  "updatedAt": "2026-12-31T17:15:52Z"
 }

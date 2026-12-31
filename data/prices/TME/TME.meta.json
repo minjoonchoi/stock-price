@@ -2,14 +2,14 @@
   "ticker": "TME",
   "source": "yahoo",
   "firstDate": "2018-12-12",
-  "lastDate": "2026-12-29",
-  "records": 2022,
+  "lastDate": "2026-12-30",
+  "records": 2023,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-04-02",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:b46d18f26fedd4f360820a77c850fce05ff4229e7273e6f71b9c496609c3af56",
-  "priceDataHash": "sha256:726b9b098b16c740332af6e8b433f6fd06e2e5058b86b4f2577dc0c3c6368d99",
+  "priceDataHash": "sha256:0fc4a76116f2659a7c8cd0ccf5af615a2e1efe9d8ad831ce69d4f0bb12346704",
   "lastFullValidationAt": "2026-12-26T21:17:51Z",
-  "updatedAt": "2026-12-30T17:17:34Z"
+  "updatedAt": "2026-12-31T17:29:14Z"
 }

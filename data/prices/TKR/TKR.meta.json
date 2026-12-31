@@ -2,14 +2,14 @@
   "ticker": "TKR",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-29",
-  "records": 13419,
+  "lastDate": "2026-12-30",
+  "records": 13420,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-24",
   "lastSplitDate": "2014-07-01",
   "corporateActionHash": "sha256:9ae199b15a3a6a7f2d52748312fe0ac653a56a5a92391b31252cf53f5aa42a27",
-  "priceDataHash": "sha256:2fe1fb8465e265d9ddbbe35e9530e646624fd91339f1d107ac7d55ebf9842d13",
+  "priceDataHash": "sha256:afd532932b184c4b70bacf198b5985cbbb2db2d9f65bca368000136b1caf6e11",
   "lastFullValidationAt": "2026-12-26T21:17:39Z",
-  "updatedAt": "2026-12-30T17:17:28Z"
+  "updatedAt": "2026-12-31T17:29:08Z"
 }

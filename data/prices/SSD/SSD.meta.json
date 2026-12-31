@@ -2,14 +2,14 @@
   "ticker": "SSD",
   "source": "yahoo",
   "firstDate": "1994-05-26",
-  "lastDate": "2026-12-29",
-  "records": 8150,
+  "lastDate": "2026-12-30",
+  "records": 8151,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-01",
   "lastSplitDate": "2004-11-19",
   "corporateActionHash": "sha256:83252ad22c62bcc1a7c7904f544a756908624078db1c34a6f311d087b97f3ed4",
-  "priceDataHash": "sha256:0737ffd3d48519b1e9f107549dcb8beac6f1537abdfd93676acd114869b6472b",
+  "priceDataHash": "sha256:14e7b61789c7538b45bdd2f701ed3d7668fbd42a5b926db0a42b8cb676d2db5e",
   "lastFullValidationAt": "2026-12-26T21:13:51Z",
-  "updatedAt": "2026-12-30T17:15:34Z"
+  "updatedAt": "2026-12-31T17:27:14Z"
 }

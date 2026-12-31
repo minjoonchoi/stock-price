@@ -2,14 +2,14 @@
   "ticker": "NOG",
   "source": "yahoo",
   "firstDate": "2007-04-13",
-  "lastDate": "2026-12-29",
-  "records": 4950,
+  "lastDate": "2026-12-30",
+  "records": 4951,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-29",
+  "lastCorporateActionDate": "2026-12-30",
   "lastSplitDate": "2020-09-21",
-  "corporateActionHash": "sha256:1bd6ce10b3031b21d2cb261a4f03777de4284e01787b251ff57de632262c2740",
-  "priceDataHash": "sha256:3538c775ca3ffa8dc2daaecd9998c5a90103fa063d5bc337c29ab1f2580cf4e1",
+  "corporateActionHash": "sha256:624a6ebe271e53636ad14ab16c080f46a7bc0f93390bb8fd4392fd344ed189d5",
+  "priceDataHash": "sha256:d9135131207d15e4b1fdcec25fbf9ab0b381380d804d157889dc719a34c595ed",
   "lastFullValidationAt": "2026-12-26T20:51:13Z",
-  "updatedAt": "2026-12-30T17:04:14Z"
+  "updatedAt": "2026-12-31T17:15:54Z"
 }
