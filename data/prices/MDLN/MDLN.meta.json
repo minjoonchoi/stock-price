@@ -2,14 +2,14 @@
   "ticker": "MDLN",
   "source": "yahoo",
   "firstDate": "2025-12-17",
-  "lastDate": "2026-12-30",
-  "records": 260,
+  "lastDate": "2026-12-31",
+  "records": 261,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:55d2ba2bdabc207f1f73109112d049f5ca2f731d048145ac8386ecb7a09fa620",
+  "priceDataHash": "sha256:3a17de407d178a1f11febe95e25edd7a29d35a85002cdc58142c91980647d381",
   "lastFullValidationAt": "2026-12-31T08:26:27Z",
-  "updatedAt": "2026-12-31T08:26:27Z"
+  "updatedAt": "2027-01-01T08:23:32Z"
 }

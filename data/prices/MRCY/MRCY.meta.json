@@ -2,14 +2,14 @@
   "ticker": "MRCY",
   "source": "yahoo",
   "firstDate": "1998-01-30",
-  "lastDate": "2026-12-30",
-  "records": 7274,
+  "lastDate": "2026-12-31",
+  "records": 7275,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "1999-12-21",
   "lastSplitDate": "1999-12-21",
   "corporateActionHash": "sha256:681200ae34fd61e384ada445fc852c2af100fe9a66c9feaf97496f26f799a838",
-  "priceDataHash": "sha256:82321a52ebfb35f9e4730df7a3e097a06f8f8e9bf60013ba77aa7550fed77021",
+  "priceDataHash": "sha256:59bedf158c2cf0a1ffc9da093daa0fa9d843f8228ae342388d7b8607ef167e51",
   "lastFullValidationAt": "2026-12-31T08:29:13Z",
-  "updatedAt": "2026-12-31T08:29:13Z"
+  "updatedAt": "2027-01-01T08:24:54Z"
 }

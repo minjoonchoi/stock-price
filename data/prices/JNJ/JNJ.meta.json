@@ -2,14 +2,14 @@
   "ticker": "JNJ",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-30",
-  "records": 16107,
+  "lastDate": "2026-12-31",
+  "records": 16108,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-24",
   "lastSplitDate": "2001-06-13",
   "corporateActionHash": "sha256:88272698f687c7604f267e6140d29ccc9ce3ed9dfd975dcc5290307e53c95961",
-  "priceDataHash": "sha256:c42696a213487a94d501f8227229dfe558c9e92cb6b8f42054376879690ff22c",
+  "priceDataHash": "sha256:4c2ad8dc5fd02cd4d0a5b19545b1a583b1cb7a28eeebc6a81f1aafaec6b61481",
   "lastFullValidationAt": "2026-12-31T08:18:03Z",
-  "updatedAt": "2026-12-31T08:18:03Z"
+  "updatedAt": "2027-01-01T08:19:13Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "GVA",
   "source": "yahoo",
   "firstDate": "1990-04-20",
-  "lastDate": "2026-12-30",
-  "records": 9150,
+  "lastDate": "2026-12-31",
+  "records": 9151,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "2001-04-16",
-  "corporateActionHash": "sha256:b215174cd4d27ffd765654a5fa83be9c421c6bee6be39c7654abbd3421782a2f",
-  "priceDataHash": "sha256:086cb4ebe3afc566792e1ec39afb61f96eb954068c45818bd27ff51a046a3a6c",
+  "corporateActionHash": "sha256:04f842ad555e8ca4430a79998a83238e8a8de46a03ce67f792c3b99192ac49bc",
+  "priceDataHash": "sha256:dde8a2aa8fa64ed5a9b345891ee9fc7a8810531e5ee9e75d401a44b1b9090502",
   "lastFullValidationAt": "2026-12-31T08:09:27Z",
-  "updatedAt": "2026-12-31T08:09:27Z"
+  "updatedAt": "2027-01-01T08:14:54Z"
 }

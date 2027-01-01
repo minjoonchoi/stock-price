@@ -2,14 +2,14 @@
   "ticker": "ESAB",
   "source": "yahoo",
   "firstDate": "2022-03-29",
-  "lastDate": "2026-12-30",
-  "records": 1194,
+  "lastDate": "2026-12-31",
+  "records": 1195,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-10-02",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:928144f5c1f59eb182c0f1239c8637b028d8f073423dd1687c4f50c2de5b55d0",
-  "priceDataHash": "sha256:22908fe6d4811f964c7d3ae17f20b881315232554f2b1835d982f0929a2c26a7",
+  "corporateActionHash": "sha256:d51a3b6de0fea9566a12576a9676a877cc8ff2fc5e0fc8d5a44d8414a2d72969",
+  "priceDataHash": "sha256:9253ff951075e582982ae8d36d8b4cf14b7f3cb50707bca939b36c2423cccae1",
   "lastFullValidationAt": "2026-12-31T07:59:29Z",
-  "updatedAt": "2026-12-31T07:59:29Z"
+  "updatedAt": "2027-01-01T08:09:46Z"
 }

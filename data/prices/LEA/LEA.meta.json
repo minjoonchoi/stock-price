@@ -2,14 +2,14 @@
   "ticker": "LEA",
   "source": "yahoo",
   "firstDate": "2009-11-09",
-  "lastDate": "2026-12-30",
-  "records": 4309,
+  "lastDate": "2026-12-31",
+  "records": 4310,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-09",
   "lastSplitDate": "2011-03-18",
   "corporateActionHash": "sha256:a94a7de275fa376be5835bda9f2f419f96c40bc4b26fbc9081fd078ee797b177",
-  "priceDataHash": "sha256:db98a765f7f2c52a18488194f41199ec05764df04f11f53f02b1941a4dbd54b7",
+  "priceDataHash": "sha256:953d8d4e707d8e0bf8aa4b1783d4ce02da072b68609f16659205fa889e2b8ad0",
   "lastFullValidationAt": "2026-12-31T08:21:01Z",
-  "updatedAt": "2026-12-31T08:21:01Z"
+  "updatedAt": "2027-01-01T08:20:44Z"
 }

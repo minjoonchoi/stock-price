@@ -2,14 +2,14 @@
   "ticker": "HTFL",
   "source": "yahoo",
   "firstDate": "2025-08-11",
-  "lastDate": "2026-12-30",
-  "records": 350,
+  "lastDate": "2026-12-31",
+  "records": 351,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:c68a032698e36a2c3a35c6aba0f1a35a6692c45dcfb26b75287d01a6893ce101",
+  "priceDataHash": "sha256:7149ee40a4d585ef7f9800ceef9a8efdca668dcc12231794a6da300a3db6ef91",
   "lastFullValidationAt": "2026-12-31T08:12:47Z",
-  "updatedAt": "2026-12-31T08:12:47Z"
+  "updatedAt": "2027-01-01T08:16:32Z"
 }

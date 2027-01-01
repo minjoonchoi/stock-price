@@ -2,14 +2,14 @@
   "ticker": "MPWR",
   "source": "yahoo",
   "firstDate": "2004-11-19",
-  "lastDate": "2026-12-30",
-  "records": 5560,
+  "lastDate": "2026-12-31",
+  "records": 5561,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:4b036c80ef65fff78f2c55d25a9500c189eef37783cef147d5375590b356d904",
-  "priceDataHash": "sha256:b21731b35de26a92720fb16fc08da2fed18ecffa06087ef94959ce39fbb73603",
+  "corporateActionHash": "sha256:23587156631a056412c300cecd0f3e44d6a52e01925b48312ab7b2f71b531cd5",
+  "priceDataHash": "sha256:de012b6e9f826cd21379478a687b8791e09ccad1b6ae84004bb40ff0b9ea757c",
   "lastFullValidationAt": "2026-12-31T08:29:05Z",
-  "updatedAt": "2026-12-31T08:29:05Z"
+  "updatedAt": "2027-01-01T08:24:50Z"
 }

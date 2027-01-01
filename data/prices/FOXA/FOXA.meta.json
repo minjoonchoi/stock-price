@@ -2,14 +2,14 @@
   "ticker": "FOXA",
   "source": "yahoo",
   "firstDate": "2019-03-12",
-  "lastDate": "2026-12-30",
-  "records": 1963,
+  "lastDate": "2026-12-31",
+  "records": 1964,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-02",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:d285b6cd4c2ba2d15e41d978f2526147bff6a38663189aa3e512d1946d7913ca",
-  "priceDataHash": "sha256:103160cc2f93897764a560c5c50f2e1f6a1869d355ea7cc9ed341fa551973311",
+  "priceDataHash": "sha256:ae2796b7cf7afc477fa7a2aca49ceec7392db0cafaf3ed0a0c43ad746b60e7ff",
   "lastFullValidationAt": "2026-12-31T08:04:17Z",
-  "updatedAt": "2026-12-31T08:04:17Z"
+  "updatedAt": "2027-01-01T08:12:14Z"
 }

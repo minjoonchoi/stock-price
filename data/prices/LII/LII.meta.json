@@ -2,14 +2,14 @@
   "ticker": "LII",
   "source": "yahoo",
   "firstDate": "1999-07-29",
-  "lastDate": "2026-12-30",
-  "records": 6884,
+  "lastDate": "2026-12-31",
+  "records": 6885,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:3d893ba23c9c9973e93e00f6516b0fefdec151d096d2bf2e3733a596b84ce990",
-  "priceDataHash": "sha256:256b7610b76fcd0b2b81b64e0907e0e8cdfb847b2bbd4a05cbb5119ab6c567de",
+  "corporateActionHash": "sha256:74bd18678bf1c01bbee666d8be8513f7256382e57669bf1d763d9b5671d443bd",
+  "priceDataHash": "sha256:379194f0d331ce1ec8ff30274d3c63998827404704757901041edef34cbb79a8",
   "lastFullValidationAt": "2026-12-31T08:21:57Z",
-  "updatedAt": "2026-12-31T08:21:57Z"
+  "updatedAt": "2027-01-01T08:21:12Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "MUSA",
   "source": "yahoo",
   "firstDate": "2013-08-19",
-  "lastDate": "2026-12-30",
-  "records": 3362,
+  "lastDate": "2026-12-31",
+  "records": 3363,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-04",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:b0900979dbc31016c22e9ee9bed65bf1da9472377ab8e29f9b0c3e2dd1000394",
-  "priceDataHash": "sha256:fde0a109a7bfd49d6ec7e3ade341ccdf2cb5b73896a98898e6d99d78bb3585d6",
+  "priceDataHash": "sha256:1874df4d78ec67533620601db36bdd339f6228b41d08fc36dc809bbaae613f7e",
   "lastFullValidationAt": "2026-12-31T08:31:07Z",
-  "updatedAt": "2026-12-31T08:31:07Z"
+  "updatedAt": "2027-01-01T08:25:52Z"
 }

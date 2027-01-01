@@ -2,14 +2,14 @@
   "ticker": "HNI",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-30",
-  "records": 11700,
+  "lastDate": "2026-12-31",
+  "records": 11701,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-23",
   "lastSplitDate": "1998-03-30",
   "corporateActionHash": "sha256:c7ccb87f0f25ab482d7ddcb39ff692e8cfb868a7d64bb305ecaffa37fee865bd",
-  "priceDataHash": "sha256:53f489af3bc4b9d13aa478abe381b22188bd5cc0ca5b209efcb4e1330a7c651c",
+  "priceDataHash": "sha256:779f2661c1ad225c596c7fd102166584b89ad8b1c10c9240d229e41ea978b2ec",
   "lastFullValidationAt": "2026-12-31T08:11:39Z",
-  "updatedAt": "2026-12-31T08:11:39Z"
+  "updatedAt": "2027-01-01T08:15:58Z"
 }

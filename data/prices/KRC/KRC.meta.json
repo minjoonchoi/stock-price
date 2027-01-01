@@ -2,14 +2,14 @@
   "ticker": "KRC",
   "source": "yahoo",
   "firstDate": "1997-01-29",
-  "lastDate": "2026-12-30",
-  "records": 7495,
+  "lastDate": "2026-12-31",
+  "records": 7496,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:9d882012a8a47a1f764def52d155953e817d54f960a26761f3ca5c35e7a1128d",
-  "priceDataHash": "sha256:7411107417865769d3a5ce3fa395340184f802a16c1afb3ab2f13744ac09369b",
+  "corporateActionHash": "sha256:4c60971e1bcc0ccedc5f0146e2434fc9b9fde2e8b62e16f7fec334491fc88849",
+  "priceDataHash": "sha256:555dae3175c91f28d24c9dfcfd54b0c4d6e99764d614baabf88f492d1ad9edf2",
   "lastFullValidationAt": "2026-12-31T08:19:55Z",
-  "updatedAt": "2026-12-31T08:19:55Z"
+  "updatedAt": "2027-01-01T08:20:08Z"
 }

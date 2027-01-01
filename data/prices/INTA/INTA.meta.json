@@ -2,14 +2,14 @@
   "ticker": "INTA",
   "source": "yahoo",
   "firstDate": "2021-06-30",
-  "lastDate": "2026-12-30",
-  "records": 1382,
+  "lastDate": "2026-12-31",
+  "records": 1383,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:50c51ad2e09f991ef7f3f901373caf81092ea3f6fbdbe2b60847d19e0a65595d",
+  "priceDataHash": "sha256:5bab617e9ac40009a3ea6ce049e856e6bbab96b3d003074a1bed1a20c3df6c5b",
   "lastFullValidationAt": "2026-12-31T08:15:49Z",
-  "updatedAt": "2026-12-31T08:15:49Z"
+  "updatedAt": "2027-01-01T08:18:04Z"
 }

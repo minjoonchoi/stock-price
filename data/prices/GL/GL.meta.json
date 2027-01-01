@@ -2,14 +2,14 @@
   "ticker": "GL",
   "source": "yahoo",
   "firstDate": "1980-10-01",
-  "lastDate": "2026-12-30",
-  "records": 11576,
+  "lastDate": "2026-12-31",
+  "records": 11577,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-05",
   "lastSplitDate": "2014-07-02",
   "corporateActionHash": "sha256:e7402ca771cbd335484a9a5456d3cc2bf5d85184de71189535868245f790b195",
-  "priceDataHash": "sha256:91d5ee43754d0f8df05d56a03547f5290ba257f34556bea5c74dd0e061ddbf71",
+  "priceDataHash": "sha256:a08628b822e789e0121e041d264b7699634ee334d640ce34d722c1ae6f19787e",
   "lastFullValidationAt": "2026-12-31T08:07:19Z",
-  "updatedAt": "2026-12-31T08:07:19Z"
+  "updatedAt": "2027-01-01T08:13:46Z"
 }

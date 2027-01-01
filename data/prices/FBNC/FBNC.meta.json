@@ -2,14 +2,14 @@
   "ticker": "FBNC",
   "source": "yahoo",
   "firstDate": "1987-04-30",
-  "lastDate": "2026-12-30",
-  "records": 9855,
+  "lastDate": "2026-12-31",
+  "records": 9856,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "2004-11-16",
-  "corporateActionHash": "sha256:6cc481530011d7a0f1cf57856bfd30a81187f5e7e3e3a6ed355481d95632844f",
-  "priceDataHash": "sha256:e06acf529093ac3041a77f2012a49bc79860df203d515a5ec0f4c7ce14fad01e",
+  "corporateActionHash": "sha256:7407033f0f164466bc959c439d0287dfa78f9b1747de5315e8f1a71e16598a4d",
+  "priceDataHash": "sha256:335e0c1cd92e93cf811da23c129c39bc17ab25e358c47fbf6fd60ebc23dcd069",
   "lastFullValidationAt": "2026-12-31T08:01:39Z",
-  "updatedAt": "2026-12-31T08:01:39Z"
+  "updatedAt": "2027-01-01T08:10:54Z"
 }

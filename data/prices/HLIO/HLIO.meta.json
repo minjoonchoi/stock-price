@@ -2,14 +2,14 @@
   "ticker": "HLIO",
   "source": "yahoo",
   "firstDate": "1997-01-09",
-  "lastDate": "2026-12-30",
-  "records": 7355,
+  "lastDate": "2026-12-31",
+  "records": 7356,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-13",
   "lastSplitDate": "2011-07-18",
   "corporateActionHash": "sha256:50ad7f7e88316bd3eb22f5e611c5fd2f0f399e5455e8137414c53bd37e865cec",
-  "priceDataHash": "sha256:13a227e2a9911a7519cafe45f6e05e18d96e1f47e366bf36657a1d6d72354a3a",
+  "priceDataHash": "sha256:049f81ea520bb2250678406ba3f6cada95d50792f3e7cd160f127571c261ee54",
   "lastFullValidationAt": "2026-12-31T08:11:19Z",
-  "updatedAt": "2026-12-31T08:11:19Z"
+  "updatedAt": "2027-01-01T08:15:48Z"
 }

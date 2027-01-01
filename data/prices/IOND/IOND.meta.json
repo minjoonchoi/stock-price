@@ -2,14 +2,14 @@
   "ticker": "IOND",
   "source": "yahoo",
   "firstDate": "2026-07-28",
-  "lastDate": "2026-12-30",
-  "records": 109,
+  "lastDate": "2026-12-31",
+  "records": 110,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:8252e47341014407dabd0458235b3cd85bf3ddb6b49da839e25bc0f6e0ea8bad",
+  "priceDataHash": "sha256:b47421c3d914540d1753313e5ccae9b5314281cee1d90d5cdc5c7659f8d6e210",
   "lastFullValidationAt": "2026-12-31T08:16:09Z",
-  "updatedAt": "2026-12-31T08:16:09Z"
+  "updatedAt": "2027-01-01T08:18:14Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "FDXF",
   "source": "yahoo",
   "firstDate": "2026-05-27",
-  "lastDate": "2026-12-30",
-  "records": 151,
+  "lastDate": "2026-12-31",
+  "records": 152,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:f644ee755e573a8374bdf366aaaf057be118d960b9d5077ddf4637c9913f7bf6",
+  "priceDataHash": "sha256:6f2a635d5af2e35bafb92c2728661a5338387b1239ec5ce8b12c7c3f53b014e5",
   "lastFullValidationAt": "2026-12-31T08:02:15Z",
-  "updatedAt": "2026-12-31T08:02:15Z"
+  "updatedAt": "2027-01-01T08:11:12Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "LFTO",
   "source": "yahoo",
   "firstDate": "2026-06-04",
-  "lastDate": "2026-12-30",
-  "records": 145,
+  "lastDate": "2026-12-31",
+  "records": 146,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:d64976d8edcb664d5d166d7de43a06e25cf26110334086db98a6a9b56d453779",
+  "priceDataHash": "sha256:b804fac9f2e8c1dd89592992caed9c98fdf378b86c0a61ddef1a84f4f08cdc48",
   "lastFullValidationAt": "2026-12-31T08:21:25Z",
-  "updatedAt": "2026-12-31T08:21:25Z"
+  "updatedAt": "2027-01-01T08:20:56Z"
 }

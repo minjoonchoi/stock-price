@@ -2,14 +2,14 @@
   "ticker": "EVR",
   "source": "yahoo",
   "firstDate": "2006-08-14",
-  "lastDate": "2026-12-30",
-  "records": 5123,
+  "lastDate": "2026-12-31",
+  "records": 5124,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-27",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:4181468d2b0ba768792c9666a7c765e37148057963c1bbbe588df0847be90e06",
-  "priceDataHash": "sha256:53d0e1e4461c3d0552c3789c8d070a6f052e1de2221cb8be19816a6f78787d9f",
+  "priceDataHash": "sha256:0c7ff62bc6d7d29a7f85fea466248d75f9ba479b5776d522f3085da131102f5c",
   "lastFullValidationAt": "2026-12-31T08:00:07Z",
-  "updatedAt": "2026-12-31T08:00:07Z"
+  "updatedAt": "2027-01-01T08:10:08Z"
 }

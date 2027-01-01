@@ -2,14 +2,14 @@
   "ticker": "GPI",
   "source": "yahoo",
   "firstDate": "1997-10-30",
-  "lastDate": "2026-12-30",
-  "records": 7334,
+  "lastDate": "2026-12-31",
+  "records": 7335,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:03916133b49db1c1e773db6dc4b2a93307144a42a6d0b40fd88bd2f0d649b599",
-  "priceDataHash": "sha256:d488dd171c7b60fef37abd6648277d2747b09f03981dc46f110afe2da030adfe",
+  "priceDataHash": "sha256:f1b5f0fc65e73ad99e1d276ca9116eac8c059e264dcab3397953f0036107e44c",
   "lastFullValidationAt": "2026-12-31T08:08:37Z",
-  "updatedAt": "2026-12-31T08:08:37Z"
+  "updatedAt": "2027-01-01T08:14:26Z"
 }

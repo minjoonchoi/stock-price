@@ -2,14 +2,14 @@
   "ticker": "MO",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-30",
-  "records": 16203,
+  "lastDate": "2026-12-31",
+  "records": 16204,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-28",
   "lastSplitDate": "1997-04-11",
   "corporateActionHash": "sha256:28394cd0b5baf8a90b4636dd7116e12c2a3ca238d9858b2ef009f8aeb92609cc",
-  "priceDataHash": "sha256:16978a8a7d9b473cbb8fac8e1f21e68a320c04bb7c05f07ebf0cd228f7cec4c2",
+  "priceDataHash": "sha256:f25e457b984bfdd0b0235f7937e86c2ae6048d705757ac5bf3da62b8e14cc1c3",
   "lastFullValidationAt": "2026-12-31T08:28:31Z",
-  "updatedAt": "2026-12-31T08:28:31Z"
+  "updatedAt": "2027-01-01T08:24:33Z"
 }

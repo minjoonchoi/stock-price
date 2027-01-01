@@ -2,14 +2,14 @@
   "ticker": "HNGE",
   "source": "yahoo",
   "firstDate": "2025-05-22",
-  "lastDate": "2026-12-30",
-  "records": 404,
+  "lastDate": "2026-12-31",
+  "records": 405,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:cdcf77d46cce8e0b3d68b59168cea66d9a5c6e18c37dea71a2530463fd5b7780",
+  "priceDataHash": "sha256:0b1568dee79f3f9dd98f3a3432f46a73b30a40730116f13d27cbbcce3986a163",
   "lastFullValidationAt": "2026-12-31T08:11:35Z",
-  "updatedAt": "2026-12-31T08:11:35Z"
+  "updatedAt": "2027-01-01T08:15:56Z"
 }

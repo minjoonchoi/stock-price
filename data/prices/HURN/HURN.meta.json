@@ -2,14 +2,14 @@
   "ticker": "HURN",
   "source": "yahoo",
   "firstDate": "2004-10-13",
-  "lastDate": "2026-12-30",
-  "records": 5589,
+  "lastDate": "2026-12-31",
+  "records": 5590,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:260af8a14664a80d9a5bc184aee09e1837da4038157d14273eb0dadfea43ff55",
+  "priceDataHash": "sha256:6f28a29f077380c84d58f379c0628fd15786478845c2ca5788ff7fbc359d43ed",
   "lastFullValidationAt": "2026-12-31T08:13:23Z",
-  "updatedAt": "2026-12-31T08:13:23Z"
+  "updatedAt": "2027-01-01T08:16:50Z"
 }

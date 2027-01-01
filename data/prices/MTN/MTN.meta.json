@@ -2,14 +2,14 @@
   "ticker": "MTN",
   "source": "yahoo",
   "firstDate": "1997-02-04",
-  "lastDate": "2026-12-30",
-  "records": 7488,
+  "lastDate": "2026-12-31",
+  "records": 7489,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-30",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e678f684aa3b4ee7306ecf0dfb68c883cb48750a486903dd95ff6c3fa8d9e6cd",
-  "priceDataHash": "sha256:9e0f1650c2bdab8729a8019f776e5c5f8637546dac2312c23328a02ba5e8a5ba",
+  "priceDataHash": "sha256:1fbd566fe11d26fbb7f579e8332dac49f8eec38e9e73fe81b2caf91e78eda90c",
   "lastFullValidationAt": "2026-12-31T08:30:39Z",
-  "updatedAt": "2026-12-31T08:30:39Z"
+  "updatedAt": "2027-01-01T08:25:38Z"
 }

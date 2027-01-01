@@ -2,14 +2,14 @@
   "ticker": "MTDR",
   "source": "yahoo",
   "firstDate": "2012-02-02",
-  "lastDate": "2026-12-30",
-  "records": 3749,
+  "lastDate": "2026-12-31",
+  "records": 3750,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-10",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:ac8a5f6bd5eae89193aacd4301dd74d3733d8f810e6a6a2010c48d933687ae9b",
-  "priceDataHash": "sha256:01fa72c66322080cbb215ae66f2dc57447ceb66b80840aa605888b51f32cfb67",
+  "priceDataHash": "sha256:228b099f4beb02f9bb1a1fbd932e713be9c9abb3bc8f7f66e90cd9b231077a30",
   "lastFullValidationAt": "2026-12-31T08:30:27Z",
-  "updatedAt": "2026-12-31T08:30:27Z"
+  "updatedAt": "2027-01-01T08:25:32Z"
 }

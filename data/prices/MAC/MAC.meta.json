@@ -2,14 +2,14 @@
   "ticker": "MAC",
   "source": "yahoo",
   "firstDate": "1994-03-10",
-  "lastDate": "2026-12-30",
-  "records": 8201,
+  "lastDate": "2026-12-31",
+  "records": 8202,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-14",
   "lastSplitDate": "2010-02-11",
   "corporateActionHash": "sha256:9e8a87f5aebea5f9ecc42251538fa600b14bb497a9640296c5664025e9af6f53",
-  "priceDataHash": "sha256:5ad89ff9a0d72cd1bf84721aa55d146ac832a83c004e154025f10c6606f5f406",
+  "priceDataHash": "sha256:b8b50f65fc8aeaa8797be7b67f5a3cf709ba39b2a47bb064562e91c8c9422091",
   "lastFullValidationAt": "2026-12-31T08:24:47Z",
-  "updatedAt": "2026-12-31T08:24:47Z"
+  "updatedAt": "2027-01-01T08:22:40Z"
 }

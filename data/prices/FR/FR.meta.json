@@ -2,14 +2,14 @@
   "ticker": "FR",
   "source": "yahoo",
   "firstDate": "1994-06-24",
-  "lastDate": "2026-12-30",
-  "records": 8146,
+  "lastDate": "2026-12-31",
+  "records": 8147,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:8ccdcc476a581d2faca1d0130ba81f53078784fc9af3feff14e9492b3de783b4",
-  "priceDataHash": "sha256:bca6cc6766fc9c607735e7d85f69aa723665cf32fa0ab339ed43b00e01c15a88",
+  "corporateActionHash": "sha256:54ca175cae3ecac6d377ded8c17c1139b7947fd333a7beea9999130177651468",
+  "priceDataHash": "sha256:c91a08a3333f5d80d9b4909181508878c021edb14563cfa3bdad54518eda9876",
   "lastFullValidationAt": "2026-12-31T08:04:25Z",
-  "updatedAt": "2026-12-31T08:04:25Z"
+  "updatedAt": "2027-01-01T08:12:18Z"
 }

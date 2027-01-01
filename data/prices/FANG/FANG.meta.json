@@ -2,14 +2,14 @@
   "ticker": "FANG",
   "source": "yahoo",
   "firstDate": "2012-10-12",
-  "lastDate": "2026-12-30",
-  "records": 3573,
+  "lastDate": "2026-12-31",
+  "records": 3574,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-12",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:2cd16692dccdae05347169480390d413a9c661461914d84e4831d091459c23a8",
-  "priceDataHash": "sha256:b5d120d2c7be3e9b6c623971da30679f9c3a7afecd1f0dbc05d8e1fe639e5924",
+  "priceDataHash": "sha256:e957384ea1aade6b7a5815aa532823872dda761811a629925d2a14e7b9fc8b7a",
   "lastFullValidationAt": "2026-12-31T08:01:23Z",
-  "updatedAt": "2026-12-31T08:01:23Z"
+  "updatedAt": "2027-01-01T08:10:46Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "FRVO",
   "source": "yahoo",
   "firstDate": "2026-05-13",
-  "lastDate": "2026-12-30",
-  "records": 160,
+  "lastDate": "2026-12-31",
+  "records": 161,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:93ddc8b0f0a6836226a89b7ba849d655f45b11ab8b6917ad97b2e8c1b35b9c14",
+  "priceDataHash": "sha256:30da5d7d0bb34f0e385fc9078fd275d31eef955e4d5fa665b3aae913b1678182",
   "lastFullValidationAt": "2026-12-31T08:04:53Z",
-  "updatedAt": "2026-12-31T08:04:53Z"
+  "updatedAt": "2027-01-01T08:12:32Z"
 }

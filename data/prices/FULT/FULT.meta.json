@@ -2,14 +2,14 @@
   "ticker": "FULT",
   "source": "yahoo",
   "firstDate": "1985-09-03",
-  "lastDate": "2026-12-30",
-  "records": 10068,
+  "lastDate": "2026-12-31",
+  "records": 10069,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-10-01",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "2006-05-17",
-  "corporateActionHash": "sha256:6748abc7153aff973457794a4e65d0be5aea331a5aec64190f4c0c5c43e4abeb",
-  "priceDataHash": "sha256:6eaaaefeef276dab4d880b342acd87c1d19cf00ac83111dfbf5a67fc8abb2466",
+  "corporateActionHash": "sha256:7c551f575d595ff48178274b1eb0f81e698e03b4d6b50758817069ed76dfe413",
+  "priceDataHash": "sha256:d4051c626f046ce0de2eb9d7b158bc9d61071e0b0f76ac4d73d6e70070d3d3e6",
   "lastFullValidationAt": "2026-12-31T08:05:39Z",
-  "updatedAt": "2026-12-31T08:05:39Z"
+  "updatedAt": "2027-01-01T08:12:56Z"
 }

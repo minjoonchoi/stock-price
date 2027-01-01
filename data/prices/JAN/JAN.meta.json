@@ -2,14 +2,14 @@
   "ticker": "JAN",
   "source": "yahoo",
   "firstDate": "2026-03-20",
-  "lastDate": "2026-12-30",
-  "records": 197,
+  "lastDate": "2026-12-31",
+  "records": 198,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-18",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:7d6df1f2558ddfd15aa15ffcd1072916d68d60479535ade6f028f39f1fa1d1e2",
-  "priceDataHash": "sha256:9eefd56698ecaa2b41c49f14a177f206c68626df254dc8c88dc85c6d65b7bda2",
+  "priceDataHash": "sha256:62c14e9005572d23971a1c2999f0e99c51438facbdfc9c2d4f5f0a2442c331b8",
   "lastFullValidationAt": "2026-12-26T15:57:40Z",
-  "updatedAt": "2026-12-31T08:17:35Z"
+  "updatedAt": "2027-01-01T08:18:58Z"
 }

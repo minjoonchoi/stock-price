@@ -2,14 +2,14 @@
   "ticker": "FROG",
   "source": "yahoo",
   "firstDate": "2020-09-16",
-  "lastDate": "2026-12-30",
-  "records": 1580,
+  "lastDate": "2026-12-31",
+  "records": 1581,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:79c2a65679e5707cfe6bdf16f0b4f4e150e5dd39922f4892a8f791088cff42d9",
+  "priceDataHash": "sha256:1af0253cba8f16c159a8ea923fd5f13920a5d2c99684e7abbd4ede5ff884abf4",
   "lastFullValidationAt": "2026-12-31T08:04:37Z",
-  "updatedAt": "2026-12-31T08:04:37Z"
+  "updatedAt": "2027-01-01T08:12:24Z"
 }

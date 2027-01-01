@@ -2,14 +2,14 @@
   "ticker": "INTU",
   "source": "yahoo",
   "firstDate": "1993-03-12",
-  "lastDate": "2026-12-30",
-  "records": 8509,
+  "lastDate": "2026-12-31",
+  "records": 8510,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-08",
   "lastSplitDate": "2006-07-07",
   "corporateActionHash": "sha256:942402caf074d8be61019d110c87d88aba36dcaeef7126eb574eb7c762571291",
-  "priceDataHash": "sha256:6aafad1d5f0b6acb49027783595c33d143b541f68de17dedb5d404e8656c5a06",
+  "priceDataHash": "sha256:c6864a59a61410f96862d837071bccde72b7d3f4eee5d7638437e5a163798530",
   "lastFullValidationAt": "2026-12-31T08:15:57Z",
-  "updatedAt": "2026-12-31T08:15:57Z"
+  "updatedAt": "2027-01-01T08:18:08Z"
 }

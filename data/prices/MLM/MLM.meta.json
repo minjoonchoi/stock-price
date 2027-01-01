@@ -2,14 +2,14 @@
   "ticker": "MLM",
   "source": "yahoo",
   "firstDate": "1994-02-17",
-  "lastDate": "2026-12-30",
-  "records": 8209,
+  "lastDate": "2026-12-31",
+  "records": 8210,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:110d836be671f11c171c2475c9cf62780f86d9a431359f70e88339a6460c2597",
-  "priceDataHash": "sha256:9720384732bfef59aacf630d3818e75c2b52a7c2c99fe0250dc346e29d65c477",
+  "priceDataHash": "sha256:229fffc5ccc13536a8b45d479273d9a7cb8325624cc978b332a01648ea417d23",
   "lastFullValidationAt": "2026-12-31T08:27:59Z",
-  "updatedAt": "2026-12-31T08:27:59Z"
+  "updatedAt": "2027-01-01T08:24:16Z"
 }

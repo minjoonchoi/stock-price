@@ -2,14 +2,14 @@
   "ticker": "MSGR",
   "source": "yahoo",
   "firstDate": "2026-10-21",
-  "lastDate": "2026-12-30",
-  "records": 49,
+  "lastDate": "2026-12-31",
+  "records": 50,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:5cfd7c3f4e80fd49d464b005f9d657a4aa5a9c1660aac1c5256fc5054b790e80",
+  "priceDataHash": "sha256:1b53f2d6702d3ce3ac75b5a5e4664e18d29bd694eb4f420f64038ec1a151e3c4",
   "lastFullValidationAt": "2026-12-26T16:04:08Z",
-  "updatedAt": "2026-12-31T08:30:03Z"
+  "updatedAt": "2027-01-01T08:25:20Z"
 }

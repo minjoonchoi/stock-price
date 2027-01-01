@@ -2,14 +2,14 @@
   "ticker": "IOVA",
   "source": "yahoo",
   "firstDate": "2010-10-15",
-  "lastDate": "2026-12-30",
-  "records": 4076,
+  "lastDate": "2026-12-31",
+  "records": 4077,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2013-09-26",
   "lastSplitDate": "2013-09-26",
   "corporateActionHash": "sha256:3f6d0da9678f052129dec919a1ee1380357e460887d64731ac17c8a5233fe12c",
-  "priceDataHash": "sha256:cf0a7723e3a551e525149775ed1193ab8fb6c607b2d7e3789a5ac5838fa56728",
+  "priceDataHash": "sha256:515ed001dbcd2b14ea92c5de87d1d8bd3be38d577f42383bf25356c1553a98d1",
   "lastFullValidationAt": "2026-12-31T08:16:29Z",
-  "updatedAt": "2026-12-31T08:16:29Z"
+  "updatedAt": "2027-01-01T08:18:24Z"
 }

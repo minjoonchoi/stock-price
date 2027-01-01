@@ -2,14 +2,14 @@
   "ticker": "LGN",
   "source": "yahoo",
   "firstDate": "2025-09-12",
-  "lastDate": "2026-12-30",
-  "records": 327,
+  "lastDate": "2026-12-31",
+  "records": 328,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:9a7674b6b193d266874639ca7f38ecee79d6dc875aecf9cc95b1556b0c14bcc0",
+  "priceDataHash": "sha256:fac4c5ed22b8383284c6a2685262605332341516958a0874f74c5ed02493173b",
   "lastFullValidationAt": "2026-12-31T08:21:33Z",
-  "updatedAt": "2026-12-31T08:21:33Z"
+  "updatedAt": "2027-01-01T08:21:00Z"
 }

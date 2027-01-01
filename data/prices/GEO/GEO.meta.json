@@ -2,14 +2,14 @@
   "ticker": "GEO",
   "source": "yahoo",
   "firstDate": "1994-07-27",
-  "lastDate": "2026-12-30",
-  "records": 8141,
+  "lastDate": "2026-12-31",
+  "records": 8142,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2021-01-22",
   "lastSplitDate": "2017-04-25",
   "corporateActionHash": "sha256:bd5e0028724b9b2c2a0d7dbbc926670937ba1f3fc774b7e4ad126936a8ce4311",
-  "priceDataHash": "sha256:2f482a9e9c0b2db625730faf431a560962cf34c923843d156ee5aa318b49152f",
+  "priceDataHash": "sha256:e76decbee87c05e4b2d35f05f625df106361b9b8301477798522c12e5d8d866c",
   "lastFullValidationAt": "2026-12-31T08:06:47Z",
-  "updatedAt": "2026-12-31T08:06:47Z"
+  "updatedAt": "2027-01-01T08:13:30Z"
 }

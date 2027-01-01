@@ -2,14 +2,14 @@
   "ticker": "HUBG",
   "source": "yahoo",
   "firstDate": "1996-03-13",
-  "lastDate": "2026-12-30",
-  "records": 7750,
+  "lastDate": "2026-12-31",
+  "records": 7751,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "2024-01-29",
   "corporateActionHash": "sha256:d179b76a76ab54a0c16b40ddb718c7849290b4815c340be733df97804bea18ce",
-  "priceDataHash": "sha256:74ef2a635964cbae1ad6ffb0cbcfe247d0e4a0d0078e36118891ea4c5b328280",
+  "priceDataHash": "sha256:b7517f26c42ce0c8a24c231d61c54c83feda339469a6406a1c41a7f4e676ba31",
   "lastFullValidationAt": "2026-12-31T08:13:07Z",
-  "updatedAt": "2026-12-31T08:13:07Z"
+  "updatedAt": "2027-01-01T08:16:42Z"
 }

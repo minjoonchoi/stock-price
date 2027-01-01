@@ -2,14 +2,14 @@
   "ticker": "MOS",
   "source": "yahoo",
   "firstDate": "1988-01-26",
-  "lastDate": "2026-12-30",
-  "records": 9724,
+  "lastDate": "2026-12-31",
+  "records": 9725,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "1995-12-01",
   "corporateActionHash": "sha256:b33b087c660ab3b671f66716a80051b00057510c37ce66d6d5a8a7b57642ab70",
-  "priceDataHash": "sha256:a7d6d163451a9b78aff054a7e4d56f7e37ad85083b95caee3365f7e94334d657",
+  "priceDataHash": "sha256:fd88992b0e59789ccc803d3ea35a0a94fed100b27ac81d085c43c8e720a51788",
   "lastFullValidationAt": "2026-12-31T08:28:47Z",
-  "updatedAt": "2026-12-31T08:28:47Z"
+  "updatedAt": "2027-01-01T08:24:40Z"
 }

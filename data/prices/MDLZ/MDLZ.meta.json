@@ -2,14 +2,14 @@
   "ticker": "MDLZ",
   "source": "yahoo",
   "firstDate": "2001-06-13",
-  "lastDate": "2026-12-30",
-  "records": 6423,
+  "lastDate": "2026-12-31",
+  "records": 6424,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:e287e281c047143fce5bee618fbdc195655f08db6697ad65d497d7fd2e723f4e",
-  "priceDataHash": "sha256:2c7bf4c8450a377ecdce08aa92131773a7c08398a43f901a7e3d91c8a5a7a0be",
+  "corporateActionHash": "sha256:1252acbcf4eedfe872d41ee4097eaa718a74d9641b831c806810c15c76dda731",
+  "priceDataHash": "sha256:d1641876149015b97cc521a85d8c5f2d13ff697fea6b3097e4ba92882aae0854",
   "lastFullValidationAt": "2026-12-31T08:26:31Z",
-  "updatedAt": "2026-12-31T08:26:31Z"
+  "updatedAt": "2027-01-01T08:23:34Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "FFIV",
   "source": "yahoo",
   "firstDate": "1999-06-04",
-  "lastDate": "2026-12-30",
-  "records": 6936,
+  "lastDate": "2026-12-31",
+  "records": 6937,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2007-08-21",
   "lastSplitDate": "2007-08-21",
   "corporateActionHash": "sha256:8cc4c7ad4f2ac9d3f627dfc0d5e10ab715491538f7ed50ae7872ca2c0126a350",
-  "priceDataHash": "sha256:0f1d25da795b03cf08a10351840533400330731871941a8533998fd4d37e0866",
+  "priceDataHash": "sha256:01d1f6fbd38ccf90b8bbf3aa32abf0b847ae4445ee0299bbcd81f3a09eea89b7",
   "lastFullValidationAt": "2026-12-31T08:02:37Z",
-  "updatedAt": "2026-12-31T08:02:37Z"
+  "updatedAt": "2027-01-01T08:11:24Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "FCFS",
   "source": "yahoo",
   "firstDate": "1991-06-10",
-  "lastDate": "2026-12-30",
-  "records": 8950,
+  "lastDate": "2026-12-31",
+  "records": 8951,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "2006-02-22",
   "corporateActionHash": "sha256:d8e6139f3a0051a45ed01f87f0a0302125d67ac2708576c9c90262a5c974a019",
-  "priceDataHash": "sha256:c8612dc8a255a2cf144e900797a8e40b021168175e66954579372b9bf0feb522",
+  "priceDataHash": "sha256:21240c54fae5e703eb9dc6677b15bcc21804c483c2f9046ed410c5668d220bf7",
   "lastFullValidationAt": "2026-12-31T08:01:51Z",
-  "updatedAt": "2026-12-31T08:01:51Z"
+  "updatedAt": "2027-01-01T08:11:00Z"
 }

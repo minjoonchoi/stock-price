@@ -2,14 +2,14 @@
   "ticker": "FCF",
   "source": "yahoo",
   "firstDate": "1992-06-10",
-  "lastDate": "2026-12-30",
-  "records": 8581,
+  "lastDate": "2026-12-31",
+  "records": 8582,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-06",
   "lastSplitDate": "1999-11-19",
   "corporateActionHash": "sha256:09e990ae29c1da97d0589296817e4d329668a189eabca723c6d316ddcd6b9004",
-  "priceDataHash": "sha256:20642caacfcf2170aa9801d49cc9ba784ff19d00027f76492e513e85342d5714",
+  "priceDataHash": "sha256:1f423de0bb686a8820eaa0984090f1c45e2c5c58d50d023fe99531ce588ddd10",
   "lastFullValidationAt": "2026-12-31T08:01:47Z",
-  "updatedAt": "2026-12-31T08:01:47Z"
+  "updatedAt": "2027-01-01T08:10:58Z"
 }

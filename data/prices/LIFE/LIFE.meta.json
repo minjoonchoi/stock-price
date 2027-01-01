@@ -2,14 +2,14 @@
   "ticker": "LIFE",
   "source": "yahoo",
   "firstDate": "2026-01-29",
-  "lastDate": "2026-12-30",
-  "records": 232,
+  "lastDate": "2026-12-31",
+  "records": 233,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:82db90aa2e430da464acc63122c833f349095f39c33a89d150d15299bd455f44",
+  "priceDataHash": "sha256:319a848b9e9cf81ec3e475bdc488588b615fbf0e5ec45bed8fe692303de9291b",
   "lastFullValidationAt": "2026-12-31T08:21:53Z",
-  "updatedAt": "2026-12-31T08:21:53Z"
+  "updatedAt": "2027-01-01T08:21:10Z"
 }

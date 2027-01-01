@@ -2,14 +2,14 @@
   "ticker": "HLT",
   "source": "yahoo",
   "firstDate": "2013-12-12",
-  "lastDate": "2026-12-30",
-  "records": 3281,
+  "lastDate": "2026-12-31",
+  "records": 3282,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2017-01-04",
   "corporateActionHash": "sha256:3dabfe6137bb8e9e61133d5907ba8f5d92249c752bed7a6d3ceefc6e8b72d704",
-  "priceDataHash": "sha256:0694b1652c6ed3da223f763dcf5ccf80adc96863a3c0c368cd91aea854d9fe6d",
+  "priceDataHash": "sha256:39254594c7fc0888722ff853c88c375db16790a92e3afde8e4fb7594a4376ab8",
   "lastFullValidationAt": "2026-12-31T08:11:27Z",
-  "updatedAt": "2026-12-31T08:11:27Z"
+  "updatedAt": "2027-01-01T08:15:52Z"
 }

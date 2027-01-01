@@ -2,14 +2,14 @@
   "ticker": "IRT",
   "source": "yahoo",
   "firstDate": "2013-08-13",
-  "lastDate": "2026-12-30",
-  "records": 3350,
+  "lastDate": "2026-12-31",
+  "records": 3351,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-28",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:dd970ed3110468405838811fbcc910f5e9a96f7375087f79086d7a2ddd28e1d3",
-  "priceDataHash": "sha256:57300c4004c2371daecbef925641fbe43aa7b0c0aff50ce7b0c2199673367ee7",
+  "priceDataHash": "sha256:def8144c1f804d44b61ddb381396b10b7367d64266819217efb0d101457dcf35",
   "lastFullValidationAt": "2026-12-31T08:17:01Z",
-  "updatedAt": "2026-12-31T08:17:01Z"
+  "updatedAt": "2027-01-01T08:18:40Z"
 }

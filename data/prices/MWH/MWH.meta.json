@@ -2,14 +2,14 @@
   "ticker": "MWH",
   "source": "yahoo",
   "firstDate": "2026-02-12",
-  "lastDate": "2026-12-30",
-  "records": 222,
+  "lastDate": "2026-12-31",
+  "records": 223,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-18",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:5f84131ede0ab457ec8a88e2f1cca7b048a09cfe670aa17665ed07b9ca7786d9",
-  "priceDataHash": "sha256:70f23fe9f3cc2c01565757e03eee338bebf76e5154416e85c1e4d4fc20909951",
+  "priceDataHash": "sha256:3554bf9cecc275b308a0641219c7c58b39cafed36f157fcaf5b6d89790f060c2",
   "lastFullValidationAt": "2026-12-31T08:31:15Z",
-  "updatedAt": "2026-12-31T08:31:15Z"
+  "updatedAt": "2027-01-01T08:25:56Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "ENSG",
   "source": "yahoo",
   "firstDate": "2007-11-09",
-  "lastDate": "2026-12-30",
-  "records": 4814,
+  "lastDate": "2026-12-31",
+  "records": 4815,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "2019-10-01",
-  "corporateActionHash": "sha256:39b7e319b3ffdc3bb3f0ce3a5d61b89b851976a54620c5a4eeff019d91f22584",
-  "priceDataHash": "sha256:3c4560580086bb9e12e055b350886ba8c9cf7037bb33405184f910ca1a617484",
+  "corporateActionHash": "sha256:6a8e0d4ed51ac924b0c91c1ce7f2225aececc6e4eab31b0e4cb7e8b23359175d",
+  "priceDataHash": "sha256:eca004ad7c1725b25de4a0926a8fecf73c3b3954b77bd6ad86a138d532e27b23",
   "lastFullValidationAt": "2026-12-26T15:47:42Z",
-  "updatedAt": "2026-12-31T07:58:35Z"
+  "updatedAt": "2027-01-01T08:09:10Z"
 }

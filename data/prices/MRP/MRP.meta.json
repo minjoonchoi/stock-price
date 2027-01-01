@@ -2,14 +2,14 @@
   "ticker": "MRP",
   "source": "yahoo",
   "firstDate": "2025-02-05",
-  "lastDate": "2026-12-30",
-  "records": 478,
+  "lastDate": "2026-12-31",
+  "records": 479,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-05",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:14201707652b9d11770c17c2aaf0db5c7b146eecd7bd200e58e6e6302b2aef1a",
-  "priceDataHash": "sha256:8e7d6793e18600842d9825a5d23804052185db2709b32d70ed843ea67e804ba2",
+  "priceDataHash": "sha256:402bc4851079488f82c358ed7e32853f4f3347437deb144ba7bb8e3d7106a745",
   "lastFullValidationAt": "2026-12-31T08:29:25Z",
-  "updatedAt": "2026-12-31T08:29:25Z"
+  "updatedAt": "2027-01-01T08:25:00Z"
 }

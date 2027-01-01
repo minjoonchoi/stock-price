@@ -2,14 +2,14 @@
   "ticker": "MSI",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-30",
-  "records": 16253,
+  "lastDate": "2026-12-31",
+  "records": 16254,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "2011-01-04",
   "corporateActionHash": "sha256:9880a654d5ed8ae88835ac1d063c4a410bcbb1d8d85585e5d99645ffb2a0e247",
-  "priceDataHash": "sha256:367c6e903419b8af3503eb11b3621e425d8e2f88ba4046c91ce6ca7d4d9a58cf",
+  "priceDataHash": "sha256:9e933e08ff3af78752372b047118649e4b2eddd0a53038f5029b5034e0471309",
   "lastFullValidationAt": "2026-12-31T08:30:07Z",
-  "updatedAt": "2026-12-31T08:30:07Z"
+  "updatedAt": "2027-01-01T08:25:23Z"
 }

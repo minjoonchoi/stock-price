@@ -2,14 +2,14 @@
   "ticker": "ERIE",
   "source": "yahoo",
   "firstDate": "1995-10-02",
-  "lastDate": "2026-12-30",
-  "records": 7815,
+  "lastDate": "2026-12-31",
+  "records": 7816,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-05",
   "lastSplitDate": "1996-05-13",
   "corporateActionHash": "sha256:af3674fef5a6b8dbd66270ca6e921a5ec182da46f2df2f40861a65e4f333fc83",
-  "priceDataHash": "sha256:9103c3022e6505da128025c8599170269f6a69561fb9190202a7d1fa0a6f437d",
+  "priceDataHash": "sha256:6ecd4dd9a899295017260bb5215e5e3b4f11e0ae7718fde051fdad27006e8c48",
   "lastFullValidationAt": "2026-12-31T07:59:21Z",
-  "updatedAt": "2026-12-31T07:59:21Z"
+  "updatedAt": "2027-01-01T08:09:42Z"
 }

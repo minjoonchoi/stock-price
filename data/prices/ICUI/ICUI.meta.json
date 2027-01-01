@@ -2,14 +2,14 @@
   "ticker": "ICUI",
   "source": "yahoo",
   "firstDate": "1992-03-31",
-  "lastDate": "2026-12-30",
-  "records": 8749,
+  "lastDate": "2026-12-31",
+  "records": 8750,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2002-03-18",
   "lastSplitDate": "2002-03-18",
   "corporateActionHash": "sha256:83524eae79c3e52ba33fb227b38d69caa6253084a315043298053c859f5f20ba",
-  "priceDataHash": "sha256:3801ce6a502aa6263ca5072b09b7a29b0e9a3adb583d469ee2ca7248de0ec864",
+  "priceDataHash": "sha256:632a99510626cb5e2eab6ea0ed41358f1f87433c0df1960068c181dd6f5de3b4",
   "lastFullValidationAt": "2026-12-31T08:14:23Z",
-  "updatedAt": "2026-12-31T08:14:23Z"
+  "updatedAt": "2027-01-01T08:17:20Z"
 }

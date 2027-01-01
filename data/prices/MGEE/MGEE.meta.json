@@ -2,14 +2,14 @@
   "ticker": "MGEE",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-30",
-  "records": 11554,
+  "lastDate": "2026-12-31",
+  "records": 11555,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2014-02-10",
   "corporateActionHash": "sha256:bfe48b2313e9eb0c2aa922af69c9f5b97eb6ea0d26e164e0385b6138a2b23dfa",
-  "priceDataHash": "sha256:b1e40814312b3cffbb8127d59901d8ea646048b23b25770cf10705f0142def6f",
+  "priceDataHash": "sha256:876f93c4b12c713097ed5d54cdc229741fba3d53ad9d19ad41bc5ec846929001",
   "lastFullValidationAt": "2026-12-31T08:26:59Z",
-  "updatedAt": "2026-12-31T08:26:59Z"
+  "updatedAt": "2027-01-01T08:23:49Z"
 }

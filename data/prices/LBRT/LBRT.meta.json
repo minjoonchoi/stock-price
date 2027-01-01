@@ -2,14 +2,14 @@
   "ticker": "LBRT",
   "source": "yahoo",
   "firstDate": "2018-01-11",
-  "lastDate": "2026-12-30",
-  "records": 2254,
+  "lastDate": "2026-12-31",
+  "records": 2255,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:1f02d5a97c8212393dfb9539444dd5a3481e918eb645c035ff32428eefb63610",
-  "priceDataHash": "sha256:4bd697d99e3d7e744e0dbd33847f4d9ca540a51f7569fbae3b52d543a45e4bcd",
+  "priceDataHash": "sha256:a55cf1795af12f790d50f8edbf7d2b3a7395902311088bb664aa3898c01136c9",
   "lastFullValidationAt": "2026-12-31T08:20:49Z",
-  "updatedAt": "2026-12-31T08:20:49Z"
+  "updatedAt": "2027-01-01T08:20:38Z"
 }

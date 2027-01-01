@@ -2,14 +2,14 @@
   "ticker": "MTG",
   "source": "yahoo",
   "firstDate": "1991-08-07",
-  "lastDate": "2026-12-30",
-  "records": 8900,
+  "lastDate": "2026-12-31",
+  "records": 8901,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-12",
   "lastSplitDate": "1997-06-03",
   "corporateActionHash": "sha256:c1187d9cac6531670e9f634cc85e62068567f6779102c61ae96bcdb6c217a69a",
-  "priceDataHash": "sha256:01463b6dd4e06edfaa320cce91bf906ce9700def23dca4a29df4a0c9dd2bf14c",
+  "priceDataHash": "sha256:b3a8d5e267e3edbd50a04357dd1d480bdda9a1967341a9793534a33a42ef14aa",
   "lastFullValidationAt": "2026-12-31T08:30:31Z",
-  "updatedAt": "2026-12-31T08:30:31Z"
+  "updatedAt": "2027-01-01T08:25:34Z"
 }

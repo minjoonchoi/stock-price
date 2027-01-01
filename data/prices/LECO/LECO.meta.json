@@ -2,14 +2,14 @@
   "ticker": "LECO",
   "source": "yahoo",
   "firstDate": "1994-04-07",
-  "lastDate": "2026-12-30",
-  "records": 8141,
+  "lastDate": "2026-12-31",
+  "records": 8142,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "2011-06-01",
-  "corporateActionHash": "sha256:bf42840b4d093cf656a242e03a525cbdca32eb0139e223fe19a26fe34c80ced4",
-  "priceDataHash": "sha256:ff423971ad617118ce4cd89e9b2c407e272b59c12ffde5cb17f51af0905c9b92",
+  "corporateActionHash": "sha256:392300e6ae58086b1032d71db9055d5337b03bdb0b7b04b8deca0856f5630e3c",
+  "priceDataHash": "sha256:9a8ccecd615cae524af97032d26325127d74550263e9682703aee404000b88cb",
   "lastFullValidationAt": "2026-12-31T08:21:05Z",
-  "updatedAt": "2026-12-31T08:21:05Z"
+  "updatedAt": "2027-01-01T08:20:46Z"
 }

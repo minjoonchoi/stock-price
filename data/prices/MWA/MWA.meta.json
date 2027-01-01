@@ -2,14 +2,14 @@
   "ticker": "MWA",
   "source": "yahoo",
   "firstDate": "2006-05-26",
-  "lastDate": "2026-12-30",
-  "records": 5179,
+  "lastDate": "2026-12-31",
+  "records": 5180,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-09",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:a09543983c4a1d897fead32b3ea29cd07579e75256c31818d1e9d53d03b6e134",
-  "priceDataHash": "sha256:42f9fc3d6051ebe4a78c3000179b33a47bd51b2e10c4456200b63c00bf54a056",
+  "priceDataHash": "sha256:08a2a1806d662b77e61e193d5b47bdb3dfa7897f2e7305ac7b005e70d3e52b2e",
   "lastFullValidationAt": "2026-12-31T08:31:11Z",
-  "updatedAt": "2026-12-31T08:31:11Z"
+  "updatedAt": "2027-01-01T08:25:54Z"
 }

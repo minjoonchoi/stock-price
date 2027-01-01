@@ -2,14 +2,14 @@
   "ticker": "LH",
   "source": "yahoo",
   "firstDate": "1990-03-29",
-  "lastDate": "2026-12-30",
-  "records": 9256,
+  "lastDate": "2026-12-31",
+  "records": 9257,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-24",
   "lastSplitDate": "2023-07-03",
   "corporateActionHash": "sha256:c12c734ffa8067b37ab1486faaf87dcd7f69830159144c30a064ff288c3c097a",
-  "priceDataHash": "sha256:28bbaebf8c947e868d01ec86e0a08d818472dc6ba788f9f42c29812acdb31f3e",
+  "priceDataHash": "sha256:8e39e434b0ef5e37c7a7572ac6345c5922d4a86aee1f60320f5b03b5e1337ac9",
   "lastFullValidationAt": "2026-12-31T08:21:41Z",
-  "updatedAt": "2026-12-31T08:21:41Z"
+  "updatedAt": "2027-01-01T08:21:04Z"
 }

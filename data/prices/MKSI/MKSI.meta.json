@@ -2,14 +2,14 @@
   "ticker": "MKSI",
   "source": "yahoo",
   "firstDate": "1999-03-30",
-  "lastDate": "2026-12-30",
-  "records": 6976,
+  "lastDate": "2026-12-31",
+  "records": 6977,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-25",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:f34971cb1f448a27018b601d86adb9cb30032d4b2fc55466bbff19c05195ab68",
-  "priceDataHash": "sha256:c8b17d24ee394c671db7968b93792c408d8e3b39a0c2d0a56c572d94628df49c",
+  "priceDataHash": "sha256:a0d96f15a62939a582844d2601d89bcb76451380be7be0a849abd2879b8184cd",
   "lastFullValidationAt": "2026-12-31T08:27:47Z",
-  "updatedAt": "2026-12-31T08:27:47Z"
+  "updatedAt": "2027-01-01T08:24:12Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "MMM",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-30",
-  "records": 16277,
+  "lastDate": "2026-12-31",
+  "records": 16278,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "2024-04-01",
   "corporateActionHash": "sha256:babd8c24e2e1d3a2760bda4e7df3f1eb6ebe711c68560c1ebab2fb90361221fb",
-  "priceDataHash": "sha256:735166592402982495dbdf290eff0696344767b4f155f9344e41811669928793",
+  "priceDataHash": "sha256:cb184abf2a20a94da424275ea477da642ea65f8fbe6ec705dc971540896c5118",
   "lastFullValidationAt": "2026-12-31T08:28:11Z",
-  "updatedAt": "2026-12-31T08:28:11Z"
+  "updatedAt": "2027-01-01T08:24:23Z"
 }

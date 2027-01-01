@@ -2,14 +2,14 @@
   "ticker": "MSCI",
   "source": "yahoo",
   "firstDate": "2007-11-15",
-  "lastDate": "2026-12-30",
-  "records": 4808,
+  "lastDate": "2026-12-31",
+  "records": 4809,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:f1c84138680c6cc1ff802f716784e4237037a9a2ea6c008dec6b0dd4a3465ed8",
-  "priceDataHash": "sha256:94bd21e4bfa65a49d3cd63b4c604131c0e12671717bb1f4696e0cca116209839",
+  "priceDataHash": "sha256:fe26cbe27d02e1331dc3642fd64ea05021037adfc1ccfcd83bbe719da297f099",
   "lastFullValidationAt": "2026-12-31T08:29:49Z",
-  "updatedAt": "2026-12-31T08:29:49Z"
+  "updatedAt": "2027-01-01T08:25:12Z"
 }

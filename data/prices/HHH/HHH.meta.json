@@ -2,14 +2,14 @@
   "ticker": "HHH",
   "source": "yahoo",
   "firstDate": "2010-11-05",
-  "lastDate": "2026-12-30",
-  "records": 4061,
+  "lastDate": "2026-12-31",
+  "records": 4062,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2024-08-01",
   "lastSplitDate": "2024-08-01",
   "corporateActionHash": "sha256:9a633263d7beceb5cc931637a7bcc77f987758134976d75d48f548c746f75df7",
-  "priceDataHash": "sha256:f3a6793356676e22471b75508f90a4e4c13a485edb1f54fbc71955729416850b",
+  "priceDataHash": "sha256:410427caf90f739bf18182f7f19ca3ce2f96ceadbb103c6e70220e6a890834ee",
   "lastFullValidationAt": "2026-12-31T08:10:51Z",
-  "updatedAt": "2026-12-31T08:10:51Z"
+  "updatedAt": "2027-01-01T08:15:35Z"
 }

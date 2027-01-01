@@ -2,14 +2,14 @@
   "ticker": "HEI",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-30",
-  "records": 11738,
+  "lastDate": "2026-12-31",
+  "records": 11739,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-07-01",
   "lastSplitDate": "2018-06-28",
   "corporateActionHash": "sha256:0546906290c041f3d61975beb9c72898c91945547bfeb43324d1184e24d7b676",
-  "priceDataHash": "sha256:7f994605c5dd0be880017d9a2545e0436dc883eb47019ba5bfba38258ef6bdf8",
+  "priceDataHash": "sha256:4a0cc0349f9df598033cca1bf68c838d911d10e21fe81a6ccd76618ce9ad90fe",
   "lastFullValidationAt": "2026-12-31T08:10:39Z",
-  "updatedAt": "2026-12-31T08:10:39Z"
+  "updatedAt": "2027-01-01T08:15:29Z"
 }

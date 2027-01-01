@@ -2,14 +2,14 @@
   "ticker": "HD",
   "source": "yahoo",
   "firstDate": "1981-09-22",
-  "lastDate": "2026-12-30",
-  "records": 11219,
+  "lastDate": "2026-12-31",
+  "records": 11220,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-03",
   "lastSplitDate": "1999-12-31",
   "corporateActionHash": "sha256:d41077de1e00a94bc8d6326c4c428a21d46feeab0aaf4fd92313f430ff619c2e",
-  "priceDataHash": "sha256:718c810261322953afcdf29a156da094a8d170ccdc9806476537df1227ce2114",
+  "priceDataHash": "sha256:a92d00239e011f6de1232aae5003add180d21f427f0a812fac617474a001afd7",
   "lastFullValidationAt": "2026-12-31T08:10:35Z",
-  "updatedAt": "2026-12-31T08:10:35Z"
+  "updatedAt": "2027-01-01T08:15:27Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "IEX",
   "source": "yahoo",
   "firstDate": "1989-06-02",
-  "lastDate": "2026-12-30",
-  "records": 9320,
+  "lastDate": "2026-12-31",
+  "records": 9321,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-02",
   "lastSplitDate": "2007-05-22",
   "corporateActionHash": "sha256:8500c562b6534f8baedbf582ffa3dda4b146cb2cf1156bd7969df310599d8449",
-  "priceDataHash": "sha256:5960d981533b6bdbed02f66855987a4c08761ae7266ef6c063613d29d461fcc7",
+  "priceDataHash": "sha256:57eda17bcb4f68ba97f5f27265c05d2fec19018b47b18b45c1c0b7ecaeb91147",
   "lastFullValidationAt": "2026-12-31T08:14:55Z",
-  "updatedAt": "2026-12-31T08:14:55Z"
+  "updatedAt": "2027-01-01T08:17:36Z"
 }

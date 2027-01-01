@@ -2,14 +2,14 @@
   "ticker": "FIVE",
   "source": "yahoo",
   "firstDate": "2012-07-19",
-  "lastDate": "2026-12-30",
-  "records": 3633,
+  "lastDate": "2026-12-31",
+  "records": 3634,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:5181ac5ee29fd33cc946e66e583a9befca07918c6a218f75a126ee22d3b622be",
+  "priceDataHash": "sha256:92656dc45cc5ed08ccc1e372514469c6545d735f0159f2f32fd661b53f36f14a",
   "lastFullValidationAt": "2026-12-31T08:03:13Z",
-  "updatedAt": "2026-12-31T08:03:13Z"
+  "updatedAt": "2027-01-01T08:11:42Z"
 }

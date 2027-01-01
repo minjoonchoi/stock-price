@@ -2,14 +2,14 @@
   "ticker": "EXPD",
   "source": "yahoo",
   "firstDate": "1984-09-26",
-  "lastDate": "2026-12-30",
-  "records": 10601,
+  "lastDate": "2026-12-31",
+  "records": 10602,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2006-06-26",
   "corporateActionHash": "sha256:c96c44c09d569de6fc8bea7529189af8fa27d66b629cba053526d2b076166649",
-  "priceDataHash": "sha256:a2ee9c658dec60bbfe316984e00757211e864ed8a6f50e477fddc76241ae59ac",
+  "priceDataHash": "sha256:8ecc602ecbe7113127dd8afcab48c4efadbbc05cfe3297ad99960389c2ac6bc5",
   "lastFullValidationAt": "2026-12-31T08:00:47Z",
-  "updatedAt": "2026-12-31T08:00:47Z"
+  "updatedAt": "2027-01-01T08:10:28Z"
 }

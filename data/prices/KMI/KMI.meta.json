@@ -2,14 +2,14 @@
   "ticker": "KMI",
   "source": "yahoo",
   "firstDate": "2011-02-11",
-  "lastDate": "2026-12-30",
-  "records": 3989,
+  "lastDate": "2026-12-31",
+  "records": 3990,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-02",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:3d6d1266e80c02690040811b40d06db541b21024bbc2a727a72c106241265268",
-  "priceDataHash": "sha256:fe14f295ba48901ca6396397ec87854f958da5320fed6708a1ac9ef7ac769c96",
+  "priceDataHash": "sha256:42c17d9c250ebf82bed3a85d3c241c4eb1edb118ab4dc52134f26f69db0322eb",
   "lastFullValidationAt": "2026-12-31T08:19:15Z",
-  "updatedAt": "2026-12-31T08:19:15Z"
+  "updatedAt": "2027-01-01T08:19:48Z"
 }

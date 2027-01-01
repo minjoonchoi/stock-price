@@ -2,14 +2,14 @@
   "ticker": "LYFT",
   "source": "yahoo",
   "firstDate": "2019-03-29",
-  "lastDate": "2026-12-30",
-  "records": 1950,
+  "lastDate": "2026-12-31",
+  "records": 1951,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:397452b5b442989690cdf463fb155d30050fc8ec05cfe3b60b1272382c2f4920",
+  "priceDataHash": "sha256:d6d7abc803ac7c98737a6e604209a7a0a74e1a9f8263218d9ed94bf586db8116",
   "lastFullValidationAt": "2026-12-31T08:24:27Z",
-  "updatedAt": "2026-12-31T08:24:27Z"
+  "updatedAt": "2027-01-01T08:22:30Z"
 }

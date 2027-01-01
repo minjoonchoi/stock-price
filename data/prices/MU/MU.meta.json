@@ -2,14 +2,14 @@
   "ticker": "MU",
   "source": "yahoo",
   "firstDate": "1984-06-01",
-  "lastDate": "2026-12-30",
-  "records": 10724,
+  "lastDate": "2026-12-31",
+  "records": 10725,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-28",
   "lastSplitDate": "2000-05-02",
   "corporateActionHash": "sha256:3915bf2318da9e6918402785437f5168f83ebf94c9f6c1780befda794f409224",
-  "priceDataHash": "sha256:eca7c984e1c0188eed0f060e5cfdd75fde1ba65fce24cbb89af1cf664df44c42",
+  "priceDataHash": "sha256:3c07d9dcca1691127fb81d7420046a2747efb75749e121cffd4d8aba11d4bb37",
   "lastFullValidationAt": "2026-12-31T08:30:59Z",
-  "updatedAt": "2026-12-31T08:30:59Z"
+  "updatedAt": "2027-01-01T08:25:48Z"
 }

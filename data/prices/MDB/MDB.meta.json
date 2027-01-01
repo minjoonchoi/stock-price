@@ -2,14 +2,14 @@
   "ticker": "MDB",
   "source": "yahoo",
   "firstDate": "2017-10-19",
-  "lastDate": "2026-12-30",
-  "records": 2311,
+  "lastDate": "2026-12-31",
+  "records": 2312,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:a3227d56812c2b017de76f9532113badbe2bf50259cab007af666a9f8850285c",
+  "priceDataHash": "sha256:56f67bce67e1658dded5aaf0dbbba3a8dd2c9bc84cda7eb3fe74c0882f5e79db",
   "lastFullValidationAt": "2026-12-31T08:26:19Z",
-  "updatedAt": "2026-12-31T08:26:19Z"
+  "updatedAt": "2027-01-01T08:23:28Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "FCN",
   "source": "yahoo",
   "firstDate": "1996-05-09",
-  "lastDate": "2026-12-30",
-  "records": 7710,
+  "lastDate": "2026-12-31",
+  "records": 7711,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2003-06-05",
   "lastSplitDate": "2003-06-05",
   "corporateActionHash": "sha256:8bcd0be4304bdbf05c3ce7dd8af3f7f11dec4fcda73e421956b718be686580b6",
-  "priceDataHash": "sha256:9f7de7d994445516efdeac8fc7504f12faf0d2a21c41fcfdbcddad62676d884a",
+  "priceDataHash": "sha256:322133efa0efb0294ed279f5c77efa46c3327e24fc19c6bb400e2746663e3db0",
   "lastFullValidationAt": "2026-12-31T08:01:55Z",
-  "updatedAt": "2026-12-31T08:01:55Z"
+  "updatedAt": "2027-01-01T08:11:02Z"
 }

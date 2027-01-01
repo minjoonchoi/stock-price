@@ -2,14 +2,14 @@
   "ticker": "MHK",
   "source": "yahoo",
   "firstDate": "1992-04-01",
-  "lastDate": "2026-12-30",
-  "records": 8748,
+  "lastDate": "2026-12-31",
+  "records": 8749,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "1997-12-05",
   "lastSplitDate": "1997-12-05",
   "corporateActionHash": "sha256:bf8d762452dc10a2b5fa6c821d99749d45dbb245f7d705043ca59e5653686288",
-  "priceDataHash": "sha256:64c3508aebdfb4e973c1b4ef4acaf49f38e530a75bda64ce0acf3cbcc284d99b",
+  "priceDataHash": "sha256:367095f3402fe8568a4f0187249cf1897f47a09dcba7b2dac58aece89bea45db",
   "lastFullValidationAt": "2026-12-31T08:27:19Z",
-  "updatedAt": "2026-12-31T08:27:19Z"
+  "updatedAt": "2027-01-01T08:23:58Z"
 }

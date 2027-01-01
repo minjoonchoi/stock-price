@@ -2,14 +2,14 @@
   "ticker": "HSY",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-30",
-  "records": 11752,
+  "lastDate": "2026-12-31",
+  "records": 11753,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-16",
   "lastSplitDate": "2004-06-16",
   "corporateActionHash": "sha256:f72d76769563fdeb9105320a0a1e3ee9935517698cac79cfe4edfddad12b82e7",
-  "priceDataHash": "sha256:9ce04a2f4f040c136b9a99c9164ad9ac8ad70141add3f06c95cce64b7746410d",
+  "priceDataHash": "sha256:a9c4caffd7d7a93e17c800fad23d866446ec8c99931d58addee47fed1f4939ed",
   "lastFullValidationAt": "2026-12-31T08:12:43Z",
-  "updatedAt": "2026-12-31T08:12:43Z"
+  "updatedAt": "2027-01-01T08:16:31Z"
 }

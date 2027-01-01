@@ -2,14 +2,14 @@
   "ticker": "EVRG",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-30",
-  "records": 13472,
+  "lastDate": "2026-12-31",
+  "records": 13473,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-20",
   "lastSplitDate": "1987-05-22",
   "corporateActionHash": "sha256:abfecaa742154363d5dfb74850643fa3da97a32564d6f61feb86987bdae91739",
-  "priceDataHash": "sha256:488bdbd2fd3c99d720b84c4e08281210d3e0800764ace609d3dc375861ad4adc",
+  "priceDataHash": "sha256:6c02fd93acd3d4cd864f2b0413ba7b9c7359e0f7a76dccff5d8d799426cf6642",
   "lastFullValidationAt": "2026-12-31T08:00:11Z",
-  "updatedAt": "2026-12-31T08:00:11Z"
+  "updatedAt": "2027-01-01T08:10:10Z"
 }

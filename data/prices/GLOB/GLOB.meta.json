@@ -2,14 +2,14 @@
   "ticker": "GLOB",
   "source": "yahoo",
   "firstDate": "2014-07-18",
-  "lastDate": "2026-12-30",
-  "records": 3132,
+  "lastDate": "2026-12-31",
+  "records": 3133,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:f286cb026317f70a64ec5d4f62ab81889fd061fa4897e4fcc0a4949863432b6d",
+  "priceDataHash": "sha256:ab2b1c3d80b4e86bec1a5337c7942b0f5fe7cedff22812fba759bb491cb30fc5",
   "lastFullValidationAt": "2026-12-31T08:07:23Z",
-  "updatedAt": "2026-12-31T08:07:23Z"
+  "updatedAt": "2027-01-01T08:13:48Z"
 }

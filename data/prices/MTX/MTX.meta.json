@@ -2,14 +2,14 @@
   "ticker": "MTX",
   "source": "yahoo",
   "firstDate": "1992-10-23",
-  "lastDate": "2026-12-30",
-  "records": 8605,
+  "lastDate": "2026-12-31",
+  "records": 8606,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-05",
   "lastSplitDate": "2012-12-12",
   "corporateActionHash": "sha256:503d404399c9e3186d555df5d09fd734ef91e79a8ce638c39db4fb2848972e99",
-  "priceDataHash": "sha256:67a75c7053c742169b31de871e5786375e9fbf17d40c65b4991a4f8a1487183e",
+  "priceDataHash": "sha256:8701f34c9e4d25e3fb96073072630a239822ce6df38f6e9fca123207e7eda96e",
   "lastFullValidationAt": "2026-12-31T08:30:51Z",
-  "updatedAt": "2026-12-31T08:30:51Z"
+  "updatedAt": "2027-01-01T08:25:44Z"
 }

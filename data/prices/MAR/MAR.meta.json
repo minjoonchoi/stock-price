@@ -2,14 +2,14 @@
   "ticker": "MAR",
   "source": "yahoo",
   "firstDate": "1998-03-23",
-  "lastDate": "2026-12-30",
-  "records": 7233,
+  "lastDate": "2026-12-31",
+  "records": 7234,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-19",
   "lastSplitDate": "2011-11-22",
   "corporateActionHash": "sha256:dd0fdb864bc51bc1b6077c81b836f14374f4ff9abc4f0af22d840719f1efc392",
-  "priceDataHash": "sha256:15659d96b67961afd152758afd3e0bf30c31e21f2f88a762bf5f2051360ad56d",
+  "priceDataHash": "sha256:a571f8716b958731971229eef205b90ba1c5581516971e7783e32aad28933ae1",
   "lastFullValidationAt": "2026-12-31T08:25:07Z",
-  "updatedAt": "2026-12-31T08:25:07Z"
+  "updatedAt": "2027-01-01T08:22:52Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "GBDC",
   "source": "yahoo",
   "firstDate": "2010-04-15",
-  "lastDate": "2026-12-30",
-  "records": 4200,
+  "lastDate": "2026-12-31",
+  "records": 4201,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-14",
   "lastSplitDate": "2020-04-13",
   "corporateActionHash": "sha256:e1db74f9ca10c19fdffc017b143fa63350b42d181a1fe89da5685096f552625b",
-  "priceDataHash": "sha256:dd296cd9001b00d03be8c4ca7c3da12df4f3a3d38843be48b1e5af40d42737b5",
+  "priceDataHash": "sha256:e0a805cfe5fedf3d269ad168e13969bb9aeebe2ed3d0f5654fad314fb55788ca",
   "lastFullValidationAt": "2026-12-31T08:06:07Z",
-  "updatedAt": "2026-12-31T08:06:07Z"
+  "updatedAt": "2027-01-01T08:13:10Z"
 }

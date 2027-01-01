@@ -2,14 +2,14 @@
   "ticker": "HASI",
   "source": "yahoo",
   "firstDate": "2013-04-18",
-  "lastDate": "2026-12-30",
-  "records": 3439,
+  "lastDate": "2026-12-31",
+  "records": 3440,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-29",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:ba419f3b79f3b115aec1a0d2f2447ebd0bb9556b2b33c42ee57396751e0af3a3",
-  "priceDataHash": "sha256:52f5c9f0e7ef1ca16cbd21f5c9da26ed2e26b195534f910757031ad219775f15",
+  "priceDataHash": "sha256:66383b9a4525c4f09082eca3584d05697475aab6bf2e84557b791c8ea36cfeb0",
   "lastFullValidationAt": "2026-12-31T08:10:07Z",
-  "updatedAt": "2026-12-31T08:10:07Z"
+  "updatedAt": "2027-01-01T08:15:12Z"
 }

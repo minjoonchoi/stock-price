@@ -2,14 +2,14 @@
   "ticker": "HGV",
   "source": "yahoo",
   "firstDate": "2017-01-04",
-  "lastDate": "2026-12-30",
-  "records": 2511,
+  "lastDate": "2026-12-31",
+  "records": 2512,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:fbb1e15c2a75b21090373e93005939b11c110acfcc798af78a112298a4dae420",
+  "priceDataHash": "sha256:951cecd0792cef9714f88eb8898bd2746ccfff25f2f25e93c526c84479521a7d",
   "lastFullValidationAt": "2026-12-31T08:10:47Z",
-  "updatedAt": "2026-12-31T08:10:47Z"
+  "updatedAt": "2027-01-01T08:15:32Z"
 }

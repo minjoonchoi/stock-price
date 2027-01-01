@@ -2,14 +2,14 @@
   "ticker": "MBGL",
   "source": "yahoo",
   "firstDate": "2026-06-26",
-  "lastDate": "2026-12-30",
-  "records": 130,
+  "lastDate": "2026-12-31",
+  "records": 131,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:5ef8e03e22f284aa094021414cb9269de70fe017d0a6e0d4e7fc292a04f10f24",
-  "priceDataHash": "sha256:77ac0ca392f09fe021b92cd2963a7e8d6ff6cdccc2822bada135f3c87f4e1229",
+  "priceDataHash": "sha256:fa750703ad3d3afc7659cb1ccb8329a6428360ddf1b24e8bc6e1a779115216db",
   "lastFullValidationAt": "2026-12-31T08:25:31Z",
-  "updatedAt": "2026-12-31T08:25:31Z"
+  "updatedAt": "2027-01-01T08:23:04Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "MCHP",
   "source": "yahoo",
   "firstDate": "1993-03-19",
-  "lastDate": "2026-12-30",
-  "records": 8460,
+  "lastDate": "2026-12-31",
+  "records": 8461,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-23",
   "lastSplitDate": "2021-10-13",
   "corporateActionHash": "sha256:0437857ce29e4d44fb82bb8f56653058e81093b6d602fbc04f6cc519ab38c195",
-  "priceDataHash": "sha256:b3c844c02204e2eb824b26a8ff3b98fdd447bbddd8c1359175e9a5ece67cd0d7",
+  "priceDataHash": "sha256:f94771e6c03bebf2ed8740faa421ed03120c9c025cab1e60e54a075818b0b080",
   "lastFullValidationAt": "2026-12-31T08:25:55Z",
-  "updatedAt": "2026-12-31T08:25:55Z"
+  "updatedAt": "2027-01-01T08:23:16Z"
 }

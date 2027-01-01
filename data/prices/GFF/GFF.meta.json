@@ -2,14 +2,14 @@
   "ticker": "GFF",
   "source": "yahoo",
   "firstDate": "1973-05-03",
-  "lastDate": "2026-12-30",
-  "records": 13095,
+  "lastDate": "2026-12-31",
+  "records": 13096,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-27",
   "lastSplitDate": "2001-08-16",
   "corporateActionHash": "sha256:cd7cf6661fb4fd4b8b34aeab2f083e060513589ef44385f6960d59bf544da84b",
-  "priceDataHash": "sha256:8ff19c11624bec8f922e616316749579a1203d1f84755ba7c8cddc163b9c7d96",
+  "priceDataHash": "sha256:1a003abfcbb4c39e60ac53572c8290b1005db3ebc61e94b0b7c3234652c6f40b",
   "lastFullValidationAt": "2026-12-31T08:06:55Z",
-  "updatedAt": "2026-12-31T08:06:55Z"
+  "updatedAt": "2027-01-01T08:13:34Z"
 }

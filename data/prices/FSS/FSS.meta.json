@@ -2,14 +2,14 @@
   "ticker": "FSS",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-30",
-  "records": 11663,
+  "lastDate": "2026-12-31",
+  "records": 11664,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "1994-03-02",
   "corporateActionHash": "sha256:c3d6ac816f0b3cea0ddd583080228d85ef7a9102e9596ccb3029935e05eceabd",
-  "priceDataHash": "sha256:1426d687a16336b83f0b0810bb22a509a2d5d4fb1af196f395c7cbcf8a05ef39",
+  "priceDataHash": "sha256:c2a79886f21cf9b418849ef180ec2a270d259102a51dd44f0aa76a40778791b2",
   "lastFullValidationAt": "2026-12-31T08:05:09Z",
-  "updatedAt": "2026-12-31T08:05:09Z"
+  "updatedAt": "2027-01-01T08:12:40Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "MSA",
   "source": "yahoo",
   "firstDate": "1973-02-22",
-  "lastDate": "2026-12-30",
-  "records": 13358,
+  "lastDate": "2026-12-31",
+  "records": 13359,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "2004-01-29",
   "corporateActionHash": "sha256:6b5211a67133e720bfef30617f56f7814d24a86e8d5a06cc765b7913ac17791a",
-  "priceDataHash": "sha256:6cd3f13d0301cfa008eb79abdd15147d01a51345b29ba33ac91936ae301ce0e3",
+  "priceDataHash": "sha256:720bd8a571fa28391b61746676af3b0d3e83a04820a3e3a27406fff1e9ed2295",
   "lastFullValidationAt": "2026-12-31T08:29:45Z",
-  "updatedAt": "2026-12-31T08:29:45Z"
+  "updatedAt": "2027-01-01T08:25:11Z"
 }

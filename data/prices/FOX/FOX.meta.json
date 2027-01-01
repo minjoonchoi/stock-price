@@ -2,14 +2,14 @@
   "ticker": "FOX",
   "source": "yahoo",
   "firstDate": "2019-03-13",
-  "lastDate": "2026-12-30",
-  "records": 1962,
+  "lastDate": "2026-12-31",
+  "records": 1963,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-09-02",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:7f436d1410b41199fcc90fb2082e6c1506f34dbcbfd0d78d7e13067612622a53",
-  "priceDataHash": "sha256:b33ea6c7f4b48cf414d3eed8ce237cf30954fec7c3f4fb5e03b590040fe73440",
+  "priceDataHash": "sha256:f13e6ffc01a981679790035d6b4c77481cd3f858487efdeddfbb49ad30b996a2",
   "lastFullValidationAt": "2026-12-31T08:04:13Z",
-  "updatedAt": "2026-12-31T08:04:13Z"
+  "updatedAt": "2027-01-01T08:12:12Z"
 }

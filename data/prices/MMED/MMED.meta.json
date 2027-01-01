@@ -2,14 +2,14 @@
   "ticker": "MMED",
   "source": "yahoo",
   "firstDate": "2026-03-06",
-  "lastDate": "2026-12-30",
-  "records": 207,
+  "lastDate": "2026-12-31",
+  "records": 208,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:3c9562a3a328938dcb76c9c8590a7f2f87463eac2e52e131b79994c94ea7b8e0",
+  "priceDataHash": "sha256:c1f2dd75aafe9d05c7159fdab86a83ae392fea3e608bea8182b1985ef0e681f7",
   "lastFullValidationAt": "2026-12-31T08:28:07Z",
-  "updatedAt": "2026-12-31T08:28:07Z"
+  "updatedAt": "2027-01-01T08:24:20Z"
 }

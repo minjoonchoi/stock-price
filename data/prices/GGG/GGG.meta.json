@@ -2,14 +2,14 @@
   "ticker": "GGG",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-30",
-  "records": 11639,
+  "lastDate": "2026-12-31",
+  "records": 11640,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-19",
   "lastSplitDate": "2017-12-28",
   "corporateActionHash": "sha256:fe3016f90b7ff3d3a94a615ba271771ba70ecafd9420f42969cc9a25e2a69899",
-  "priceDataHash": "sha256:6b86c138e251eda245c738b37e54774c636546ab495f9cfee62a77d2f7933071",
+  "priceDataHash": "sha256:c33d7191a66a6a3471ddc3ce96e9992b0f0635f92375d468d46848b006bc2617",
   "lastFullValidationAt": "2026-12-31T08:07:03Z",
-  "updatedAt": "2026-12-31T08:07:03Z"
+  "updatedAt": "2027-01-01T08:13:38Z"
 }
