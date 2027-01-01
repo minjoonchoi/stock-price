@@ -2,14 +2,14 @@
   "ticker": "TJX",
   "source": "yahoo",
   "firstDate": "1987-06-26",
-  "lastDate": "2026-12-30",
-  "records": 9904,
+  "lastDate": "2026-12-31",
+  "records": 9905,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-12",
   "lastSplitDate": "2018-11-07",
   "corporateActionHash": "sha256:2c95815ed51df19862824f7d00fb1bfba59172112b108e7d126eb2d36525278f",
-  "priceDataHash": "sha256:55988fbf9c60ad71e19da39358cea8d95e4d40a00d5912bbae053dc7737e1d44",
+  "priceDataHash": "sha256:31caed9119e4b5e6d434843ad7cd6822f98ac2e2d1c85bdfee0f534601ac2608",
   "lastFullValidationAt": "2026-12-26T21:17:31Z",
-  "updatedAt": "2026-12-31T17:29:04Z"
+  "updatedAt": "2027-01-01T17:38:12Z"
 }

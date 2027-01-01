@@ -2,14 +2,14 @@
   "ticker": "OLN",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-30",
-  "records": 13505,
+  "lastDate": "2026-12-31",
+  "records": 13506,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-27",
   "lastSplitDate": "1999-02-09",
   "corporateActionHash": "sha256:770864afaafcd294a838125b7547ef94bdf3fc9d1d0915674e5278c0670e4c82",
-  "priceDataHash": "sha256:3eb67ceb41624d221ee9ece40f0eff509eb6f9828d8928a326e250f368060eeb",
+  "priceDataHash": "sha256:ffeb324fbac09258c279f8c4f876bbf59f2367aa0eabbd55e29227826f7fafe1",
   "lastFullValidationAt": "2026-12-26T20:54:29Z",
-  "updatedAt": "2026-12-31T17:17:32Z"
+  "updatedAt": "2027-01-01T17:26:38Z"
 }

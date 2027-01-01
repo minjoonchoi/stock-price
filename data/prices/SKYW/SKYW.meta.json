@@ -2,14 +2,14 @@
   "ticker": "SKYW",
   "source": "yahoo",
   "firstDate": "1986-06-26",
-  "lastDate": "2026-12-30",
-  "records": 10186,
+  "lastDate": "2026-12-31",
+  "records": 10187,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2020-03-30",
   "lastSplitDate": "2000-12-18",
   "corporateActionHash": "sha256:40e6e6a6b48b850e478f1839559bbb26735b32e786c07420662276b40399bafc",
-  "priceDataHash": "sha256:cd9f108113313050f8ef6dfa0b8e37a6ee99dc95cacb9dccab388e7f87e3cb29",
+  "priceDataHash": "sha256:ea4f8d279cdd21080d5094f8e3418a21d9ae4126de393cf69ae42d41de338cb0",
   "lastFullValidationAt": "2026-12-26T21:10:51Z",
-  "updatedAt": "2026-12-31T17:25:44Z"
+  "updatedAt": "2027-01-01T17:34:52Z"
 }

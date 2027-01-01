@@ -2,14 +2,14 @@
   "ticker": "TOL",
   "source": "yahoo",
   "firstDate": "1986-07-08",
-  "lastDate": "2026-12-30",
-  "records": 10199,
+  "lastDate": "2026-12-31",
+  "records": 10200,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-09",
   "lastSplitDate": "2005-07-11",
   "corporateActionHash": "sha256:bb143f387d70db3fc26ea9bf6f58d41d99f4fa058adb7fb28d7a5969693ca13b",
-  "priceDataHash": "sha256:32730bd00cc612504b079ae24a24885f615abaef99dd6d6059cf9d6dd71bd66d",
+  "priceDataHash": "sha256:6d318702ca13f4d280eb0f2410230f2e871ac2e4f1e470e5aa8068edbbaf1d59",
   "lastFullValidationAt": "2026-12-26T21:18:15Z",
-  "updatedAt": "2026-12-31T17:29:26Z"
+  "updatedAt": "2027-01-01T17:38:34Z"
 }

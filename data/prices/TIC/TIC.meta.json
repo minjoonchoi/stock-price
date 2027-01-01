@@ -2,14 +2,14 @@
   "ticker": "TIC",
   "source": "yahoo",
   "firstDate": "2025-02-18",
-  "lastDate": "2026-12-30",
-  "records": 470,
+  "lastDate": "2026-12-31",
+  "records": 471,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:7ed3cb5b99f563e257045b571c211a13ebba05ee020586946e17c82d6c452ffb",
+  "priceDataHash": "sha256:9f044bfcea6ee59ce49bfcb017de88848a8afea509fc6941695bfdc0ca86046e",
   "lastFullValidationAt": "2026-12-26T21:17:23Z",
-  "updatedAt": "2026-12-31T17:29:00Z"
+  "updatedAt": "2027-01-01T17:38:08Z"
 }

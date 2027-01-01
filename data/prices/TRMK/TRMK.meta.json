@@ -2,14 +2,14 @@
   "ticker": "TRMK",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-30",
-  "records": 11504,
+  "lastDate": "2026-12-31",
+  "records": 11505,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "1998-03-31",
   "corporateActionHash": "sha256:983d2131460c95d6f0de7246b116834734463d4096e80ecf6ffaea618def917b",
-  "priceDataHash": "sha256:f6f409d7e3819991fc036f8cc266c7a5b888c992737b3c2948634a8769b605cc",
+  "priceDataHash": "sha256:6b5f5518213d92862c105a501b2a47997c0f13854e0e7141408586f3a7358778",
   "lastFullValidationAt": "2026-12-26T21:19:03Z",
-  "updatedAt": "2026-12-31T17:29:50Z"
+  "updatedAt": "2027-01-01T17:38:58Z"
 }

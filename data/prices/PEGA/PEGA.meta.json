@@ -2,14 +2,14 @@
   "ticker": "PEGA",
   "source": "yahoo",
   "firstDate": "1996-07-19",
-  "lastDate": "2026-12-30",
-  "records": 7661,
+  "lastDate": "2026-12-31",
+  "records": 7662,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-10-01",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "2025-06-23",
-  "corporateActionHash": "sha256:019c958c7f9dfccadb7981497d2fe52800009bf3d147290255aa49f6d3de05aa",
-  "priceDataHash": "sha256:2fddb29d2a2b61b48b874db1e66ef9d6fd2ca0a9ab3e54de4a09b6301f989dcc",
+  "corporateActionHash": "sha256:a88055a96f727e796d1d5f90bd37c0babdcf37e99bbf0ac4be7d27f171b1980c",
+  "priceDataHash": "sha256:89b1dffec297d45c3948fdb544b4143aa89bd0cfba0fb317a491f4a474bd5b9e",
   "lastFullValidationAt": "2026-12-26T20:57:57Z",
-  "updatedAt": "2026-12-31T17:19:16Z"
+  "updatedAt": "2027-01-01T17:28:22Z"
 }

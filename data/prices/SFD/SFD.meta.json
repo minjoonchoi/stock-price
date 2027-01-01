@@ -2,14 +2,14 @@
   "ticker": "SFD",
   "source": "yahoo",
   "firstDate": "2025-01-28",
-  "lastDate": "2026-12-30",
-  "records": 484,
+  "lastDate": "2026-12-31",
+  "records": 485,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-12",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:d7222b12d2a56072a0482d66890326a4fcfa291a7ae58c7a0b9147973074d100",
-  "priceDataHash": "sha256:1ab42e384a9b7565a16519722bda8ccd97a8e173be8d7b822c38c4cb3b22643c",
+  "priceDataHash": "sha256:cb39f6881be3847fd77078a5155a02b91a34a19ee6afd65e0c345b361e951bef",
   "lastFullValidationAt": "2026-12-26T21:09:31Z",
-  "updatedAt": "2026-12-31T17:25:04Z"
+  "updatedAt": "2027-01-01T17:34:12Z"
 }

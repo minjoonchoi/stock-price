@@ -2,14 +2,14 @@
   "ticker": "OUST",
   "source": "yahoo",
   "firstDate": "2020-10-09",
-  "lastDate": "2026-12-30",
-  "records": 1563,
+  "lastDate": "2026-12-31",
+  "records": 1564,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2023-04-21",
   "lastSplitDate": "2023-04-21",
   "corporateActionHash": "sha256:cf1c89b48da845faf3cf9875b561c57bae4bc788129babf41dc84ef897ea805c",
-  "priceDataHash": "sha256:84f8bd57cdd5c608f426c144294210897e22ddf53ab69217350fe0d9370659a6",
+  "priceDataHash": "sha256:2e1a37c3c429bb1d853467f36684a46cb41966083fc5194e76893d785d8c8326",
   "lastFullValidationAt": "2026-12-26T20:55:53Z",
-  "updatedAt": "2026-12-31T17:18:14Z"
+  "updatedAt": "2027-01-01T17:27:20Z"
 }

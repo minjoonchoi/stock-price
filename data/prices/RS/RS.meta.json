@@ -2,14 +2,14 @@
   "ticker": "RS",
   "source": "yahoo",
   "firstDate": "1994-09-16",
-  "lastDate": "2026-12-30",
-  "records": 8064,
+  "lastDate": "2026-12-31",
+  "records": 8065,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-20",
   "lastSplitDate": "2006-07-20",
   "corporateActionHash": "sha256:bcd77bc9cde9521196c6f70c6641846832f1fe6ad3bbf0d3557e1064a2eac386",
-  "priceDataHash": "sha256:6c3e601d47c93fd7fb6ecf51ad65faf9cc79581d09ee3af450f92eb139c1875a",
+  "priceDataHash": "sha256:233064536c4da443ba8c764cf625e4a363d0b8604ebc1af7d6115fe6ef4c4de7",
   "lastFullValidationAt": "2026-12-26T21:06:59Z",
-  "updatedAt": "2026-12-31T17:23:48Z"
+  "updatedAt": "2027-01-01T17:32:56Z"
 }

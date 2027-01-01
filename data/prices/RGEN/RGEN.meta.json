@@ -2,14 +2,14 @@
   "ticker": "RGEN",
   "source": "yahoo",
   "firstDate": "1986-04-29",
-  "lastDate": "2026-12-30",
-  "records": 10247,
+  "lastDate": "2026-12-31",
+  "records": 10248,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:828dd5fa7cd229078762a6d1c919aec866e77327831527bf358f555f4adff3ed",
+  "priceDataHash": "sha256:f55c7a6a797cf77a5a9ece954288ee0bef75f0efa5a57979e6878df76c4dd3f9",
   "lastFullValidationAt": "2026-12-26T21:04:55Z",
-  "updatedAt": "2026-12-31T17:22:46Z"
+  "updatedAt": "2027-01-01T17:31:54Z"
 }

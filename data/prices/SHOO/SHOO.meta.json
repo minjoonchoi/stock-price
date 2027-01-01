@@ -2,14 +2,14 @@
   "ticker": "SHOO",
   "source": "yahoo",
   "firstDate": "1993-12-13",
-  "lastDate": "2026-12-30",
-  "records": 8312,
+  "lastDate": "2026-12-31",
+  "records": 8313,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-11",
   "lastSplitDate": "2018-10-12",
   "corporateActionHash": "sha256:d3a1986d85a2dba07e36bd22c7fc0ce822e17bdef118d26656496a990605f532",
-  "priceDataHash": "sha256:40b482eb136cdb782b965adc4fa4a188eb2661a2878218bb33e57f65cbbe6b0a",
+  "priceDataHash": "sha256:bfeeba32a2f7ef3f7c159f66862e01941fd4fc78bbbbdbec1a5f96bde09e6875",
   "lastFullValidationAt": "2026-12-26T21:10:07Z",
-  "updatedAt": "2026-12-31T17:25:22Z"
+  "updatedAt": "2027-01-01T17:34:30Z"
 }

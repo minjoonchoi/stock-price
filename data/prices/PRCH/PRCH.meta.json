@@ -2,14 +2,14 @@
   "ticker": "PRCH",
   "source": "yahoo",
   "firstDate": "2020-01-13",
-  "lastDate": "2026-12-30",
-  "records": 1751,
+  "lastDate": "2026-12-31",
+  "records": 1752,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:d906ae4a35de2c7f135ae43c3f97b5207cae53b2548d322a0be3fc45e14fc7fe",
+  "priceDataHash": "sha256:841ce83c8803dbbecf2a84274835a67e8215d15a3b76e33299094ab112e5be76",
   "lastFullValidationAt": "2026-12-26T21:01:13Z",
-  "updatedAt": "2026-12-31T17:20:54Z"
+  "updatedAt": "2027-01-01T17:30:00Z"
 }

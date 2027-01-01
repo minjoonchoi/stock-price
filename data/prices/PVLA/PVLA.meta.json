@@ -2,14 +2,14 @@
   "ticker": "PVLA",
   "source": "yahoo",
   "firstDate": "2015-01-02",
-  "lastDate": "2026-12-30",
-  "records": 3016,
+  "lastDate": "2026-12-31",
+  "records": 3017,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2024-04-23",
   "lastSplitDate": "2024-04-23",
   "corporateActionHash": "sha256:7b10518a141c63903d9ce78c812d232120cdbacb86247327c96101b45d1102ad",
-  "priceDataHash": "sha256:ed0aecd281a7ecd31469dbfb61105a839b61c77b7e1a1f5c7f2a1649866e158a",
+  "priceDataHash": "sha256:047791a2b1f4b602bf6cadbdf4f71085e1792ac88427e92be7e810b9369a002f",
   "lastFullValidationAt": "2026-12-26T21:02:43Z",
-  "updatedAt": "2026-12-31T17:21:40Z"
+  "updatedAt": "2027-01-01T17:30:48Z"
 }

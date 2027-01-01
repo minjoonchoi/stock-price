@@ -2,14 +2,14 @@
   "ticker": "STLD",
   "source": "yahoo",
   "firstDate": "1996-11-25",
-  "lastDate": "2026-12-30",
-  "records": 7544,
+  "lastDate": "2026-12-31",
+  "records": 7545,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "2008-03-31",
-  "corporateActionHash": "sha256:efe857f5267880019fff5fe0cd669067ee7da3eff657bc3ebdde4279a08029d1",
-  "priceDataHash": "sha256:fb960ac3a8a14bbaa0684ef2b5cd79d50d7a8d23208e9fe22faa199826d29ecb",
+  "corporateActionHash": "sha256:abd71114d13aaafa5bb994bc05d8b1c73ae557080a817bb3b7e7d868c722a124",
+  "priceDataHash": "sha256:78b45ce93af7120a4d6bd6ecd393b13df401ff55ac691f21b2d317bc0e4d1b65",
   "lastFullValidationAt": "2026-12-26T21:14:23Z",
-  "updatedAt": "2026-12-31T17:27:30Z"
+  "updatedAt": "2027-01-01T17:36:38Z"
 }

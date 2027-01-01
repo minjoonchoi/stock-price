@@ -2,14 +2,14 @@
   "ticker": "PRGO",
   "source": "yahoo",
   "firstDate": "1991-12-17",
-  "lastDate": "2026-12-30",
-  "records": 8768,
+  "lastDate": "2026-12-31",
+  "records": 8769,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-27",
   "lastSplitDate": "1993-08-26",
   "corporateActionHash": "sha256:88c10547d85af3e5e19780a829dc68d7fecb120cf795865246bedd2e0a2cb626",
-  "priceDataHash": "sha256:3aba27087dd97a6c06b7ad3a54e6918c24ad0e1afa374829b7cdfd1895c302c8",
+  "priceDataHash": "sha256:a49ea2602b8b6b19c975ba077b2a1851ae1670999e88ac11b16674f71053c55e",
   "lastFullValidationAt": "2026-12-26T21:01:21Z",
-  "updatedAt": "2026-12-31T17:20:58Z"
+  "updatedAt": "2027-01-01T17:30:04Z"
 }

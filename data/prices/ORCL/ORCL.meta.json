@@ -2,14 +2,14 @@
   "ticker": "ORCL",
   "source": "yahoo",
   "firstDate": "1986-03-12",
-  "lastDate": "2026-12-30",
-  "records": 10272,
+  "lastDate": "2026-12-31",
+  "records": 10273,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-09",
   "lastSplitDate": "2000-10-13",
   "corporateActionHash": "sha256:89759d5a1d0cf0317a6829b9bd337f6bdec5c4e60a588f813f3b4c1098c9b83e",
-  "priceDataHash": "sha256:a3c3c90bc7d89200af2eb65f6c9aeb5fb27430a7a83007472694395893a0fed6",
+  "priceDataHash": "sha256:41ad012208e6a09c0e9f3a7ad9076cbc58d9811bcdd0a268a6ef999f4678ad02",
   "lastFullValidationAt": "2026-12-26T20:55:13Z",
-  "updatedAt": "2026-12-31T17:17:54Z"
+  "updatedAt": "2027-01-01T17:27:00Z"
 }

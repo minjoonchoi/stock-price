@@ -2,14 +2,14 @@
   "ticker": "TILE",
   "source": "yahoo",
   "firstDate": "1983-04-14",
-  "lastDate": "2026-12-30",
-  "records": 10937,
+  "lastDate": "2026-12-31",
+  "records": 10938,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "1998-06-16",
   "corporateActionHash": "sha256:2aec1492ec02b6ad688592a6e9235b8285535913a25fc0e4d993693ed4a07b82",
-  "priceDataHash": "sha256:9ea4c55fd1e1d65422f66e9122b1d7ae1cf313db6f2e2a40946e8f25127b066a",
+  "priceDataHash": "sha256:af851d57da3443f4a49d660d3c594f208cb362cedde54dbb450ebb2aa6597091",
   "lastFullValidationAt": "2026-12-26T21:17:27Z",
-  "updatedAt": "2026-12-31T17:29:02Z"
+  "updatedAt": "2027-01-01T17:38:10Z"
 }

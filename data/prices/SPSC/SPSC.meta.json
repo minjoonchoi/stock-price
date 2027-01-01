@@ -2,14 +2,14 @@
   "ticker": "SPSC",
   "source": "yahoo",
   "firstDate": "2010-04-22",
-  "lastDate": "2026-12-30",
-  "records": 4199,
+  "lastDate": "2026-12-31",
+  "records": 4200,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2019-08-23",
   "lastSplitDate": "2019-08-23",
   "corporateActionHash": "sha256:c0e757db61e4284d3d06f27e892182a9bf02620af9151e70f3ef7228ee1acb6c",
-  "priceDataHash": "sha256:32746de3179174550e0022510097c74722a966bb844a9b7fd3778635c308a9b7",
+  "priceDataHash": "sha256:34ffb7f632a7488194485d218411eced2b8987863e7328df550aeca540bd0464",
   "lastFullValidationAt": "2026-12-26T21:13:19Z",
-  "updatedAt": "2026-12-31T17:26:58Z"
+  "updatedAt": "2027-01-01T17:36:06Z"
 }

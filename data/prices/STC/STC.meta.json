@@ -2,14 +2,14 @@
   "ticker": "STC",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-30",
-  "records": 12806,
+  "lastDate": "2026-12-31",
+  "records": 12807,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "1999-05-24",
   "corporateActionHash": "sha256:1e54cbe51590c2ee8b50ed9affd3985fbe239a07f521f188e0936fd7478ebcff",
-  "priceDataHash": "sha256:94a6433502839a7f0afc6d13839511ba0bf1158cdda9bbe1fab86d20e41060cd",
+  "priceDataHash": "sha256:8093b5eee071d9251703b5425e2509efd69a4f221cf65e6e29eeb6ec72fc3acd",
   "lastFullValidationAt": "2026-12-26T21:14:07Z",
-  "updatedAt": "2026-12-31T17:27:22Z"
+  "updatedAt": "2027-01-01T17:36:30Z"
 }

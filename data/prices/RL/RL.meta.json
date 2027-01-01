@@ -2,14 +2,14 @@
   "ticker": "RL",
   "source": "yahoo",
   "firstDate": "1997-06-12",
-  "lastDate": "2026-12-30",
-  "records": 7425,
+  "lastDate": "2026-12-31",
+  "records": 7426,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-23",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:50e4949872812ce51763d68958800ecee9e7804c996f1478a30f84f2c02fb395",
-  "priceDataHash": "sha256:353ddaef6af929f2e3342625a2030ca34c9c3ded0b36d4cfa15a6233b4c0ff57",
+  "priceDataHash": "sha256:01d183e0e00259175758ddc00f92c3d994d6e5013a3e4b87b1dd907e9c2e537d",
   "lastFullValidationAt": "2026-12-26T21:05:43Z",
-  "updatedAt": "2026-12-31T17:23:10Z"
+  "updatedAt": "2027-01-01T17:32:18Z"
 }

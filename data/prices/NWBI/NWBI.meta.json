@@ -2,14 +2,14 @@
   "ticker": "NWBI",
   "source": "yahoo",
   "firstDate": "1994-11-07",
-  "lastDate": "2026-12-30",
-  "records": 7959,
+  "lastDate": "2026-12-31",
+  "records": 7960,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-05",
   "lastSplitDate": "2009-12-18",
   "corporateActionHash": "sha256:0f05a16cafd9f51f083ca29d09b7f7f78548a1e760285c1bd1f78bab7f9da258",
-  "priceDataHash": "sha256:b80ddfe7add8a43832b53a5c0a857792ff67f76429453804c5238ad21487c1fe",
+  "priceDataHash": "sha256:15c6828a0de94ad5354902a34be2b8e5085a70f543ef403d67a17788793146ce",
   "lastFullValidationAt": "2026-12-26T20:52:53Z",
-  "updatedAt": "2026-12-31T17:16:44Z"
+  "updatedAt": "2027-01-01T17:25:50Z"
 }

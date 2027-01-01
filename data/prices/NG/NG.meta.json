@@ -2,14 +2,14 @@
   "ticker": "NG",
   "source": "yahoo",
   "firstDate": "2003-12-04",
-  "lastDate": "2026-12-30",
-  "records": 5804,
+  "lastDate": "2026-12-31",
+  "records": 5805,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:1fe7691115912ec941bf2f62dddd787ce9bc603acd6fe7c6c1f3ae28e3f1953c",
+  "priceDataHash": "sha256:b37b84f906f3cf2af47b24b05c300a5ed1eb0c75e7ca789ca1af7cdcbe42eb0f",
   "lastFullValidationAt": "2026-12-26T20:49:57Z",
-  "updatedAt": "2026-12-31T17:15:16Z"
+  "updatedAt": "2027-01-01T17:24:22Z"
 }

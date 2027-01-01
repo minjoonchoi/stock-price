@@ -2,14 +2,14 @@
   "ticker": "SNDK",
   "source": "yahoo",
   "firstDate": "2025-02-13",
-  "lastDate": "2026-12-30",
-  "records": 472,
+  "lastDate": "2026-12-31",
+  "records": 473,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-20",
   "lastSplitDate": "2026-11-20",
   "corporateActionHash": "sha256:1052594b1ac4b8d75f3f3ad15963139592f9f78e8a693d4da8629d79484ea1b4",
-  "priceDataHash": "sha256:e74d0b85edf207579a978846dbf4866736680ac8d80aca0fcb81f6b139140d11",
+  "priceDataHash": "sha256:573366ce3aeb9e402d412007b786efc700ec89465a0b3acd1230bd2d9fa86185",
   "lastFullValidationAt": "2026-12-26T21:12:03Z",
-  "updatedAt": "2026-12-31T17:26:20Z"
+  "updatedAt": "2027-01-01T17:35:28Z"
 }

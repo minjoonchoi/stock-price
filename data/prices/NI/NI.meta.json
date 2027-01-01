@@ -2,14 +2,14 @@
   "ticker": "NI",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-30",
-  "records": 13268,
+  "lastDate": "2026-12-31",
+  "records": 13269,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-30",
   "lastSplitDate": "2015-07-02",
   "corporateActionHash": "sha256:63d5d9f34c7da95f0823bd62335e7c0bb353960ad0a4862e8638faa91911edab",
-  "priceDataHash": "sha256:270b1c6f75845c0d6d9254ef3198852d3b653e8731bd2faeb9341dedeea76cda",
+  "priceDataHash": "sha256:f9834585ead8169e1179957fe73a2d617bb597e6eafdf5bfa799f4a6fc7be4ef",
   "lastFullValidationAt": "2026-12-26T20:50:17Z",
-  "updatedAt": "2026-12-31T17:15:26Z"
+  "updatedAt": "2027-01-01T17:24:32Z"
 }

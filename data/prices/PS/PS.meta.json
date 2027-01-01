@@ -2,14 +2,14 @@
   "ticker": "PS",
   "source": "yahoo",
   "firstDate": "2026-04-29",
-  "lastDate": "2026-12-30",
-  "records": 170,
+  "lastDate": "2026-12-31",
+  "records": 171,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-09",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:f94a2ba70ac3725f57d622bdff442c58fcdcaa0cd00e1468b54887028b84d9f3",
-  "priceDataHash": "sha256:a2547efa39fc922f98023624d31564dec9d64d5d46955f19ffc4313b39f00b8c",
-  "lastFullValidationAt": "2026-12-24T22:10:03Z",
-  "updatedAt": "2026-12-31T17:21:14Z"
+  "priceDataHash": "sha256:f44c1a0ef35b3ff1bbbd4f02f2d8b416355e0bd7c3dc9ddf8f38c2dfddb1ffce",
+  "lastFullValidationAt": "2027-01-01T17:30:22Z",
+  "updatedAt": "2027-01-01T17:30:22Z"
 }

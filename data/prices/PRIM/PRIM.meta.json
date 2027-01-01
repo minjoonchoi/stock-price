@@ -2,14 +2,14 @@
   "ticker": "PRIM",
   "source": "yahoo",
   "firstDate": "2008-08-06",
-  "lastDate": "2026-12-30",
-  "records": 4629,
+  "lastDate": "2026-12-31",
+  "records": 4630,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:4123dbabd6f1312b93e7bca99354aa9caf69f7c7402b03fcc55b69d73a58ced0",
-  "priceDataHash": "sha256:51af5a27d5ffe7802e455eab4d81d28b650e81af6eb268f3e7ddd26cc381d71b",
+  "corporateActionHash": "sha256:2b9df42cb284c529cfac0d7a61ea4ac9ebf439c23bead660023c8a6bfbe60147",
+  "priceDataHash": "sha256:1b4603d1e2617ba7cc23fd1223b35af7d981aa66495a6574d91448cfd6c6762c",
   "lastFullValidationAt": "2026-12-26T21:01:29Z",
-  "updatedAt": "2026-12-31T17:21:02Z"
+  "updatedAt": "2027-01-01T17:30:08Z"
 }

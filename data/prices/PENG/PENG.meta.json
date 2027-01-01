@@ -2,14 +2,14 @@
   "ticker": "PENG",
   "source": "yahoo",
   "firstDate": "2017-05-24",
-  "lastDate": "2026-12-30",
-  "records": 2414,
+  "lastDate": "2026-12-31",
+  "records": 2415,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2022-02-02",
   "lastSplitDate": "2022-02-02",
   "corporateActionHash": "sha256:380e4d68f7039a98b6789edadcf1217dd2897e81234e087a811b3a2da6d9b4be",
-  "priceDataHash": "sha256:3665ded953638b5d4005a48626ee645f9164e35272922dcf76036d9406b1de3f",
+  "priceDataHash": "sha256:01439576fcd4abd98e3fa92bd5f51502daeba813c2e4f2d00669e89aa62a7544",
   "lastFullValidationAt": "2026-12-26T20:58:05Z",
-  "updatedAt": "2026-12-31T17:19:20Z"
+  "updatedAt": "2027-01-01T17:28:26Z"
 }

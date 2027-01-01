@@ -2,14 +2,14 @@
   "ticker": "SLG",
   "source": "yahoo",
   "firstDate": "1997-08-15",
-  "lastDate": "2026-12-30",
-  "records": 7333,
+  "lastDate": "2026-12-31",
+  "records": 7334,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "2022-01-24",
-  "corporateActionHash": "sha256:e4d49e1d7a5b83f06de41b08d1928e46d70202d5b49af0a04661d72947d465d6",
-  "priceDataHash": "sha256:7941c3b2e6765b66702459991b419cbed70030b47d8246bbe38b24eee35b6804",
+  "corporateActionHash": "sha256:d66d5471345e947ddaa2e9b68df91ed79bbb1adc080902f69fcb61bde8f0ce38",
+  "priceDataHash": "sha256:4540b503b5d5642bb88878a33f244765bbb8b5a5698131b1e8cdb0639243a68e",
   "lastFullValidationAt": "2026-12-26T21:11:03Z",
-  "updatedAt": "2026-12-31T17:25:50Z"
+  "updatedAt": "2027-01-01T17:34:58Z"
 }

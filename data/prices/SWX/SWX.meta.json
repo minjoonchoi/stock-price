@@ -2,14 +2,14 @@
   "ticker": "SWX",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-30",
-  "records": 13503,
+  "lastDate": "2026-12-31",
+  "records": 13504,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-16",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:b07d6143396af70496d7828967a676f3a517c53799b9c7ea02f033e29247b023",
-  "priceDataHash": "sha256:d6e938aa5cc225ae4d2749db38b7e5dfcd1561984df366ef2e03ed4200473125",
+  "priceDataHash": "sha256:19b6eb843f918b3092dabfdf704b73bb9023da25e7ad7b2e78bb4002e849ae5c",
   "lastFullValidationAt": "2026-12-26T21:15:19Z",
-  "updatedAt": "2026-12-31T17:27:58Z"
+  "updatedAt": "2027-01-01T17:37:06Z"
 }

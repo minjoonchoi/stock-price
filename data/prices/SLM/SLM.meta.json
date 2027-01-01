@@ -2,14 +2,14 @@
   "ticker": "SLM",
   "source": "yahoo",
   "firstDate": "1983-09-23",
-  "lastDate": "2026-12-30",
-  "records": 10771,
+  "lastDate": "2026-12-31",
+  "records": 10772,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2014-05-01",
   "corporateActionHash": "sha256:b8da30538e7d1ff7fdaab6cf41f9ed9d199a373a23b4c70f7b8d68a10b801283",
-  "priceDataHash": "sha256:db2418a9a1368bf42035811a14712617f6ba66e585e9ded009a21e188fbaad1e",
+  "priceDataHash": "sha256:1f0bb0243fe20317eb3fa0bcca5879a026377ca5f392af1d35bc369981fdfc9e",
   "lastFullValidationAt": "2026-12-26T21:11:11Z",
-  "updatedAt": "2026-12-31T17:25:54Z"
+  "updatedAt": "2027-01-01T17:35:02Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "STE",
   "source": "yahoo",
   "firstDate": "1992-06-01",
-  "lastDate": "2026-12-30",
-  "records": 8689,
+  "lastDate": "2026-12-31",
+  "records": 8690,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-17",
   "lastSplitDate": "1998-08-25",
   "corporateActionHash": "sha256:03d2808d464f586a16a9f2806769eb9d81d2530b3accc64b2cdcd907ee0c1565",
-  "priceDataHash": "sha256:e162041b9538ed2379cffe95f7bb26a85efa124545add2fac3955d27a64da0f8",
+  "priceDataHash": "sha256:0671118262adda59f07caf8f3500e7fdf6ca476a9e7637673d6532189336b0b4",
   "lastFullValidationAt": "2026-12-26T21:14:15Z",
-  "updatedAt": "2026-12-31T17:27:26Z"
+  "updatedAt": "2027-01-01T17:36:34Z"
 }

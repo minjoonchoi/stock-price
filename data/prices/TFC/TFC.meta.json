@@ -2,14 +2,14 @@
   "ticker": "TFC",
   "source": "yahoo",
   "firstDate": "1980-03-18",
-  "lastDate": "2026-12-30",
-  "records": 11359,
+  "lastDate": "2026-12-31",
+  "records": 11360,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "1998-08-04",
   "corporateActionHash": "sha256:8e11d9e1ba3d95c9adc07373d60f85b7cc46bcf4f2219b08512cd43229a17f34",
-  "priceDataHash": "sha256:e235f39232898854287e7facd282d50c2d9cfb7b3d0930be2d73c3e68c9dd8ca",
+  "priceDataHash": "sha256:46ce8127c920941553297be6530f25472e22b41346af3278197f4c271ce7705b",
   "lastFullValidationAt": "2026-12-26T21:16:51Z",
-  "updatedAt": "2026-12-31T17:28:44Z"
+  "updatedAt": "2027-01-01T17:37:52Z"
 }

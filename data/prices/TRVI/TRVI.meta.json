@@ -2,14 +2,14 @@
   "ticker": "TRVI",
   "source": "yahoo",
   "firstDate": "2019-05-07",
-  "lastDate": "2026-12-30",
-  "records": 1924,
+  "lastDate": "2026-12-31",
+  "records": 1925,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:4ddd1f776dda0c5db7d0cd53c3017a910bed7020e85f9316ae61d927cb211580",
+  "priceDataHash": "sha256:612e343166c4e1b5679b84ebed5087476d787f1968d5668999bb522e2278d716",
   "lastFullValidationAt": "2026-12-26T21:19:19Z",
-  "updatedAt": "2026-12-31T17:29:58Z"
+  "updatedAt": "2027-01-01T17:39:06Z"
 }

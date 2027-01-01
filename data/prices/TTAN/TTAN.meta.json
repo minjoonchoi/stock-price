@@ -2,14 +2,14 @@
   "ticker": "TTAN",
   "source": "yahoo",
   "firstDate": "2024-12-12",
-  "lastDate": "2026-12-30",
-  "records": 513,
+  "lastDate": "2026-12-31",
+  "records": 514,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:5c35f7d25e24b6e910625e1a081e679364cec3ef4e037fe5a2d25c12b69d20da",
+  "priceDataHash": "sha256:d6c71dd7921547dfe37989d929bea6841a81208417775e0ab6fe1a3a31b3e198",
   "lastFullValidationAt": "2026-12-26T21:19:39Z",
-  "updatedAt": "2026-12-31T17:30:08Z"
+  "updatedAt": "2027-01-01T17:39:16Z"
 }

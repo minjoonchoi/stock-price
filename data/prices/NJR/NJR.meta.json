@@ -2,14 +2,14 @@
   "ticker": "NJR",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-30",
-  "records": 11668,
+  "lastDate": "2026-12-31",
+  "records": 11669,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-14",
   "lastSplitDate": "2015-03-04",
   "corporateActionHash": "sha256:9f31b2c88bab79935fe2990493324ab1a116f8f7b22fd46ade70ff81ab8ac4d3",
-  "priceDataHash": "sha256:db346c0ec996dde655e68bc472b2d55a323dcf21372e7c94d50ea8ff52a6e31a",
+  "priceDataHash": "sha256:83a48860a31e635ad0bbdee638b06ff16d41c549f19d09a7edaf82363ed74566",
   "lastFullValidationAt": "2026-12-26T20:50:33Z",
-  "updatedAt": "2026-12-31T17:15:34Z"
+  "updatedAt": "2027-01-01T17:24:40Z"
 }

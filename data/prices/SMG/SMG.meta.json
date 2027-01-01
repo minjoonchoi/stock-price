@@ -2,14 +2,14 @@
   "ticker": "SMG",
   "source": "yahoo",
   "firstDate": "1992-01-31",
-  "lastDate": "2026-12-30",
-  "records": 8786,
+  "lastDate": "2026-12-31",
+  "records": 8787,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-20",
   "lastSplitDate": "2005-11-10",
   "corporateActionHash": "sha256:f00ac307c55f38e0d13729a2515a12d981b5eb26fb0ad164ca1e752dcd62f06b",
-  "priceDataHash": "sha256:b7dcec6b4fa10b88001b5c369144013f159c948f0ebc7fc1640ef606cb1de416",
+  "priceDataHash": "sha256:f1002add183d32f0780c66415d013cb4216e65e8b490806e2a2a3710777faf22",
   "lastFullValidationAt": "2026-12-26T21:11:31Z",
-  "updatedAt": "2026-12-31T17:26:04Z"
+  "updatedAt": "2027-01-01T17:35:12Z"
 }

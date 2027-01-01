@@ -2,14 +2,14 @@
   "ticker": "RHP",
   "source": "yahoo",
   "firstDate": "1991-10-24",
-  "lastDate": "2026-12-30",
-  "records": 8843,
+  "lastDate": "2026-12-31",
+  "records": 8844,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "1993-09-14",
-  "corporateActionHash": "sha256:b2385b81061dc5cc24447f040d9d43a42a7ab5d81181bf8c98b08c6c82f91832",
-  "priceDataHash": "sha256:5d69a764b693e05e165e2af3930c74c28fe11e7bc0d52a8275fdfd1b6f376565",
+  "corporateActionHash": "sha256:0fb04d36f3c8cceaf0677cfb1b20fbbf3a4d2765c6c0f910fec8240eaf787cd1",
+  "priceDataHash": "sha256:dd0aee95ec228780c5fc7d69070b7b522c8703e3cfff249c7f989c6c07a59402",
   "lastFullValidationAt": "2026-12-26T21:05:15Z",
-  "updatedAt": "2026-12-31T17:22:56Z"
+  "updatedAt": "2027-01-01T17:32:04Z"
 }

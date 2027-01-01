@@ -2,14 +2,14 @@
   "ticker": "NTRA",
   "source": "yahoo",
   "firstDate": "2015-07-01",
-  "lastDate": "2026-12-30",
-  "records": 2892,
+  "lastDate": "2026-12-31",
+  "records": 2893,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:f1fd7cd13bfbddd2233dc92d1cc045ecb839807630f2af44bf594a94b514113d",
+  "priceDataHash": "sha256:81e7e1bf0fceaefa6e654c45055f817a511925ca2e814c22c22dfe2e1d9c501b",
   "lastFullValidationAt": "2026-12-26T20:52:09Z",
-  "updatedAt": "2026-12-31T17:16:22Z"
+  "updatedAt": "2027-01-01T17:25:28Z"
 }

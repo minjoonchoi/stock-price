@@ -2,14 +2,14 @@
   "ticker": "NOVT",
   "source": "yahoo",
   "firstDate": "1999-03-24",
-  "lastDate": "2026-12-30",
-  "records": 6986,
+  "lastDate": "2026-12-31",
+  "records": 6987,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2010-12-29",
   "lastSplitDate": "2010-12-29",
   "corporateActionHash": "sha256:533bd3ba5bb571f5db9b7026edcbe53fbc8dc717dead35a3029ff2f67ab25e1c",
-  "priceDataHash": "sha256:bb8c51f5e76ff9b875ab1dc15bcbf067637092848155ff7c4473ca946ac35011",
+  "priceDataHash": "sha256:0b566b6df290f31b2a65bdba4f23e0dc720fac409ab6dd390c1b7a24451b3a9b",
   "lastFullValidationAt": "2026-12-26T20:51:21Z",
-  "updatedAt": "2026-12-31T17:15:58Z"
+  "updatedAt": "2027-01-01T17:25:04Z"
 }

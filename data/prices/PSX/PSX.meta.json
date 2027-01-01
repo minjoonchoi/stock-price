@@ -2,14 +2,14 @@
   "ticker": "PSX",
   "source": "yahoo",
   "firstDate": "2012-04-12",
-  "lastDate": "2026-12-30",
-  "records": 3699,
+  "lastDate": "2026-12-31",
+  "records": 3700,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-17",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:be182ab94bae625f0533fcc743f93469a31afd918cf171932088537847338561",
-  "priceDataHash": "sha256:271ee7d610fe6df2de402d7280f1a1164281cd4966cad9a3099e058a63b025d9",
+  "priceDataHash": "sha256:69c3b0cde8a181df5450f916f2e56237dd8d5c522c7cbdb21290909b57829464",
   "lastFullValidationAt": "2026-12-26T21:02:07Z",
-  "updatedAt": "2026-12-31T17:21:22Z"
+  "updatedAt": "2027-01-01T17:30:30Z"
 }

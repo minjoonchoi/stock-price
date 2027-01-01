@@ -2,14 +2,14 @@
   "ticker": "SWK",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-30",
-  "records": 11669,
+  "lastDate": "2026-12-31",
+  "records": 11670,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "1996-06-04",
   "corporateActionHash": "sha256:b116a7a1dd98436c7e7ef27c59295aafb96f4bbc4f80420499c86aadff59eab1",
-  "priceDataHash": "sha256:2a29b347960189c07c8ad7669131245527606460fc175954d4196ca353feb17e",
+  "priceDataHash": "sha256:3c2a4ce7c6e1b62286e655ec0ee92aa4b264ec07736128afa0372f6299d71661",
   "lastFullValidationAt": "2026-12-26T21:15:11Z",
-  "updatedAt": "2026-12-31T17:27:54Z"
+  "updatedAt": "2027-01-01T17:37:02Z"
 }

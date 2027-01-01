@@ -2,14 +2,14 @@
   "ticker": "NP",
   "source": "yahoo",
   "firstDate": "2025-10-01",
-  "lastDate": "2026-12-30",
-  "records": 314,
+  "lastDate": "2026-12-31",
+  "records": 315,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:ca4080be341499631dac9c5d3f0c6ebbd03234f8bbf9cccc10f857c619700fc5",
+  "priceDataHash": "sha256:6b969e4e437249fe0c1edeea1b954e0174efb81d250d025d1bee6b45ab6ec794",
   "lastFullValidationAt": "2026-12-26T20:51:29Z",
-  "updatedAt": "2026-12-31T17:16:02Z"
+  "updatedAt": "2027-01-01T17:25:08Z"
 }

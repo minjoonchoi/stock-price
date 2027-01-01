@@ -2,14 +2,14 @@
   "ticker": "SXT",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-30",
-  "records": 11690,
+  "lastDate": "2026-12-31",
+  "records": 11691,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-09",
   "lastSplitDate": "1998-05-26",
   "corporateActionHash": "sha256:93ca54f1ad25349faaae3215fe84343ea00fe426183d7cd1ab4ef2ab346f3912",
-  "priceDataHash": "sha256:29afe0b2c700ea18a8fa14a5b3eb5a1003755c32c5cb660c44bf4ff9c0d66d4d",
+  "priceDataHash": "sha256:88a46eacffb1020e3bb5d2f63145760ff50309a60c16ce078828e9a90aae112d",
   "lastFullValidationAt": "2026-12-26T21:15:27Z",
-  "updatedAt": "2026-12-31T17:28:02Z"
+  "updatedAt": "2027-01-01T17:37:10Z"
 }

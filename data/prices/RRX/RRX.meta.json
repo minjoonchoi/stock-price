@@ -2,14 +2,14 @@
   "ticker": "RRX",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-30",
-  "records": 11555,
+  "lastDate": "2026-12-31",
+  "records": 11556,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "1994-08-15",
-  "corporateActionHash": "sha256:2a15d78f61b1997d7d091ae4d1b997c8e69351028e733ec10400f7f9460c9fc5",
-  "priceDataHash": "sha256:a079963d29a5eaa7335c1aa4c93a2c7c525c3b16b53ffec976dcfdf393a2ce33",
+  "corporateActionHash": "sha256:40bcd89758503bcf70ddbec2d1c9fb06f3448ae2c8c4450b565d8127bc3d7063",
+  "priceDataHash": "sha256:c357ad8fa86069b2bda8b9a094a7f5fb57e8c6c828128bee5cdd05e8356512c8",
   "lastFullValidationAt": "2026-12-26T21:06:55Z",
-  "updatedAt": "2026-12-31T17:23:46Z"
+  "updatedAt": "2027-01-01T17:32:54Z"
 }

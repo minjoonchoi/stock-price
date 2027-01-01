@@ -2,14 +2,14 @@
   "ticker": "NSC",
   "source": "yahoo",
   "firstDate": "1982-06-02",
-  "lastDate": "2026-12-30",
-  "records": 11185,
+  "lastDate": "2026-12-31",
+  "records": 11186,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-06",
   "lastSplitDate": "1997-10-10",
   "corporateActionHash": "sha256:a22259d7e7e30d42cf556be95facad8c552b18c5afd0208c0fe7ae38fa2a6ddc",
-  "priceDataHash": "sha256:f356e9cbfa015611058a7c7f1ad89f88583b789941ecf4eb17b1b8f740546e73",
+  "priceDataHash": "sha256:4b529f22b362886e806e5971c01b131e9316ba219dbd53c677a04b9a891fb337",
   "lastFullValidationAt": "2026-12-26T20:51:45Z",
-  "updatedAt": "2026-12-31T17:16:10Z"
+  "updatedAt": "2027-01-01T17:25:16Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "REXR",
   "source": "yahoo",
   "firstDate": "2013-07-19",
-  "lastDate": "2026-12-30",
-  "records": 3383,
+  "lastDate": "2026-12-31",
+  "records": 3384,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:5094e18e451164b681f7eb480ca0c70a7ceb33827adc8fc69de073fc33ebd62b",
-  "priceDataHash": "sha256:312694e9d5a0b981b4dfd0cc701381008654cfbc0825af50a18bdcd2196318db",
+  "corporateActionHash": "sha256:fd5c58b11783a422368f39b948d8f97c65f41b752030d11497ef54a6294a0fda",
+  "priceDataHash": "sha256:d7d0089761cbfbc70f2b3eb7b184b11c740a4ce90c3d5393ecdcbc10a4dd75e9",
   "lastFullValidationAt": "2026-12-26T21:04:35Z",
-  "updatedAt": "2026-12-31T17:22:36Z"
+  "updatedAt": "2027-01-01T17:31:44Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "SBUX",
   "source": "yahoo",
   "firstDate": "1992-06-26",
-  "lastDate": "2026-12-30",
-  "records": 8683,
+  "lastDate": "2026-12-31",
+  "records": 8684,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "2015-04-09",
   "corporateActionHash": "sha256:9c82da90c6020636f996172117cc8e30a44fe153ce235e7ad5116299c072d95c",
-  "priceDataHash": "sha256:6eec1df6b2bb18957a613cdedc206a0b2f5133c88d04564e865f3debf54d90ca",
+  "priceDataHash": "sha256:4a98bc54ff294d2e5ab90ae039ef62a5f7dc615a4d968eb175616f2f25bf16c8",
   "lastFullValidationAt": "2026-12-26T21:08:47Z",
-  "updatedAt": "2026-12-31T17:24:42Z"
+  "updatedAt": "2027-01-01T17:33:50Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "PSA",
   "source": "yahoo",
   "firstDate": "1980-11-18",
-  "lastDate": "2026-12-30",
-  "records": 11359,
+  "lastDate": "2026-12-31",
+  "records": 11360,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:7287b2b90748234707c53aae215bde3e4a21e457dc9da50cf36a7786f0986b2b",
-  "priceDataHash": "sha256:c991c73964df3d701ffcf88d66fe81d837d3f504a4129f12e249f37a0c802637",
+  "priceDataHash": "sha256:f66a5c5c6edc65c73e22e8f6733578664d8d9fdb55ed7238ad667bb1c25bd70b",
   "lastFullValidationAt": "2026-12-26T21:01:55Z",
-  "updatedAt": "2026-12-31T17:21:16Z"
+  "updatedAt": "2027-01-01T17:30:24Z"
 }

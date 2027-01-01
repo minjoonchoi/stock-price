@@ -2,14 +2,14 @@
   "ticker": "PLUG",
   "source": "yahoo",
   "firstDate": "1999-10-29",
-  "lastDate": "2026-12-30",
-  "records": 6833,
+  "lastDate": "2026-12-31",
+  "records": 6834,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2011-05-20",
   "lastSplitDate": "2011-05-20",
   "corporateActionHash": "sha256:2b9996c18372e6c0fdf98b2373fbf83a28908230cf10e4d326d6bd8da9ecd6da",
-  "priceDataHash": "sha256:a7f2d052b5be17811d6d76e04cabca6b1b4b4a097ad37a017815eae4c95059d9",
+  "priceDataHash": "sha256:73d2569846f18c668075a13fd450eb28492fd323fd9d81f566e2f77ecf382971",
   "lastFullValidationAt": "2026-12-26T20:59:57Z",
-  "updatedAt": "2026-12-31T17:20:16Z"
+  "updatedAt": "2027-01-01T17:29:22Z"
 }

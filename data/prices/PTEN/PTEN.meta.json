@@ -2,14 +2,14 @@
   "ticker": "PTEN",
   "source": "yahoo",
   "firstDate": "1993-11-02",
-  "lastDate": "2026-12-30",
-  "records": 8328,
+  "lastDate": "2026-12-31",
+  "records": 8329,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2004-07-01",
   "corporateActionHash": "sha256:05787cda5fac109473e011d0008764fbc23f4754b5fda97c518811d04b255c7f",
-  "priceDataHash": "sha256:03ab46526e955a4b0565f7ca9093e02690803cc521441fa6364c8a640c6b2814",
+  "priceDataHash": "sha256:80761e2b8a1353c8097948b53b1fe6de99e21d0874f25d432f2f8d5cbafd4979",
   "lastFullValidationAt": "2026-12-26T21:02:19Z",
-  "updatedAt": "2026-12-31T17:21:28Z"
+  "updatedAt": "2027-01-01T17:30:36Z"
 }

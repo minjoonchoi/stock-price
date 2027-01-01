@@ -2,14 +2,14 @@
   "ticker": "PLPC",
   "source": "yahoo",
   "firstDate": "1999-04-28",
-  "lastDate": "2026-12-30",
-  "records": 6896,
+  "lastDate": "2026-12-31",
+  "records": 6897,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-01",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:83458c4dc59533df472d5b5d0eb7479a87100707d3b947ac9b66c35f2d13e8c6",
-  "priceDataHash": "sha256:af9863d23cf9a86c5383dd5698661110f8b579c39cf2c28f1afd82ef47da1527",
+  "priceDataHash": "sha256:1a0f308acb9a78af520e5105ca00fd8e3c522ece29696fe2300c63ca253af056",
   "lastFullValidationAt": "2026-12-26T20:59:45Z",
-  "updatedAt": "2026-12-31T17:20:10Z"
+  "updatedAt": "2027-01-01T17:29:16Z"
 }

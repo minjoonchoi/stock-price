@@ -2,14 +2,14 @@
   "ticker": "SSB",
   "source": "yahoo",
   "firstDate": "1997-01-28",
-  "lastDate": "2026-12-30",
-  "records": 7330,
+  "lastDate": "2026-12-31",
+  "records": 7331,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-06",
   "lastSplitDate": "2007-03-07",
   "corporateActionHash": "sha256:7f9aa9bd4cc1db910ed68a2804cfbbfbd56491823f16288f619dd3cd4a232b60",
-  "priceDataHash": "sha256:4ba57f7d3076ed1e775a0678c123f30df2e291421c4751c9468468d6b9b0d500",
+  "priceDataHash": "sha256:8e1bfdc6a29d841b129737d5211a938a397c8f90caa44e3736db295e81865cab",
   "lastFullValidationAt": "2026-12-26T21:13:47Z",
-  "updatedAt": "2026-12-31T17:27:12Z"
+  "updatedAt": "2027-01-01T17:36:20Z"
 }

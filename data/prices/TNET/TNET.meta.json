@@ -2,14 +2,14 @@
   "ticker": "TNET",
   "source": "yahoo",
   "firstDate": "2014-03-27",
-  "lastDate": "2026-12-30",
-  "records": 3210,
+  "lastDate": "2026-12-31",
+  "records": 3211,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-01",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:1bf84c965719dace0702b0bc80ed4c9b40695f31433992d82eaa2aced1df23b7",
-  "priceDataHash": "sha256:65510ff34316c9107918ea5066453fa1bac119955048c448aac737bd6e4ae663",
+  "priceDataHash": "sha256:df7e90ddc12cae8d49198f89fb4968c76316f09b73f50401ea8744f4d2d177df",
   "lastFullValidationAt": "2026-12-26T21:18:03Z",
-  "updatedAt": "2026-12-31T17:29:20Z"
+  "updatedAt": "2027-01-01T17:38:28Z"
 }

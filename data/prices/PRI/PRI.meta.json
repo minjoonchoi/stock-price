@@ -2,14 +2,14 @@
   "ticker": "PRI",
   "source": "yahoo",
   "firstDate": "2010-04-01",
-  "lastDate": "2026-12-30",
-  "records": 4213,
+  "lastDate": "2026-12-31",
+  "records": 4214,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-20",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:27ea384166f8954d0a8b3bd8b68661c92448d3fdba81727d28425aa40f6b17e9",
-  "priceDataHash": "sha256:4b458cd23823870a42a5f900de5c5b0329f18d533ee857636b4e500654e2b420",
+  "priceDataHash": "sha256:4fbf5801557606f1ea8dc32d8ed016f048918c6eaa713ba230fb1691efd77d7e",
   "lastFullValidationAt": "2026-12-26T21:01:25Z",
-  "updatedAt": "2026-12-31T17:21:00Z"
+  "updatedAt": "2027-01-01T17:30:06Z"
 }

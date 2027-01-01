@@ -2,14 +2,14 @@
   "ticker": "PLTR",
   "source": "yahoo",
   "firstDate": "2020-09-30",
-  "lastDate": "2026-12-30",
-  "records": 1570,
+  "lastDate": "2026-12-31",
+  "records": 1571,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:83fc8a85812f6c43deac752ffca59aff789c012585b9109fb38847d3ad614822",
+  "priceDataHash": "sha256:c3574f08328c929888ac299121d7deecd17652c69df6e55bd0f06ed3de8ad55b",
   "lastFullValidationAt": "2026-12-26T20:59:53Z",
-  "updatedAt": "2026-12-31T17:20:14Z"
+  "updatedAt": "2027-01-01T17:29:20Z"
 }

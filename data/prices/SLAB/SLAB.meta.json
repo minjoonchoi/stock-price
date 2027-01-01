@@ -2,14 +2,14 @@
   "ticker": "SLAB",
   "source": "yahoo",
   "firstDate": "2000-03-24",
-  "lastDate": "2026-12-30",
-  "records": 6732,
+  "lastDate": "2026-12-31",
+  "records": 6733,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:0242ad41f2d678a7fdd99805400b08229d9740da08282f0f840c36c957269492",
+  "priceDataHash": "sha256:dbff78a5f377e83d3e65d4421cf556f08005f4ad8238ad3267f7bcaeafb4715e",
   "lastFullValidationAt": "2026-12-26T21:10:55Z",
-  "updatedAt": "2026-12-31T17:25:46Z"
+  "updatedAt": "2027-01-01T17:34:54Z"
 }

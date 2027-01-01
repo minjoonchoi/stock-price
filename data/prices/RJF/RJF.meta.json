@@ -2,14 +2,14 @@
   "ticker": "RJF",
   "source": "yahoo",
   "firstDate": "1983-07-01",
-  "lastDate": "2026-12-30",
-  "records": 10619,
+  "lastDate": "2026-12-31",
+  "records": 10620,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-01",
   "lastSplitDate": "2021-09-22",
   "corporateActionHash": "sha256:38b31ca8ccb075e2b43acc8229e1302acc331248ee3f56c89936673ff03f2e58",
-  "priceDataHash": "sha256:08164289155fb8cfa1f4d62262d8e5b1896e80e589f0aca22829772a47a37297",
+  "priceDataHash": "sha256:1e660a5e932f79976d88b6e0244737a1110c901c17018b3908783a02bd294ca2",
   "lastFullValidationAt": "2026-12-26T21:05:31Z",
-  "updatedAt": "2026-12-31T17:23:04Z"
+  "updatedAt": "2027-01-01T17:32:12Z"
 }

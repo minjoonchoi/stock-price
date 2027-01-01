@@ -2,14 +2,14 @@
   "ticker": "SM",
   "source": "yahoo",
   "firstDate": "1992-12-16",
-  "lastDate": "2026-12-30",
-  "records": 8561,
+  "lastDate": "2026-12-31",
+  "records": 8562,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-14",
   "lastSplitDate": "2005-04-01",
   "corporateActionHash": "sha256:f4f592ac2a42ac3d30f471b47ffeb2d83f4e7f7bc03f4295672903618530777c",
-  "priceDataHash": "sha256:f637a270dd32f72aa5dd0d3254a737928eb9d7e4ad0b48cd9b95d2dee0923c94",
+  "priceDataHash": "sha256:802d2771a1cb2e369b58e0f5459f38b86b19b72a494251ba198ad18368f30c10",
   "lastFullValidationAt": "2026-12-26T21:11:19Z",
-  "updatedAt": "2026-12-31T17:25:58Z"
+  "updatedAt": "2027-01-01T17:35:06Z"
 }

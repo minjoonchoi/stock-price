@@ -2,14 +2,14 @@
   "ticker": "NNN",
   "source": "yahoo",
   "firstDate": "1984-10-09",
-  "lastDate": "2026-12-30",
-  "records": 10419,
+  "lastDate": "2026-12-31",
+  "records": 10420,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-30",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:986c17e7153ead610bea3a316e74079795f313400371fa316289a1afc2c25897",
-  "priceDataHash": "sha256:ff0c178d483dfe713976ea23b8a3d0423b58a8160ba656ec46af821171d3982a",
+  "priceDataHash": "sha256:60771030955cfd6dc05db355ab7cfe6159a288e924148e4b0487c8079c0fef9b",
   "lastFullValidationAt": "2026-12-26T20:51:05Z",
-  "updatedAt": "2026-12-31T17:15:50Z"
+  "updatedAt": "2027-01-01T17:24:56Z"
 }

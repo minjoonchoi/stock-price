@@ -2,14 +2,14 @@
   "ticker": "STWD",
   "source": "yahoo",
   "firstDate": "2009-08-12",
-  "lastDate": "2026-12-30",
-  "records": 4354,
+  "lastDate": "2026-12-31",
+  "records": 4355,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "2014-02-03",
-  "corporateActionHash": "sha256:a3606fa49c260038a1fc5a2a40bdafeffd7eb134216ca976fc8fd76ebd3e0604",
-  "priceDataHash": "sha256:8629c7ebd8d18519d6a4b19eb603f7707878cedb2a5ea6e8a996de7aa1ad86e2",
+  "corporateActionHash": "sha256:99013792997f33e86ae866baef6a2249a5d160780a76fe02a80bca7a85567cdd",
+  "priceDataHash": "sha256:80159c00210b6e484115b957292d4e67698f20b6c6ad6f02e2a31699905d4246",
   "lastFullValidationAt": "2026-12-26T21:14:43Z",
-  "updatedAt": "2026-12-31T17:27:40Z"
+  "updatedAt": "2027-01-01T17:36:48Z"
 }

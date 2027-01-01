@@ -2,14 +2,14 @@
   "ticker": "RIOT",
   "source": "yahoo",
   "firstDate": "2016-03-31",
-  "lastDate": "2026-12-30",
-  "records": 2704,
+  "lastDate": "2026-12-31",
+  "records": 2705,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2017-10-12",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:3c8e2e48f9ebf7537803c66a325db2166db8b2992de8f9205bd30d0cc7e83fa9",
-  "priceDataHash": "sha256:30775a5c9d00a5ce16d189342ba0178573679eec5fa15c2c6b4d689db288bcd9",
+  "priceDataHash": "sha256:dc3027bcea27d4774e4f8266fafd992a3c22898e0b135f70c351cad4f0a8fafd",
   "lastFullValidationAt": "2026-12-26T21:05:19Z",
-  "updatedAt": "2026-12-31T17:22:58Z"
+  "updatedAt": "2027-01-01T17:32:06Z"
 }

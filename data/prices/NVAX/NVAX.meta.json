@@ -2,14 +2,14 @@
   "ticker": "NVAX",
   "source": "yahoo",
   "firstDate": "1995-12-05",
-  "lastDate": "2026-12-30",
-  "records": 7818,
+  "lastDate": "2026-12-31",
+  "records": 7819,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2019-05-10",
   "lastSplitDate": "2019-05-10",
   "corporateActionHash": "sha256:5b3b4c8582a92c6da2553d8e2a90961a88413cacd686fa6876c24f8ed298e2a6",
-  "priceDataHash": "sha256:f366377585204750dabb8937fe50cdb04abbd93d87c37c2f5ecb1348d0c83e1c",
+  "priceDataHash": "sha256:fd4420c75139081b12bac5aee9d84f9de7bc7caa2d28d8d4fced3ff717987fbc",
   "lastFullValidationAt": "2026-12-26T20:52:33Z",
-  "updatedAt": "2026-12-31T17:16:35Z"
+  "updatedAt": "2027-01-01T17:25:40Z"
 }

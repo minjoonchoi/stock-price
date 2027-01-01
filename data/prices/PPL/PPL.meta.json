@@ -2,14 +2,14 @@
   "ticker": "PPL",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-30",
-  "records": 11715,
+  "lastDate": "2026-12-31",
+  "records": 11716,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-10",
   "lastSplitDate": "2015-06-02",
   "corporateActionHash": "sha256:3914861726c964b5ef9df22a96173279c11295f78e537fda8da1f3d95e995b75",
-  "priceDataHash": "sha256:16f1a44cde559337fbfe3c1b470406a0b5b234b8ace4ae555efc2db490e47832",
+  "priceDataHash": "sha256:a4dad6e08ef7820031cbc762f05529f8f90359bf413fa8d46e3c164222aae09f",
   "lastFullValidationAt": "2026-12-26T21:00:57Z",
-  "updatedAt": "2026-12-31T17:20:46Z"
+  "updatedAt": "2027-01-01T17:29:52Z"
 }

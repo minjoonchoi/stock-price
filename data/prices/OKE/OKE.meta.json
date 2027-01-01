@@ -2,14 +2,14 @@
   "ticker": "OKE",
   "source": "yahoo",
   "firstDate": "1980-10-01",
-  "lastDate": "2026-12-30",
-  "records": 11504,
+  "lastDate": "2026-12-31",
+  "records": 11505,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-02",
   "lastSplitDate": "2014-02-03",
   "corporateActionHash": "sha256:5b4468305a9163c1338db7dd72599bebcb72742b5c55ea9923610cb216a8f139",
-  "priceDataHash": "sha256:c369996fb10dab4c73e063e3dcc03936f81b01dd7e1b2033ee1ddc8ea0428b79",
+  "priceDataHash": "sha256:575f983e04628d6d58b78ceb4341d43ed9d7059e2bb717fa6f504add4b633320",
   "lastFullValidationAt": "2026-12-26T20:54:09Z",
-  "updatedAt": "2026-12-31T17:17:22Z"
+  "updatedAt": "2027-01-01T17:26:28Z"
 }

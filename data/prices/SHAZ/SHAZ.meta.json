@@ -2,14 +2,14 @@
   "ticker": "SHAZ",
   "source": "yahoo",
   "firstDate": "2026-02-18",
-  "lastDate": "2026-12-30",
-  "records": 219,
+  "lastDate": "2026-12-31",
+  "records": 220,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:0a0d45b4d3bf97709c2f19f40457082bb189fad147338f18758e976ec2bd4465",
+  "priceDataHash": "sha256:9efdec5dfde52b919f7fd63c09a6ccaacc163883dc9c79b4aee6d1ff4d371a80",
   "lastFullValidationAt": "2026-12-26T21:09:55Z",
-  "updatedAt": "2026-12-31T17:25:16Z"
+  "updatedAt": "2027-01-01T17:34:24Z"
 }

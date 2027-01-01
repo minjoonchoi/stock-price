@@ -2,14 +2,14 @@
   "ticker": "TSLA",
   "source": "yahoo",
   "firstDate": "2010-06-29",
-  "lastDate": "2026-12-30",
-  "records": 4152,
+  "lastDate": "2026-12-31",
+  "records": 4153,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2022-08-25",
   "lastSplitDate": "2022-08-25",
   "corporateActionHash": "sha256:7eea8c3c0b08d55ca171228ace15496c88a485928a384be51cc45021728435ae",
-  "priceDataHash": "sha256:8882d845cb97a7564603d6c323c150a33f4c3ce7f024441ac99631b24a65454c",
+  "priceDataHash": "sha256:78f29e6ff45a843dcc4667e501297012c09e144fb6c6bdf5e28bdd25335cd72b",
   "lastFullValidationAt": "2026-12-26T21:19:27Z",
-  "updatedAt": "2026-12-31T17:30:02Z"
+  "updatedAt": "2027-01-01T17:39:10Z"
 }

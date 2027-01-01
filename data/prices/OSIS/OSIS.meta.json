@@ -2,14 +2,14 @@
   "ticker": "OSIS",
   "source": "yahoo",
   "firstDate": "1997-10-02",
-  "lastDate": "2026-12-30",
-  "records": 7356,
+  "lastDate": "2026-12-31",
+  "records": 7357,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:2db86af854cbf023f705297f57d192701990f333e51b6d487221ceecb91cac14",
+  "priceDataHash": "sha256:d38dd2574c1f6a158b3852f4a11ec527b1b76c5cef2b1571cc282377fa321d6e",
   "lastFullValidationAt": "2026-12-26T20:55:33Z",
-  "updatedAt": "2026-12-31T17:18:04Z"
+  "updatedAt": "2027-01-01T17:27:10Z"
 }

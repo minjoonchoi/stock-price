@@ -2,14 +2,14 @@
   "ticker": "PPC",
   "source": "yahoo",
   "firstDate": "1987-12-30",
-  "lastDate": "2026-12-30",
-  "records": 9584,
+  "lastDate": "2026-12-31",
+  "records": 9585,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2025-08-20",
   "lastSplitDate": "1999-08-02",
   "corporateActionHash": "sha256:33b2976bb8e3d73287e9bdc97836f9aab5a5171546a030f885eb8b4fa23dab1c",
-  "priceDataHash": "sha256:9b3f9dea7c411af25df271074466a377bf6b04eacf811c569271013335c75be5",
+  "priceDataHash": "sha256:a85ad0f96c9e5144d7f83e3496fe109ed4dc95cbd9e0639aa18ed879c872a4a2",
   "lastFullValidationAt": "2026-12-26T21:00:49Z",
-  "updatedAt": "2026-12-31T17:20:42Z"
+  "updatedAt": "2027-01-01T17:29:48Z"
 }

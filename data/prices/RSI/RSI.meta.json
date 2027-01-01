@@ -2,14 +2,14 @@
   "ticker": "RSI",
   "source": "yahoo",
   "firstDate": "2020-04-27",
-  "lastDate": "2026-12-30",
-  "records": 1679,
+  "lastDate": "2026-12-31",
+  "records": 1680,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:ba4661bd819ec8290e2a2cbaddb999521a1cf9fe8b6715ca004e43753b1d4939",
+  "priceDataHash": "sha256:75a3bd9778d8f0f6d7087850e59ce343c397a0d89cfae21a514240e4bdc91f36",
   "lastFullValidationAt": "2026-12-26T21:07:07Z",
-  "updatedAt": "2026-12-31T17:23:52Z"
+  "updatedAt": "2027-01-01T17:33:00Z"
 }

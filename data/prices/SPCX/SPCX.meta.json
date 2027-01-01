@@ -2,14 +2,14 @@
   "ticker": "SPCX",
   "source": "yahoo",
   "firstDate": "2026-06-12",
-  "lastDate": "2026-12-30",
-  "records": 139,
+  "lastDate": "2026-12-31",
+  "records": 140,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:dc464104957272cccd78b75b771bed96339c6d4de1dc168831b07977d4e89a54",
+  "priceDataHash": "sha256:dcae2aef6c6d7e3b8abeb0a4bf5941bb1e45d2e90b1059a11e9dd286947e72c6",
   "lastFullValidationAt": "2026-12-26T21:13:03Z",
-  "updatedAt": "2026-12-31T17:26:50Z"
+  "updatedAt": "2027-01-01T17:35:58Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "PM",
   "source": "yahoo",
   "firstDate": "2008-03-17",
-  "lastDate": "2026-12-30",
-  "records": 4724,
+  "lastDate": "2026-12-31",
+  "records": 4725,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-24",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:b26e33eb463eba60d1f31b02cecc5e167e69353b9ba27cbfd27ed5813b6b2d12",
-  "priceDataHash": "sha256:1babb5d2d9654ca4449a8b5ef1750c14729e3b8d753adcc57abbcd8618d1e2e1",
+  "priceDataHash": "sha256:d5925077e67cb6bd143c442275336d45bc51b210df4ea1f1fa8c40f913fdd4d7",
   "lastFullValidationAt": "2026-12-26T21:00:09Z",
-  "updatedAt": "2026-12-31T17:20:22Z"
+  "updatedAt": "2027-01-01T17:29:28Z"
 }

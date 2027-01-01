@@ -2,14 +2,14 @@
   "ticker": "RTX",
   "source": "yahoo",
   "firstDate": "1962-04-02",
-  "lastDate": "2026-12-30",
-  "records": 16123,
+  "lastDate": "2026-12-31",
+  "records": 16124,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-20",
   "lastSplitDate": "2020-04-03",
   "corporateActionHash": "sha256:94180f4d71b7ab743589ff68df440022215f567072c19447711e0d3d01582d7b",
-  "priceDataHash": "sha256:c72d548136b72d5d02ce15f53a1b2d7d267568c3d4ce6011a6e74e5795d12a2e",
+  "priceDataHash": "sha256:9827d541d5c6d4baca19f43210228d694c9956ccb2fd165932d5c9f97231cc53",
   "lastFullValidationAt": "2026-12-26T21:07:15Z",
-  "updatedAt": "2026-12-31T17:23:56Z"
+  "updatedAt": "2027-01-01T17:33:04Z"
 }

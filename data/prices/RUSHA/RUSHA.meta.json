@@ -2,14 +2,14 @@
   "ticker": "RUSHA",
   "source": "yahoo",
   "firstDate": "2003-10-07",
-  "lastDate": "2026-12-30",
-  "records": 5843,
+  "lastDate": "2026-12-31",
+  "records": 5844,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-10",
   "lastSplitDate": "2026-09-01",
   "corporateActionHash": "sha256:031dd0b7683bb800e4c749e58d12be54040b8c2272d78a705c08b09deacf5d3d",
-  "priceDataHash": "sha256:71e72a162d4450a148777aa9eca9fe286ac7ea7cf1b8da628e4513c13bbcc553",
+  "priceDataHash": "sha256:0bb5be59dacc372be69aae2d7fbc11fb572670ebd52271700474e6f882e9e948",
   "lastFullValidationAt": "2026-12-26T21:07:27Z",
-  "updatedAt": "2026-12-31T17:24:02Z"
+  "updatedAt": "2027-01-01T17:33:10Z"
 }

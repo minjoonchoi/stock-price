@@ -2,14 +2,14 @@
   "ticker": "UHAL",
   "source": "yahoo",
   "firstDate": "1994-11-04",
-  "lastDate": "2026-12-30",
-  "records": 8090,
+  "lastDate": "2026-12-31",
+  "records": 8091,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2022-11-10",
   "lastSplitDate": "2022-11-10",
   "corporateActionHash": "sha256:5d5e139871d7d51544e4bec6f6b505bbac8a7eeceaccf52923d706cce7847b01",
-  "priceDataHash": "sha256:5409d1752dc86b866b237fb61988dfd415b353e3fe3123718f6837f2a8b81850",
+  "priceDataHash": "sha256:7ca3c64eafc144460bc729712652510190a8283248428b937e9bfcd40012630e",
   "lastFullValidationAt": "2026-12-26T21:21:27Z",
-  "updatedAt": "2026-12-31T17:31:02Z"
+  "updatedAt": "2027-01-01T17:40:10Z"
 }

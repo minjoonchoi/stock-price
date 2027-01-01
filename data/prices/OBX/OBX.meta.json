@@ -2,14 +2,14 @@
   "ticker": "OBX",
   "source": "yahoo",
   "firstDate": "2026-07-27",
-  "lastDate": "2026-12-30",
-  "records": 110,
+  "lastDate": "2026-12-31",
+  "records": 111,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:1005e010d6d9de5f606b99c7b5bf10869744effe525f8db4bba23586eb553961",
+  "priceDataHash": "sha256:388ff6520c5ea8829b87337f29ec92ee5e0b602e8c7ed349d41ebf49be1c71cc",
   "lastFullValidationAt": "2026-12-26T20:53:33Z",
-  "updatedAt": "2026-12-31T17:17:04Z"
+  "updatedAt": "2027-01-01T17:26:10Z"
 }

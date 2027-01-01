@@ -2,14 +2,14 @@
   "ticker": "PDFS",
   "source": "yahoo",
   "firstDate": "2001-07-31",
-  "lastDate": "2026-12-30",
-  "records": 6392,
+  "lastDate": "2026-12-31",
+  "records": 6393,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:5cfeb8650cf01c7f18dd4a5fb23b28192ddf6cd7f7fe3c6334922ed01697b10c",
+  "priceDataHash": "sha256:33e35da0840280cc263ed3be93e9fc9bbf90cd93b862da12479fceecd1cc27c3",
   "lastFullValidationAt": "2026-12-26T20:57:41Z",
-  "updatedAt": "2026-12-31T17:19:08Z"
+  "updatedAt": "2027-01-01T17:28:14Z"
 }

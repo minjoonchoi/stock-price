@@ -2,14 +2,14 @@
   "ticker": "OTF",
   "source": "yahoo",
   "firstDate": "2025-06-12",
-  "lastDate": "2026-12-30",
-  "records": 390,
+  "lastDate": "2026-12-31",
+  "records": 391,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:fb3963b2a402bd9f71f5a4721d6f192bd698e7230fb46bf9a35ad700ef7bf00d",
-  "priceDataHash": "sha256:d017a2a30a4b35e63fc08e15092190b2ebd3af09c166494b8645e13dc5a10767",
+  "corporateActionHash": "sha256:77ef177ec6489ee36b4581be7a81cfd23f4d4a3ea41c94527830d60f3133bc1d",
+  "priceDataHash": "sha256:f778a87f4139788ae3db1690bbfec5133e28edce02c794035bfb165efadc8710",
   "lastFullValidationAt": "2026-12-26T20:55:41Z",
-  "updatedAt": "2026-12-31T17:18:08Z"
+  "updatedAt": "2027-01-01T17:27:14Z"
 }

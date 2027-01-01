@@ -2,14 +2,14 @@
   "ticker": "PYPL",
   "source": "yahoo",
   "firstDate": "2015-07-06",
-  "lastDate": "2026-12-30",
-  "records": 2890,
+  "lastDate": "2026-12-31",
+  "records": 2891,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:f372e09d470a1c7937f02d37b47ea83d13b89c55bf25198ea13e14c2a0aa11f9",
-  "priceDataHash": "sha256:8a03fd7d5e4293e77062067dcf11a35c40e219e28d74edd355770e9cc049e0aa",
+  "priceDataHash": "sha256:3d5a55f52feb5356ed39e8716976fe8b25c24ff822e65e2c844d0d026425115c",
   "lastFullValidationAt": "2026-12-26T21:02:51Z",
-  "updatedAt": "2026-12-31T17:21:44Z"
+  "updatedAt": "2027-01-01T17:30:52Z"
 }

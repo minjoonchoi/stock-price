@@ -2,14 +2,14 @@
   "ticker": "RMBS",
   "source": "yahoo",
   "firstDate": "1997-05-14",
-  "lastDate": "2026-12-30",
-  "records": 7454,
+  "lastDate": "2026-12-31",
+  "records": 7455,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2000-06-15",
   "lastSplitDate": "2000-06-15",
   "corporateActionHash": "sha256:ce68bdf47e1482001ce2687d48c67a76fdef9a9e9e4d9f60810b52fcd8b08783",
-  "priceDataHash": "sha256:cb9f212088ef8edd1e5a401356084ff541eebc41da0360fe26567f646be779dc",
+  "priceDataHash": "sha256:e1e859dbb3423b6104e2eb9fbe9dc76a2ae27297941aa5d830dcad3088afc824",
   "lastFullValidationAt": "2026-12-26T21:05:59Z",
-  "updatedAt": "2026-12-31T17:23:18Z"
+  "updatedAt": "2027-01-01T17:32:26Z"
 }

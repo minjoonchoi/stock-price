@@ -2,14 +2,14 @@
   "ticker": "SHO",
   "source": "yahoo",
   "firstDate": "2004-10-21",
-  "lastDate": "2026-12-30",
-  "records": 5568,
+  "lastDate": "2026-12-31",
+  "records": 5569,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:514a1ba5cce5558a4af7ad1ed4658f13ffbf32b2ebdf7f710fd4dce87ae97950",
-  "priceDataHash": "sha256:17544603c3193f51f70d0c7380a68764cfa131a085eedefb3e3ec28ae620d8a6",
+  "corporateActionHash": "sha256:652df2a1b9aa49aa7b29591cecb3053e8252e0347ea975c620244d7164bf45ef",
+  "priceDataHash": "sha256:5cdccdb2707bb4adbb8a40cea5c618e80a5464b90d063d78290b46d386b0fbdd",
   "lastFullValidationAt": "2026-12-26T21:10:03Z",
-  "updatedAt": "2026-12-31T17:25:20Z"
+  "updatedAt": "2027-01-01T17:34:28Z"
 }

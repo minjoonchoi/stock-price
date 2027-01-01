@@ -2,14 +2,14 @@
   "ticker": "PAA",
   "source": "yahoo",
   "firstDate": "1998-11-18",
-  "lastDate": "2026-12-30",
-  "records": 7044,
+  "lastDate": "2026-12-31",
+  "records": 7045,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-30",
   "lastSplitDate": "2012-10-02",
   "corporateActionHash": "sha256:a36391a99c28775cdaf92434c83959a35db8a664a10b02d15919f0d2586698bc",
-  "priceDataHash": "sha256:781dee951b0e9331a890b0dcd3d052aa2328af32b1c812dcbb226b206d892f8c",
+  "priceDataHash": "sha256:0f2c804a909adb1cf7fef5ccfe8241d9b5cf1b86dba3ed1bf04e1d899490d67e",
   "lastFullValidationAt": "2026-12-26T20:56:17Z",
-  "updatedAt": "2026-12-31T17:18:26Z"
+  "updatedAt": "2027-01-01T17:27:32Z"
 }

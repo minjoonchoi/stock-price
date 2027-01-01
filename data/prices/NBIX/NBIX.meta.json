@@ -2,14 +2,14 @@
   "ticker": "NBIX",
   "source": "yahoo",
   "firstDate": "1996-05-23",
-  "lastDate": "2026-12-30",
-  "records": 7700,
+  "lastDate": "2026-12-31",
+  "records": 7701,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:40d9788a401f1a8c6b5c41dfcfbd3c6deb65699b0616c259f603f9ce2f92f034",
+  "priceDataHash": "sha256:48d22c35866aa5d90f7a26470c2152f854827433f4d4102314a259dfc229b593",
   "lastFullValidationAt": "2026-12-26T20:48:53Z",
-  "updatedAt": "2026-12-31T17:14:44Z"
+  "updatedAt": "2027-01-01T17:23:50Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "STAG",
   "source": "yahoo",
   "firstDate": "2011-04-15",
-  "lastDate": "2026-12-30",
-  "records": 3944,
+  "lastDate": "2026-12-31",
+  "records": 3945,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:5622f62c69543b92051b54370d97fca7dd4061b619aa3a2fc1cbb3e30f1271d4",
-  "priceDataHash": "sha256:a1bfb6581bcb4b5757a2839260a50238ab63fb659fa49d8f8748a5c9967012fa",
+  "corporateActionHash": "sha256:bf908e4ed62cbde254f9eb451b4a0475c8a5be268774eaadf8b83ab857144f6d",
+  "priceDataHash": "sha256:0b5db3aca504df18b67aa4c67c384cf867ebd9d4ffe016a5fbb7d6208eebab2b",
   "lastFullValidationAt": "2026-12-26T21:14:03Z",
-  "updatedAt": "2026-12-31T17:27:20Z"
+  "updatedAt": "2027-01-01T17:36:28Z"
 }

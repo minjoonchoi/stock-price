@@ -2,14 +2,14 @@
   "ticker": "ROST",
   "source": "yahoo",
   "firstDate": "1985-08-08",
-  "lastDate": "2026-12-30",
-  "records": 10409,
+  "lastDate": "2026-12-31",
+  "records": 10410,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-08",
   "lastSplitDate": "2015-06-12",
   "corporateActionHash": "sha256:7a7f2271116b949aab26a0c9b918b8d9b47dc8148b4516cea7ffc6ff5caa3688",
-  "priceDataHash": "sha256:666cdccae1431f24fd737a33e573362625d850646575360c919d6ed048e16425",
+  "priceDataHash": "sha256:861e5d18fd0d499ea7b06fbac16b5792f489c9509b28051e6e6ab1df8f3c09c2",
   "lastFullValidationAt": "2026-12-26T21:06:35Z",
-  "updatedAt": "2026-12-31T17:23:36Z"
+  "updatedAt": "2027-01-01T17:32:44Z"
 }

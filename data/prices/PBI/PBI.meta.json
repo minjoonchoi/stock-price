@@ -2,14 +2,14 @@
   "ticker": "PBI",
   "source": "yahoo",
   "firstDate": "1972-06-01",
-  "lastDate": "2026-12-30",
-  "records": 13643,
+  "lastDate": "2026-12-31",
+  "records": 13644,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-16",
   "lastSplitDate": "1998-01-20",
   "corporateActionHash": "sha256:bc007d4aeb902535e093eb03f405b5d7c81b3df45f235fa0cf0759a22136c5ff",
-  "priceDataHash": "sha256:2294eec07e18118a0bafa0e71f9c6fed7e2165a995397236dbce2b270cc59b8c",
+  "priceDataHash": "sha256:4467cdf8376d2cda8a506e9a3694df46aff29435669eaf85bf250044f2144f02",
   "lastFullValidationAt": "2026-12-26T20:57:13Z",
-  "updatedAt": "2026-12-31T17:18:54Z"
+  "updatedAt": "2027-01-01T17:28:00Z"
 }

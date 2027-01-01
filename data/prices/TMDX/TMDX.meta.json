@@ -2,14 +2,14 @@
   "ticker": "TMDX",
   "source": "yahoo",
   "firstDate": "2019-05-02",
-  "lastDate": "2026-12-30",
-  "records": 1927,
+  "lastDate": "2026-12-31",
+  "records": 1928,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:258870295a8df3741b64621312ccf0f3d84870610a9e133ee80ce1a237b383f2",
+  "priceDataHash": "sha256:7d8035b7f7534ddce81f4de0fe7a8148258944ae03d7381f66f1db48b7ff8519",
   "lastFullValidationAt": "2026-12-26T21:17:47Z",
-  "updatedAt": "2026-12-31T17:29:12Z"
+  "updatedAt": "2027-01-01T17:38:20Z"
 }

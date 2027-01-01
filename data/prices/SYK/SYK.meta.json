@@ -2,14 +2,14 @@
   "ticker": "SYK",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-30",
-  "records": 11749,
+  "lastDate": "2026-12-31",
+  "records": 11750,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "2004-05-17",
-  "corporateActionHash": "sha256:5bc33a30218707b4ceea43a712e5e8a1c8db60ca93c3af8964f9506cd30deea6",
-  "priceDataHash": "sha256:fcd76e36680f0d72ef74455b54c3bb4443cc15694bc1bd504b6885a6579448b0",
+  "corporateActionHash": "sha256:584b95a1011e3623d7a4a38255e61a23e27af2441ee471fa5ec1ebbd21bb7bc6",
+  "priceDataHash": "sha256:91a56d35b7453bb2d54843bf0dc13e39d92b8cb37e37f651ca5855a632ca7321",
   "lastFullValidationAt": "2026-12-26T21:15:39Z",
-  "updatedAt": "2026-12-31T17:28:08Z"
+  "updatedAt": "2027-01-01T17:37:16Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "PURR",
   "source": "yahoo",
   "firstDate": "2025-12-03",
-  "lastDate": "2026-12-30",
-  "records": 270,
+  "lastDate": "2026-12-31",
+  "records": 271,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:1d440f884af848485555550cd5ed9a7c8499c9d9c92f3dedd3345d604aa2a0ed",
+  "priceDataHash": "sha256:6f94a005bd86a3cdb2c09399c900363c35d51bed06a5fab6fa98947333621a43",
   "lastFullValidationAt": "2026-12-26T21:02:35Z",
-  "updatedAt": "2026-12-31T17:21:36Z"
+  "updatedAt": "2027-01-01T17:30:44Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "SPB",
   "source": "yahoo",
   "firstDate": "1979-01-02",
-  "lastDate": "2026-12-30",
-  "records": 11970,
+  "lastDate": "2026-12-31",
+  "records": 11971,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-24",
   "lastSplitDate": "2018-07-16",
   "corporateActionHash": "sha256:d7af1f3a3b1b90a5f9dca833bb143639ee1a0d7c449d2abc3f34e0d65acbad9c",
-  "priceDataHash": "sha256:61316f4463911a5c781fd048f59735966980335b88f6f9db7d723a4b3fbf34cc",
+  "priceDataHash": "sha256:2b16de138586aabbd872419120beb6663cfc7e9804a2c2844bb2342b5a4143f6",
   "lastFullValidationAt": "2026-12-26T21:12:59Z",
-  "updatedAt": "2026-12-31T17:26:48Z"
+  "updatedAt": "2027-01-01T17:35:56Z"
 }

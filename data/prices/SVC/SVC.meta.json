@@ -2,14 +2,14 @@
   "ticker": "SVC",
   "source": "yahoo",
   "firstDate": "1995-08-17",
-  "lastDate": "2026-12-30",
-  "records": 7868,
+  "lastDate": "2026-12-31",
+  "records": 7869,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-19",
   "lastSplitDate": "2026-07-07",
   "corporateActionHash": "sha256:595873ccd5996d7054d281077065158d42b0bb7c37d35c2f823cef52add95731",
-  "priceDataHash": "sha256:386450b4358c364cf8b106fee17b8e16e0dd711a9abe72f5893f2680f88e953c",
+  "priceDataHash": "sha256:8c91a48e65a04a2766c98be61d480aa07d5379356d9cf591a046488d6d355b73",
   "lastFullValidationAt": "2026-12-26T21:15:07Z",
-  "updatedAt": "2026-12-31T17:27:52Z"
+  "updatedAt": "2027-01-01T17:37:00Z"
 }

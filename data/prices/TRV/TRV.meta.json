@@ -2,14 +2,14 @@
   "ticker": "TRV",
   "source": "yahoo",
   "firstDate": "1975-11-17",
-  "lastDate": "2026-12-30",
-  "records": 12740,
+  "lastDate": "2026-12-31",
+  "records": 12741,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-10",
   "lastSplitDate": "1998-05-12",
   "corporateActionHash": "sha256:73a607ce25d5984f8642a786a91a3bbe1ab74dc209ad39f20f9214b5185dfbee",
-  "priceDataHash": "sha256:83cea78e4ce5712c90509c50aa8a029d5e4a15a58999d4f2eff26ef4124d665e",
+  "priceDataHash": "sha256:846e7259d5ff19dcbe8e97dcc685f08cf7ba82b2156418664e7851889f6300eb",
   "lastFullValidationAt": "2026-12-26T21:19:15Z",
-  "updatedAt": "2026-12-31T17:29:56Z"
+  "updatedAt": "2027-01-01T17:39:04Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "UFPT",
   "source": "yahoo",
   "firstDate": "1993-12-17",
-  "lastDate": "2026-12-30",
-  "records": 8314,
+  "lastDate": "2026-12-31",
+  "records": 8315,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:2c35e7a06c2ac55848896446fc4af81d937942108804afe5e26edb0bc049019a",
+  "priceDataHash": "sha256:cce7108307df291d820a13e8b3e011f0432bdc82fc60c60e4afe18b32ebb6d18",
   "lastFullValidationAt": "2026-12-26T21:21:19Z",
-  "updatedAt": "2026-12-31T17:30:58Z"
+  "updatedAt": "2027-01-01T17:40:06Z"
 }

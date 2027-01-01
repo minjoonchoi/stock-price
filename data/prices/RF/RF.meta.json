@@ -2,14 +2,14 @@
   "ticker": "RF",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-30",
-  "records": 11669,
+  "lastDate": "2026-12-31",
+  "records": 11670,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "2004-07-01",
   "corporateActionHash": "sha256:5d06222b5173c8168eeb9fb815a1cf52cc461ca437b8d8ff7955436668c98252",
-  "priceDataHash": "sha256:d03c01401401d2456eaf53a086b126fc11876b9c3d47dc7c658b7bc141f9b485",
+  "priceDataHash": "sha256:2793cbb93768c8b7cb2c5fcb43d9b0e2edd9f57becbeb7354fe28d889496e97a",
   "lastFullValidationAt": "2026-12-26T21:04:47Z",
-  "updatedAt": "2026-12-31T17:22:42Z"
+  "updatedAt": "2027-01-01T17:31:50Z"
 }
