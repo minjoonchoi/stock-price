@@ -2,14 +2,14 @@
   "ticker": "WAT",
   "source": "yahoo",
   "firstDate": "1995-11-17",
-  "lastDate": "2026-12-16",
-  "records": 7820,
+  "lastDate": "2026-12-31",
+  "records": 7830,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2000-08-28",
   "lastSplitDate": "2000-08-28",
   "corporateActionHash": "sha256:59926ec5f98b28461d523ebe9b1788bbee14a42f8ddebaf103afb6e53268bcf0",
-  "priceDataHash": "sha256:b1e1ffb35ab92ba129dd99c29e2887fed47b4355746c9387de4e2c2633c30070",
-  "lastFullValidationAt": "2026-12-17T19:49:51Z",
-  "updatedAt": "2026-12-17T19:49:51Z"
+  "priceDataHash": "sha256:1046b6a726157f9178f37ba55534d0e98b93117448750cd9c02e9cee260d785f",
+  "lastFullValidationAt": "2027-01-02T07:53:16Z",
+  "updatedAt": "2027-01-02T07:53:16Z"
 }

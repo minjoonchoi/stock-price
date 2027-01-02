@@ -2,14 +2,14 @@
   "ticker": "VIR",
   "source": "yahoo",
   "firstDate": "2019-10-11",
-  "lastDate": "2026-12-16",
-  "records": 1805,
+  "lastDate": "2026-12-31",
+  "records": 1815,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:2d42758403ee54239c7bde407414c1d112a1435229092705f3613d7257d69dc0",
-  "lastFullValidationAt": "2026-12-17T19:47:19Z",
-  "updatedAt": "2026-12-17T19:47:19Z"
+  "priceDataHash": "sha256:c0ed7bb5b04951ecbabad082289b9121a834e8cd1d666217659df5edbf24d07a",
+  "lastFullValidationAt": "2027-01-02T07:50:44Z",
+  "updatedAt": "2027-01-02T07:50:44Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "WULF",
   "source": "yahoo",
   "firstDate": "1994-04-05",
-  "lastDate": "2026-12-16",
-  "records": 7903,
+  "lastDate": "2026-12-31",
+  "records": 7913,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2021-12-14",
   "lastSplitDate": "2004-05-14",
   "corporateActionHash": "sha256:48d3dd60008169995f874719e17f71701bc996daedc679a629d5413f0c3faddd",
-  "priceDataHash": "sha256:5908de6420b3ac726db8545423d0f90e845dc1b841b077a6fba234df7a57cc51",
-  "lastFullValidationAt": "2026-12-17T19:52:35Z",
-  "updatedAt": "2026-12-17T19:52:35Z"
+  "priceDataHash": "sha256:766aa444b942ca7a5c1b5ca7d2549925187c1439fd4d1b618ce6d78863e68094",
+  "lastFullValidationAt": "2027-01-02T07:56:00Z",
+  "updatedAt": "2027-01-02T07:56:00Z"
 }

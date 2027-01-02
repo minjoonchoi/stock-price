@@ -2,14 +2,14 @@
   "ticker": "VEEV",
   "source": "yahoo",
   "firstDate": "2013-10-16",
-  "lastDate": "2026-12-16",
-  "records": 3312,
+  "lastDate": "2026-12-31",
+  "records": 3322,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:796860e861c171c521274411828c81d727caa5aeddf4eb60f6d158abd3497baa",
-  "lastFullValidationAt": "2026-12-17T19:46:39Z",
-  "updatedAt": "2026-12-17T19:46:39Z"
+  "priceDataHash": "sha256:52ab42874742742eab2d4f8db1ca69793f3c7b371216321919e2efbf02cf877b",
+  "lastFullValidationAt": "2027-01-02T07:50:04Z",
+  "updatedAt": "2027-01-02T07:50:04Z"
 }

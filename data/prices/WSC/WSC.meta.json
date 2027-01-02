@@ -2,14 +2,14 @@
   "ticker": "WSC",
   "source": "yahoo",
   "firstDate": "2015-11-05",
-  "lastDate": "2026-12-16",
-  "records": 2794,
+  "lastDate": "2026-12-31",
+  "records": 2804,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-02",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:0f749109e73d1380d71be4be1b2f1e5d1f74a3a8b542f3655666cdfc3441749f",
-  "priceDataHash": "sha256:364ac81a415ad5f7ecdbc2a938de847055872298c914b126f96d94bf5c0c64f9",
-  "lastFullValidationAt": "2026-12-17T19:51:55Z",
-  "updatedAt": "2026-12-17T19:51:55Z"
+  "priceDataHash": "sha256:8fbee853d6f868ebac964fa7a0108f2dc392e2938959bc041094a257e076e3d9",
+  "lastFullValidationAt": "2027-01-02T07:55:20Z",
+  "updatedAt": "2027-01-02T07:55:20Z"
 }

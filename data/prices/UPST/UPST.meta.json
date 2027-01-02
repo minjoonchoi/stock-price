@@ -2,14 +2,14 @@
   "ticker": "UPST",
   "source": "yahoo",
   "firstDate": "2020-12-16",
-  "lastDate": "2026-12-16",
-  "records": 1507,
+  "lastDate": "2026-12-31",
+  "records": 1517,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:3aacba7550bef2506d398222770d6547c74d3a782fc8653286bef64327ceebc1",
-  "lastFullValidationAt": "2026-12-17T19:45:27Z",
-  "updatedAt": "2026-12-17T19:45:27Z"
+  "priceDataHash": "sha256:549167aa4e3fedae5f047322cb2aff5f0124bb7a785bd36606eacb5bc1cb4a64",
+  "lastFullValidationAt": "2027-01-02T07:48:52Z",
+  "updatedAt": "2027-01-02T07:48:52Z"
 }

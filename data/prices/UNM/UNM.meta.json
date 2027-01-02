@@ -2,14 +2,14 @@
   "ticker": "UNM",
   "source": "yahoo",
   "firstDate": "1986-11-06",
-  "lastDate": "2026-12-16",
-  "records": 10072,
+  "lastDate": "2026-12-31",
+  "records": 10078,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-30",
   "lastSplitDate": "1997-06-03",
   "corporateActionHash": "sha256:b18f415f717b0cece414eb491daabd4576c23421e9091a42acb2376348286dfe",
-  "priceDataHash": "sha256:906c50b332bb70e09378a12141f15bb76ff4e9831a2a77b8b6fd29acc345793e",
-  "lastFullValidationAt": "2026-12-17T19:45:15Z",
-  "updatedAt": "2026-12-17T19:45:15Z"
+  "priceDataHash": "sha256:e416ff5e3274116af931d3b9046846d7057d2e100fc747d01be751185061e69c",
+  "lastFullValidationAt": "2027-01-02T07:48:41Z",
+  "updatedAt": "2027-01-02T07:48:41Z"
 }

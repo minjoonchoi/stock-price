@@ -1,15 +1,15 @@
 {
   "ticker": "VTRS",
   "source": "yahoo",
-  "firstDate": "1980-03-17",
-  "lastDate": "2026-12-16",
-  "records": 11680,
+  "firstDate": "1980-03-18",
+  "lastDate": "2026-12-31",
+  "records": 11613,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-23",
   "lastSplitDate": "2003-10-09",
   "corporateActionHash": "sha256:c8ecb8b035f3ef8a03b6ef9f649949b8ee92a3dc4d21b05e3554f87e8029d9cc",
-  "priceDataHash": "sha256:8f3dab22151b325f5757a50d861fcd3bd87f241a791621afd5229191c8022347",
-  "lastFullValidationAt": "2026-12-17T19:49:15Z",
-  "updatedAt": "2026-12-17T19:49:15Z"
+  "priceDataHash": "sha256:7f53ef2d31608f37b891cde50c96910b106b2de0004dad1febaf1bb1a201a0be",
+  "lastFullValidationAt": "2027-01-02T07:52:41Z",
+  "updatedAt": "2027-01-02T07:52:41Z"
 }

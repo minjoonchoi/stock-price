@@ -2,14 +2,14 @@
   "ticker": "XERS",
   "source": "yahoo",
   "firstDate": "2018-06-21",
-  "lastDate": "2026-12-16",
-  "records": 2134,
+  "lastDate": "2026-12-31",
+  "records": 2144,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:836bf0207500a6911b7e26734f9ad50ba99d91dd96dee50ec5a01c7321040405",
-  "lastFullValidationAt": "2026-12-17T19:53:03Z",
-  "updatedAt": "2026-12-17T19:53:03Z"
+  "priceDataHash": "sha256:2e2eaa6aa0a72454580a2a30e6ae65e874e589741e4a7e25f5c0f105204f4a52",
+  "lastFullValidationAt": "2027-01-02T07:56:28Z",
+  "updatedAt": "2027-01-02T07:56:28Z"
 }

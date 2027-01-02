@@ -2,14 +2,14 @@
   "ticker": "WTFC",
   "source": "yahoo",
   "firstDate": "1998-04-16",
-  "lastDate": "2026-12-16",
-  "records": 7193,
+  "lastDate": "2026-12-31",
+  "records": 7213,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-05",
   "lastSplitDate": "2002-03-15",
   "corporateActionHash": "sha256:17b6e712bf03a074f74a0c60468e433c55d735969e494396f2746612b9020029",
-  "priceDataHash": "sha256:44d0f3a6abb65e109c7f7ceaef0e2d02c588149d19a355063827f7a31f2eb258",
-  "lastFullValidationAt": "2026-12-17T19:52:19Z",
-  "updatedAt": "2026-12-17T19:52:19Z"
+  "priceDataHash": "sha256:7f69fb4f173047037e9745c398faa2ab0ec58f0aaa082417c69138e2f6959613",
+  "lastFullValidationAt": "2027-01-02T07:55:45Z",
+  "updatedAt": "2027-01-02T07:55:45Z"
 }

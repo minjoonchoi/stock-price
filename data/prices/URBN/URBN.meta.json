@@ -2,14 +2,14 @@
   "ticker": "URBN",
   "source": "yahoo",
   "firstDate": "1993-11-09",
-  "lastDate": "2026-12-16",
-  "records": 8332,
+  "lastDate": "2026-12-31",
+  "records": 8342,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2005-09-26",
   "lastSplitDate": "2005-09-26",
   "corporateActionHash": "sha256:0ce18bf7ca2b031b7962d997bf7a108bf5723e0119a83751de59722814820986",
-  "priceDataHash": "sha256:ee4346da14eb1fe9055cf9c6fe52fac5c51db52b6f4e23bd8895275cfc205f15",
-  "lastFullValidationAt": "2026-12-17T19:45:31Z",
-  "updatedAt": "2026-12-17T19:45:31Z"
+  "priceDataHash": "sha256:a47e63f1032a5653da47cdd9369885942ac63ed2178c2b10f5868e5f3dbc6494",
+  "lastFullValidationAt": "2027-01-02T07:48:56Z",
+  "updatedAt": "2027-01-02T07:48:56Z"
 }

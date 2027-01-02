@@ -2,14 +2,14 @@
   "ticker": "VLO",
   "source": "yahoo",
   "firstDate": "1982-01-04",
-  "lastDate": "2026-12-16",
-  "records": 11156,
+  "lastDate": "2026-12-31",
+  "records": 11217,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-24",
   "lastSplitDate": "2013-05-02",
   "corporateActionHash": "sha256:2729cdf0c2f4ec3954446f061500d73687af93e9f148344bb1bba87fe8687fea",
-  "priceDataHash": "sha256:6dd2581eebfd2a9c700dfc46a85bc528fe32ca5c19f996f30c36b856ac875833",
-  "lastFullValidationAt": "2026-12-17T19:47:35Z",
-  "updatedAt": "2026-12-17T19:47:35Z"
+  "priceDataHash": "sha256:c59b6b5c4b6bd9dbd6ba7c2d22a56fc8140e8cd1c7cf7ecaf4f714f054022f62",
+  "lastFullValidationAt": "2027-01-02T07:51:01Z",
+  "updatedAt": "2027-01-02T07:51:01Z"
 }

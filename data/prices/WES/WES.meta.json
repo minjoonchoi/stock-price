@@ -2,14 +2,14 @@
   "ticker": "WES",
   "source": "yahoo",
   "firstDate": "2012-12-10",
-  "lastDate": "2026-12-16",
-  "records": 3524,
+  "lastDate": "2026-12-31",
+  "records": 3535,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-02",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:9a913b9949d7f8179752ffa87bc8354a57dc73e21a49b0c3c6d3a77e461b9772",
-  "priceDataHash": "sha256:138d4d0d4e0d0dee01b66af3313c5a474edfa5f2741ff415b270e6fa1dc863d2",
-  "lastFullValidationAt": "2026-12-17T19:50:27Z",
-  "updatedAt": "2026-12-17T19:50:27Z"
+  "priceDataHash": "sha256:51723743c852972666f04b40d7d9ac28e7cb4c760c3a3b5ea622a02e1991e7bb",
+  "lastFullValidationAt": "2027-01-02T07:53:52Z",
+  "updatedAt": "2027-01-02T07:53:52Z"
 }

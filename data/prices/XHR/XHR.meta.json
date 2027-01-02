@@ -2,14 +2,14 @@
   "ticker": "XHR",
   "source": "yahoo",
   "firstDate": "2015-02-04",
-  "lastDate": "2026-12-16",
-  "records": 2985,
+  "lastDate": "2026-12-31",
+  "records": 2991,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:8a8bacf505edb2d9d615dde15ffeeebf51c620de321c479d78d145a430860c77",
-  "priceDataHash": "sha256:e5392dbc065337dca64b6abe58e019b8c267171f7cb4c10976dc02f309087047",
-  "lastFullValidationAt": "2026-12-17T19:53:07Z",
-  "updatedAt": "2026-12-17T19:53:07Z"
+  "corporateActionHash": "sha256:ec219b30d0457811540ce7f636ade9051b9d6b2b917e47aeecf25c2034550b8c",
+  "priceDataHash": "sha256:eac27b5dc32619f0b85ff598d9e0f53dd918b804e55972c9fb56db904151c043",
+  "lastFullValidationAt": "2027-01-02T07:56:32Z",
+  "updatedAt": "2027-01-02T07:56:32Z"
 }

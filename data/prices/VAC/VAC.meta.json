@@ -2,14 +2,14 @@
   "ticker": "VAC",
   "source": "yahoo",
   "firstDate": "2011-11-08",
-  "lastDate": "2026-12-16",
-  "records": 3796,
+  "lastDate": "2026-12-31",
+  "records": 3808,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-16",
+  "lastCorporateActionDate": "2026-12-24",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:0bbbf26b8a87e47e4276683311c7a6a1bf6559aff5db9c262250f5d1da6169ea",
-  "priceDataHash": "sha256:9e366c4ac996a69699c01faee92d47319eee4c9269409ce8494cddc73308b501",
-  "lastFullValidationAt": "2026-12-17T19:46:15Z",
-  "updatedAt": "2026-12-17T19:46:15Z"
+  "corporateActionHash": "sha256:d9ed0f3d54d96969e5a6bda8196b03310248ac85ab3c2a179a3ecffeeece4fc6",
+  "priceDataHash": "sha256:002128b59b2d69db07467104694395528255e5463ce4f84ef2ff850e131d62bc",
+  "lastFullValidationAt": "2027-01-02T07:49:40Z",
+  "updatedAt": "2027-01-02T07:49:40Z"
 }

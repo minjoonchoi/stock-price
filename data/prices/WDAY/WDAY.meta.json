@@ -2,14 +2,14 @@
   "ticker": "WDAY",
   "source": "yahoo",
   "firstDate": "2012-10-12",
-  "lastDate": "2026-12-16",
-  "records": 3564,
+  "lastDate": "2026-12-31",
+  "records": 3574,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:532e12cebfcb26bec20a6e1a10cf57e5efc70894d398fd84bef542cff50f81e7",
-  "lastFullValidationAt": "2026-12-17T19:50:03Z",
-  "updatedAt": "2026-12-17T19:50:03Z"
+  "priceDataHash": "sha256:a8d003108794b29533ae7d778ede6e0284d9a0080eb8f9b4d55eb5c2e99b5f5b",
+  "lastFullValidationAt": "2027-01-02T07:53:28Z",
+  "updatedAt": "2027-01-02T07:53:28Z"
 }

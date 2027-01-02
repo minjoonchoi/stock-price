@@ -2,14 +2,14 @@
   "ticker": "XYL",
   "source": "yahoo",
   "firstDate": "2011-10-13",
-  "lastDate": "2026-12-16",
-  "records": 3816,
+  "lastDate": "2026-12-31",
+  "records": 3826,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-24",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e1f57cb4c9cd7bb7a93d846f75ea2013cf1aab948a4e936c8bbac0eb8500529e",
-  "priceDataHash": "sha256:c492dbf524ebba23c303ca734b102bf1fc8d43d03f4c7e73dee303330d6bdf38",
-  "lastFullValidationAt": "2026-12-17T19:53:31Z",
-  "updatedAt": "2026-12-17T19:53:31Z"
+  "priceDataHash": "sha256:9c2ca1e9244553b20a299db2e78c05c1b8f3cd8c5cbd12729d6d90d9847199d6",
+  "lastFullValidationAt": "2027-01-02T07:56:56Z",
+  "updatedAt": "2027-01-02T07:56:56Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "WY",
   "source": "yahoo",
   "firstDate": "1973-05-03",
-  "lastDate": "2026-12-16",
-  "records": 13369,
+  "lastDate": "2026-12-31",
+  "records": 13368,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "1988-06-03",
   "corporateActionHash": "sha256:b8e12169d2b2171196d7f7df481c6ac1125505531c66fa43550524bd6a96afaf",
-  "priceDataHash": "sha256:ef28be041de314331b3a5174f086da209d1426f89a6cc989e11d46f52647f8f8",
-  "lastFullValidationAt": "2026-12-17T19:52:47Z",
-  "updatedAt": "2026-12-17T19:52:47Z"
+  "priceDataHash": "sha256:0282081418aa73d639e36fa6b5887688dcbb100aceb0f858d18bd5f1be4193c3",
+  "lastFullValidationAt": "2027-01-02T07:56:13Z",
+  "updatedAt": "2027-01-02T07:56:13Z"
 }

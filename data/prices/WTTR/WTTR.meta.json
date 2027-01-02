@@ -2,14 +2,14 @@
   "ticker": "WTTR",
   "source": "yahoo",
   "firstDate": "2017-06-26",
-  "lastDate": "2026-12-16",
-  "records": 2383,
+  "lastDate": "2026-12-31",
+  "records": 2392,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-13",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:aa57bde1bf9fc1c5879f944b5854626e7a8e38419c072d4ed46bcd6802077363",
-  "priceDataHash": "sha256:086a9ece054ab8c01e83f5d54f8f72acb02fa75f3883e8593d1d515b255325cd",
-  "lastFullValidationAt": "2026-12-17T19:52:31Z",
-  "updatedAt": "2026-12-17T19:52:31Z"
+  "priceDataHash": "sha256:a5841649f2225b1b2826abd7ed67fdd04fa8b6e0518746d1a6892bd7fc73b955",
+  "lastFullValidationAt": "2027-01-02T07:55:56Z",
+  "updatedAt": "2027-01-02T07:55:56Z"
 }

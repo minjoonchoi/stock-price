@@ -2,14 +2,14 @@
   "ticker": "ZBH",
   "source": "yahoo",
   "firstDate": "2001-07-25",
-  "lastDate": "2026-12-16",
-  "records": 6387,
+  "lastDate": "2026-12-31",
+  "records": 6396,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-30",
   "lastSplitDate": "2022-03-01",
-  "corporateActionHash": "sha256:fc886a82181d7f8cf341f01a69146f08b26773b5e358431e7fdfdbf688a17c26",
-  "priceDataHash": "sha256:b91a9adb07621ea48abf519ec69a6844dff1072e79ba5effd5d1d6ee8078e676",
-  "lastFullValidationAt": "2026-12-17T19:53:59Z",
-  "updatedAt": "2026-12-17T19:53:59Z"
+  "corporateActionHash": "sha256:5f1ba1da5f1e529f67c4f20b928b79e476682f90f976e0ab8898aebe97b27b74",
+  "priceDataHash": "sha256:6af22f3f32832415753d253d5d894019ddcc02317f7a5e321575c26a96071b2f",
+  "lastFullValidationAt": "2027-01-02T07:57:24Z",
+  "updatedAt": "2027-01-02T07:57:24Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "VRT",
   "source": "yahoo",
   "firstDate": "2018-08-02",
-  "lastDate": "2026-12-16",
-  "records": 2105,
+  "lastDate": "2026-12-31",
+  "records": 2115,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-24",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:ec7c6311ac21d5c159400e0423b5fb98a27d7d9e22976be2b89f55247e475961",
-  "priceDataHash": "sha256:72d5d03bf0b974669d0f9b4fb477f2912f07bcf353f345df7991714cef6f7c80",
-  "lastFullValidationAt": "2026-12-17T19:48:35Z",
-  "updatedAt": "2026-12-17T19:48:35Z"
+  "priceDataHash": "sha256:ae498fedd9f14ff09a70f1806b0ddf26a93487803c4ebc620b8f5a06ed3fcce5",
+  "lastFullValidationAt": "2027-01-02T07:52:00Z",
+  "updatedAt": "2027-01-02T07:52:00Z"
 }

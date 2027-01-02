@@ -2,14 +2,14 @@
   "ticker": "WS",
   "source": "yahoo",
   "firstDate": "2023-11-28",
-  "lastDate": "2026-12-16",
-  "records": 766,
+  "lastDate": "2026-12-31",
+  "records": 776,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-14",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:b0161a1fd026a29d55a2cd7ed985fe2c1fcb580ea41e0405c2c3b28db53d4fe0",
-  "priceDataHash": "sha256:3df09dba070fb834fc97ebb1aeb5e209e705cf019df1c2ced0aa5a5a809654d0",
-  "lastFullValidationAt": "2026-12-17T19:51:47Z",
-  "updatedAt": "2026-12-17T19:51:47Z"
+  "priceDataHash": "sha256:fab8356fc044df1b988b5a7755b3269e4509d5bd979e3aa57e241b4e7bee7a98",
+  "lastFullValidationAt": "2027-01-02T07:55:12Z",
+  "updatedAt": "2027-01-02T07:55:12Z"
 }

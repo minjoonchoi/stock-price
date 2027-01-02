@@ -2,14 +2,14 @@
   "ticker": "UTHR",
   "source": "yahoo",
   "firstDate": "1999-06-17",
-  "lastDate": "2026-12-16",
-  "records": 6918,
+  "lastDate": "2026-12-31",
+  "records": 6928,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2009-09-23",
   "lastSplitDate": "2009-09-23",
   "corporateActionHash": "sha256:6b8c76e28526380103494b879a68e044153611bbab01747b7b3897d23a1446ea",
-  "priceDataHash": "sha256:0c13838b8b08bf01f8d38aa731efbceaa9b052804e8c6cd51639a3626644c91b",
-  "lastFullValidationAt": "2026-12-17T19:45:59Z",
-  "updatedAt": "2026-12-17T19:45:59Z"
+  "priceDataHash": "sha256:0a3e3a020aae796c2a1cb8a7cbc5c04447b9f5f3967c19d3dab11dd3d386825b",
+  "lastFullValidationAt": "2027-01-02T07:49:24Z",
+  "updatedAt": "2027-01-02T07:49:24Z"
 }

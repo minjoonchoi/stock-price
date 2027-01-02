@@ -2,14 +2,14 @@
   "ticker": "WKC",
   "source": "yahoo",
   "firstDate": "1986-08-28",
-  "lastDate": "2026-12-16",
-  "records": 10050,
+  "lastDate": "2026-12-31",
+  "records": 10034,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-28",
+  "lastCorporateActionDate": "2026-12-21",
   "lastSplitDate": "2009-12-08",
-  "corporateActionHash": "sha256:d023d35144e77f5e88c857a3345c5fec57e4978a46d7986277b921e602d2fa4f",
-  "priceDataHash": "sha256:e8fabac3ebef3f9799ae341237954228cb13a360c3e47426e3f96519a7abe312",
-  "lastFullValidationAt": "2026-12-17T19:51:03Z",
-  "updatedAt": "2026-12-17T19:51:03Z"
+  "corporateActionHash": "sha256:cc1851be4397c8755854601cdf708a018a8e863d04972eea6bee6163fe6e05d3",
+  "priceDataHash": "sha256:ce2989502a5b6bca41b07633275a69bf1a8e43ee05568fa47d97d2e2b0ae16f1",
+  "lastFullValidationAt": "2027-01-02T07:54:29Z",
+  "updatedAt": "2027-01-02T07:54:29Z"
 }

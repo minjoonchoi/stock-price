@@ -2,14 +2,14 @@
   "ticker": "WSBC",
   "source": "yahoo",
   "firstDate": "1987-05-08",
-  "lastDate": "2026-12-16",
-  "records": 9804,
+  "lastDate": "2026-12-31",
+  "records": 9823,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "1997-08-04",
   "corporateActionHash": "sha256:9e61241bdf953051cdeffc98402ed020add36bc13f9d71f5dec66bd35f2455b8",
-  "priceDataHash": "sha256:4e16d7b64533946c692d97a297ed483639710a707f2e06a5c97a2551aeef4cb7",
-  "lastFullValidationAt": "2026-12-17T19:51:51Z",
-  "updatedAt": "2026-12-17T19:51:51Z"
+  "priceDataHash": "sha256:f755ece2fb1118836c4feecbd377dea588079cb8f3087f21e216e83c4d9fbdd3",
+  "lastFullValidationAt": "2027-01-02T07:55:17Z",
+  "updatedAt": "2027-01-02T07:55:17Z"
 }

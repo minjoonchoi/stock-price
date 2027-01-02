@@ -2,14 +2,14 @@
   "ticker": "XOM",
   "source": "yahoo",
   "firstDate": "1962-01-02",
-  "lastDate": "2026-12-16",
-  "records": 16232,
+  "lastDate": "2026-12-31",
+  "records": 16231,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-16",
   "lastSplitDate": "2001-07-19",
   "corporateActionHash": "sha256:dc13ce6e5e64c85c6832d88e578f4759e75c9d20ef1b65d17c0f031d127fa08a",
-  "priceDataHash": "sha256:ec8434216f2ae7530c40c7afa56069ca9bdf2ced6270e96bb35174bf1f1347e8",
-  "lastFullValidationAt": "2026-12-17T19:53:19Z",
-  "updatedAt": "2026-12-17T19:53:19Z"
+  "priceDataHash": "sha256:4babc518a9d8f31606fbc25c9acb2f4105bf2f3552947d961c9996a834caccf9",
+  "lastFullValidationAt": "2027-01-02T07:56:45Z",
+  "updatedAt": "2027-01-02T07:56:45Z"
 }

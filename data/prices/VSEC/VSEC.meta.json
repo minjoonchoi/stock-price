@@ -2,14 +2,14 @@
   "ticker": "VSEC",
   "source": "yahoo",
   "firstDate": "1982-10-22",
-  "lastDate": "2026-12-16",
-  "records": 10743,
+  "lastDate": "2026-12-31",
+  "records": 10795,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-15",
   "lastSplitDate": "2016-08-04",
   "corporateActionHash": "sha256:66c84d080b6b037ba0e68092003faec5c388f2f1d9d532b752bab07d40c6ff2b",
-  "priceDataHash": "sha256:38462e16c9c2d2f80f02e091e2e67ef9cc3a11a196e5643e347fdea3436931d5",
-  "lastFullValidationAt": "2026-12-17T19:48:47Z",
-  "updatedAt": "2026-12-17T19:48:47Z"
+  "priceDataHash": "sha256:5c40902f30a8b8b2fa6dab7403abe91d9afa508129970fba5831ade2f88e1a91",
+  "lastFullValidationAt": "2027-01-02T07:52:13Z",
+  "updatedAt": "2027-01-02T07:52:13Z"
 }

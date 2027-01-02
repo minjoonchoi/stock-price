@@ -2,14 +2,14 @@
   "ticker": "VERA",
   "source": "yahoo",
   "firstDate": "2021-05-14",
-  "lastDate": "2026-12-16",
-  "records": 1405,
+  "lastDate": "2026-12-31",
+  "records": 1415,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:24f610318347418c1ec3db9daced8298a9c4a5fe0c488470ee1d0dc77abf5bec",
-  "lastFullValidationAt": "2026-12-17T19:46:43Z",
-  "updatedAt": "2026-12-17T19:46:43Z"
+  "priceDataHash": "sha256:a15de1a67115db585b6aa6460ac2d2162dfc95a703196b0fa18db3d0e8b78ba0",
+  "lastFullValidationAt": "2027-01-02T07:50:08Z",
+  "updatedAt": "2027-01-02T07:50:08Z"
 }

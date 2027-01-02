@@ -2,14 +2,14 @@
   "ticker": "USFD",
   "source": "yahoo",
   "firstDate": "2016-05-26",
-  "lastDate": "2026-12-16",
-  "records": 2655,
+  "lastDate": "2026-12-31",
+  "records": 2665,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:279fc9bd8eaa702c2a2ca898e5755050c104e91f93b839930b2910795b5260d2",
-  "lastFullValidationAt": "2026-12-17T19:45:51Z",
-  "updatedAt": "2026-12-17T19:45:51Z"
+  "priceDataHash": "sha256:0e34b88c2bf02d208e2c17b01f11859e1cc1e4552458a9fc7ed1d14096169822",
+  "lastFullValidationAt": "2027-01-02T07:49:16Z",
+  "updatedAt": "2027-01-02T07:49:16Z"
 }

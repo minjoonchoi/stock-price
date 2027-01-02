@@ -2,14 +2,14 @@
   "ticker": "VNO",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-16",
-  "records": 11431,
+  "lastDate": "2026-12-31",
+  "records": 11533,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2025-12-18",
+  "lastCorporateActionDate": "2026-12-28",
   "lastSplitDate": "2017-07-18",
-  "corporateActionHash": "sha256:8448ed1d58786007a03c2e23a67ba0899df02049e0230db272a2070ad10e0711",
-  "priceDataHash": "sha256:ff75309e16288af8e6ce1be8f13c379e19b93cbd39695aeb76cabd03200b02e4",
-  "lastFullValidationAt": "2026-12-17T19:47:59Z",
-  "updatedAt": "2026-12-17T19:47:59Z"
+  "corporateActionHash": "sha256:0da6cb45d0b48f9441e7c00a48d14f858d18d80e3de45946829cb913dcd6ced2",
+  "priceDataHash": "sha256:6d288d3ddcdfd36927fc596621ce0a8c7bdba01242b625a6e8a1043b275ae35d",
+  "lastFullValidationAt": "2027-01-02T07:51:25Z",
+  "updatedAt": "2027-01-02T07:51:25Z"
 }

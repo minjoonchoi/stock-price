@@ -2,14 +2,14 @@
   "ticker": "VMC",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-16",
-  "records": 13406,
+  "lastDate": "2026-12-31",
+  "records": 13419,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-09",
   "lastSplitDate": "1999-03-11",
   "corporateActionHash": "sha256:090b7af328933f9cd9a2dff004c44aa4763faeab6c69981d615eb301af276d22",
-  "priceDataHash": "sha256:c40ea45268e062b7a62721d31acfcad860283f91d7bd9580d670ed58f9b3ca4e",
-  "lastFullValidationAt": "2026-12-17T19:47:47Z",
-  "updatedAt": "2026-12-17T19:47:47Z"
+  "priceDataHash": "sha256:ea14b3f3ac973bc667cf05085eecba7f8234c7ae00fa9fe71a502ff13bcb14f7",
+  "lastFullValidationAt": "2027-01-02T07:51:13Z",
+  "updatedAt": "2027-01-02T07:51:13Z"
 }

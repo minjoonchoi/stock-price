@@ -2,14 +2,14 @@
   "ticker": "ZTS",
   "source": "yahoo",
   "firstDate": "2013-02-01",
-  "lastDate": "2026-12-16",
-  "records": 3490,
+  "lastDate": "2026-12-31",
+  "records": 3500,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-30",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:cf7b26963606846379f9e96f2a9792a78f8d88d2f81d8ef5c1557154826d268e",
-  "priceDataHash": "sha256:cb5eb4f922f75b1ded940b0a332fc77567e2d417763e267d40bfe560fd0a0396",
-  "lastFullValidationAt": "2026-12-17T19:54:35Z",
-  "updatedAt": "2026-12-17T19:54:35Z"
+  "priceDataHash": "sha256:3ef00e7db6c468d2a8b845fc9795a1bc3b53568ce36e1bf8814466a839f818e2",
+  "lastFullValidationAt": "2027-01-02T07:58:00Z",
+  "updatedAt": "2027-01-02T07:58:00Z"
 }

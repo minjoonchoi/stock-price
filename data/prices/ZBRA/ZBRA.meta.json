@@ -2,14 +2,14 @@
   "ticker": "ZBRA",
   "source": "yahoo",
   "firstDate": "1991-08-15",
-  "lastDate": "2026-12-16",
-  "records": 8898,
+  "lastDate": "2026-12-31",
+  "records": 8908,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2004-08-26",
   "lastSplitDate": "2004-08-26",
   "corporateActionHash": "sha256:7bafdf1c8915e33cd0b8f3e53a21f25afdf5a88dd7556e2f9c916b28ba83fdd6",
-  "priceDataHash": "sha256:48590d28540796629d7d72263380ce0f1b07f7adf021b3b56d84d0e999a6f937",
-  "lastFullValidationAt": "2026-12-17T19:54:07Z",
-  "updatedAt": "2026-12-17T19:54:07Z"
+  "priceDataHash": "sha256:345284520772e9af89cfc8a897b403dbddf16c6f7fbaf7d265549550e4dc5a2c",
+  "lastFullValidationAt": "2027-01-02T07:57:32Z",
+  "updatedAt": "2027-01-02T07:57:32Z"
 }

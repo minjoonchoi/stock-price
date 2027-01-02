@@ -2,14 +2,14 @@
   "ticker": "VLTO",
   "source": "yahoo",
   "firstDate": "2023-10-04",
-  "lastDate": "2026-12-16",
-  "records": 804,
+  "lastDate": "2026-12-31",
+  "records": 814,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "",
-  "corporateActionHash": "sha256:f9b415a0a2a18ead9a2cc77fabdd48bbe2dbb534e7358330cf9504ff88ed0bc7",
-  "priceDataHash": "sha256:fc0513d203a85ae6685e078eed8b724ba031adee27a156960dfaffcc0cde1e27",
-  "lastFullValidationAt": "2026-12-17T19:47:39Z",
-  "updatedAt": "2026-12-17T19:47:39Z"
+  "corporateActionHash": "sha256:2bd5ec7459d01675251843990a3d197bdc4bc13a610ed5f91bcf7a28395a9693",
+  "priceDataHash": "sha256:7f0a2a262d2eaf0a17ea33c4ed0e540ee072cba38119e85e0fe7721887f21f2e",
+  "lastFullValidationAt": "2027-01-02T07:51:04Z",
+  "updatedAt": "2027-01-02T07:51:04Z"
 }

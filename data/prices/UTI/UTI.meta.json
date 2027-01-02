@@ -2,14 +2,14 @@
   "ticker": "UTI",
   "source": "yahoo",
   "firstDate": "2003-12-18",
-  "lastDate": "2026-12-16",
-  "records": 5783,
+  "lastDate": "2026-12-31",
+  "records": 5795,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2016-03-17",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:9db7e656af105678e8bbf17229020857f0aef382933e3759157a278e6ec88f7b",
-  "priceDataHash": "sha256:f83cf570d368c27610bd51ee2d3c72a3d270558a3c903b0478438d735103dd3f",
-  "lastFullValidationAt": "2026-12-17T19:46:03Z",
-  "updatedAt": "2026-12-17T19:46:03Z"
+  "priceDataHash": "sha256:5e1d9548564f3e2ce69ed4117fad9b97e7d490a9bbedc62e83ba786c0bc5367d",
+  "lastFullValidationAt": "2027-01-02T07:49:28Z",
+  "updatedAt": "2027-01-02T07:49:28Z"
 }

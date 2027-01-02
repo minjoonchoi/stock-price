@@ -2,14 +2,14 @@
   "ticker": "XE",
   "source": "yahoo",
   "firstDate": "2026-04-24",
-  "lastDate": "2026-12-16",
-  "records": 164,
+  "lastDate": "2026-12-31",
+  "records": 174,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:03b896d1cdec5b5f7a6acb083c411185b45def9ed38d83f17cd2e1ec438fd17b",
-  "lastFullValidationAt": "2026-12-17T19:52:55Z",
-  "updatedAt": "2026-12-17T19:52:55Z"
+  "priceDataHash": "sha256:8f684caebca0e2b74ce1adb5e8d85e0057aa22d81c3fb30f3c0cc1b2819a843d",
+  "lastFullValidationAt": "2027-01-02T07:56:20Z",
+  "updatedAt": "2027-01-02T07:56:20Z"
 }

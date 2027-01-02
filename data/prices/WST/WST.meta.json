@@ -2,14 +2,14 @@
   "ticker": "WST",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-16",
-  "records": 11458,
+  "lastDate": "2026-12-31",
+  "records": 11482,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-10",
   "lastSplitDate": "2013-09-27",
   "corporateActionHash": "sha256:86922114baf168fb497afc4fcc9199546f89f1121b0f52e401348ededa8a2633",
-  "priceDataHash": "sha256:01c0ba24e41161ef1ecca70098ac89992166ee899ef5e6243b3cea18da220e4e",
-  "lastFullValidationAt": "2026-12-17T19:52:11Z",
-  "updatedAt": "2026-12-17T19:52:11Z"
+  "priceDataHash": "sha256:994340d5ebd6edbe18f3b2ac6df481f2810b58fddeee3b875085d166623cb4df",
+  "lastFullValidationAt": "2027-01-02T07:55:37Z",
+  "updatedAt": "2027-01-02T07:55:37Z"
 }

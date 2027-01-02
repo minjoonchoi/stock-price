@@ -2,14 +2,14 @@
   "ticker": "YUM",
   "source": "yahoo",
   "firstDate": "1997-09-17",
-  "lastDate": "2026-12-16",
-  "records": 7338,
+  "lastDate": "2026-12-31",
+  "records": 7354,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-27",
   "lastSplitDate": "2016-11-01",
   "corporateActionHash": "sha256:f7335e88a4d514722cd0bf6ec6b8579ac8bf1f7ef288827f177ff36544d0fd54",
-  "priceDataHash": "sha256:23fa93336fabad7a0f51b6e488663c15800b5986cf6eb92a98d6d9a4d58efa40",
-  "lastFullValidationAt": "2026-12-17T19:53:47Z",
-  "updatedAt": "2026-12-17T19:53:47Z"
+  "priceDataHash": "sha256:d87285fe7f1107307d7a67bfefc8528c75d7445540068148b118e05848f0947a",
+  "lastFullValidationAt": "2027-01-02T07:57:13Z",
+  "updatedAt": "2027-01-02T07:57:13Z"
 }

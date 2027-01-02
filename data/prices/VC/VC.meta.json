@@ -2,14 +2,14 @@
   "ticker": "VC",
   "source": "yahoo",
   "firstDate": "2010-10-05",
-  "lastDate": "2026-12-16",
-  "records": 4073,
+  "lastDate": "2026-12-31",
+  "records": 4083,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e0b2ad72531f6db878395f495892890ca31583f676c2d414efd70cea6b4359fe",
-  "priceDataHash": "sha256:f25f47bb4bdb13fe4229e2a04e2fb7c7033d2fa1443b6830c6849956f58f1cbc",
-  "lastFullValidationAt": "2026-12-17T19:46:19Z",
-  "updatedAt": "2026-12-17T19:46:19Z"
+  "priceDataHash": "sha256:20acf7c8bd279a116cc6be506a57c43ebef4df79c86205d39590653895aa417b",
+  "lastFullValidationAt": "2027-01-02T07:49:44Z",
+  "updatedAt": "2027-01-02T07:49:44Z"
 }

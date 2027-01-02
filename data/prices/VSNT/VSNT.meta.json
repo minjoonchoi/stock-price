@@ -2,14 +2,14 @@
   "ticker": "VSNT",
   "source": "yahoo",
   "firstDate": "2025-12-15",
-  "lastDate": "2026-12-16",
-  "records": 253,
+  "lastDate": "2026-12-31",
+  "records": 263,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-01",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:779767c2eb2d4b69e83d9286f6dae9aa08448c6a816c20a1b7a91d243873894e",
-  "priceDataHash": "sha256:b2fb6bd938f920a101af72ac49b5373558966d97bdc1ea3d2ef398bcdb08e2d2",
-  "lastFullValidationAt": "2026-12-17T19:48:55Z",
-  "updatedAt": "2026-12-17T19:48:55Z"
+  "priceDataHash": "sha256:6091d904f0e94ee48f23141e8b59c24521e2112ea1d5aa497c9695c83613df3e",
+  "lastFullValidationAt": "2027-01-02T07:52:20Z",
+  "updatedAt": "2027-01-02T07:52:20Z"
 }

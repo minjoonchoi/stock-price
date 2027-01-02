@@ -2,14 +2,14 @@
   "ticker": "WAL",
   "source": "yahoo",
   "firstDate": "2005-07-01",
-  "lastDate": "2026-12-16",
-  "records": 5396,
+  "lastDate": "2026-12-31",
+  "records": 5407,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-12",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:f9958ebb91f209893bc278f4e9a06f702e508102026b5435c8a20285fb03d0ec",
-  "priceDataHash": "sha256:19b1104bf3e65fbade801942388b2c9bfa7e28a2cd02c3bedae026cc1f5563e3",
-  "lastFullValidationAt": "2026-12-17T19:49:47Z",
-  "updatedAt": "2026-12-17T19:49:47Z"
+  "priceDataHash": "sha256:712da8a27027ba05a679d8b77c4060e6900757dd828efa03689c6bf951c96391",
+  "lastFullValidationAt": "2027-01-02T07:53:12Z",
+  "updatedAt": "2027-01-02T07:53:12Z"
 }

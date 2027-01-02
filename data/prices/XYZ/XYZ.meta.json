@@ -2,14 +2,14 @@
   "ticker": "XYZ",
   "source": "yahoo",
   "firstDate": "2015-11-19",
-  "lastDate": "2026-12-16",
-  "records": 2784,
+  "lastDate": "2026-12-31",
+  "records": 2794,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:d7ac85259aa9f59fff97dd5226fe41e9357e2a138a9eb8711cc7999658578bd8",
-  "lastFullValidationAt": "2026-12-17T19:53:35Z",
-  "updatedAt": "2026-12-17T19:53:35Z"
+  "priceDataHash": "sha256:3370b6c327a4f63d902e509f1cf48d92639fe2c6b2a45f6e9e13a98f2f66fa90",
+  "lastFullValidationAt": "2027-01-02T07:57:00Z",
+  "updatedAt": "2027-01-02T07:57:00Z"
 }

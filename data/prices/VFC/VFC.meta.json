@@ -2,14 +2,14 @@
   "ticker": "VFC",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-16",
-  "records": 11730,
+  "lastDate": "2026-12-31",
+  "records": 11738,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-10",
   "lastSplitDate": "2019-05-23",
   "corporateActionHash": "sha256:2da5aa006df5acde14f33b762520f874d932b11e2eae1cc75c311155c6775ec6",
-  "priceDataHash": "sha256:139e390289a2648be024d88cc75877219a05f5c6e7eea340bd556177f20f1ef2",
-  "lastFullValidationAt": "2026-12-17T19:46:51Z",
-  "updatedAt": "2026-12-17T19:46:51Z"
+  "priceDataHash": "sha256:12c6859cd60d58a284e119b4bc958a48f2ea0bda9d03ab9d27a6df8ce8c3a96b",
+  "lastFullValidationAt": "2027-01-02T07:50:17Z",
+  "updatedAt": "2027-01-02T07:50:17Z"
 }

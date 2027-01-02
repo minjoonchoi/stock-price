@@ -1,15 +1,15 @@
 {
   "ticker": "VRNS",
   "source": "yahoo",
-  "firstDate": "2014-02-28",
-  "lastDate": "2026-12-16",
-  "records": 3220,
+  "firstDate": "2026-12-29",
+  "lastDate": "2026-12-30",
+  "records": 2,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2021-03-15",
   "lastSplitDate": "2021-03-15",
   "corporateActionHash": "sha256:9e3419a84eff30d2ee1115646a67295d04a67d91031bbe35efdc858718cad699",
-  "priceDataHash": "sha256:54bf7d98f84e524e6604204f544bd90323fef332c3186ef70b0a5e876c36c488",
-  "lastFullValidationAt": "2026-12-17T19:48:23Z",
-  "updatedAt": "2026-12-17T19:48:23Z"
+  "priceDataHash": "sha256:00b7225dacd1d87ea47acbc070ab2341464b8b57718bd9b84f20b58e71ea8ad3",
+  "lastFullValidationAt": "2027-01-02T07:51:48Z",
+  "updatedAt": "2027-01-02T07:51:48Z"
 }

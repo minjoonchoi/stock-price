@@ -2,14 +2,14 @@
   "ticker": "WOR",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-16",
-  "records": 11668,
+  "lastDate": "2026-12-31",
+  "records": 11681,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-15",
   "lastSplitDate": "2023-12-01",
   "corporateActionHash": "sha256:25d6aa6a14ad9187555adfe24c7543ee8042804ed549b6c8d853309f4f3f6b94",
-  "priceDataHash": "sha256:3f02091dceff67808a2b9d9763f55b616f85cf45484d6e3754f4405cf5632ae6",
-  "lastFullValidationAt": "2026-12-17T19:51:35Z",
-  "updatedAt": "2026-12-17T19:51:35Z"
+  "priceDataHash": "sha256:0d89013febb080a81c319c1f35830aefdce67a5a43c6142c91f10d4ad12cf35c",
+  "lastFullValidationAt": "2027-01-02T07:55:01Z",
+  "updatedAt": "2027-01-02T07:55:01Z"
 }

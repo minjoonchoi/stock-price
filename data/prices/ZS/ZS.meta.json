@@ -2,14 +2,14 @@
   "ticker": "ZS",
   "source": "yahoo",
   "firstDate": "2018-03-16",
-  "lastDate": "2026-12-16",
-  "records": 2201,
+  "lastDate": "2026-12-31",
+  "records": 2211,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:78cecae2c14a30f04931475bf838aa63583c2e7b89642659c29ffd5df9332340",
-  "lastFullValidationAt": "2026-12-17T19:54:31Z",
-  "updatedAt": "2026-12-17T19:54:31Z"
+  "priceDataHash": "sha256:16c3ab9bae5c1359498d252b92b300adf27ecec5c98da5dc124084a93c436d41",
+  "lastFullValidationAt": "2027-01-02T07:57:56Z",
+  "updatedAt": "2027-01-02T07:57:56Z"
 }

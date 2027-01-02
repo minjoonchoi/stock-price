@@ -2,14 +2,14 @@
   "ticker": "WK",
   "source": "yahoo",
   "firstDate": "2014-12-12",
-  "lastDate": "2026-12-16",
-  "records": 3020,
+  "lastDate": "2026-12-31",
+  "records": 3030,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:a27e4e88812d9c549004128e744939833fa3196efe9505dcb149da0b548b1e04",
-  "lastFullValidationAt": "2026-12-17T19:50:59Z",
-  "updatedAt": "2026-12-17T19:50:59Z"
+  "priceDataHash": "sha256:5efc94e468f92d0d13be3a324710d7221c2674a5bede0c74a5a2cabc497830b7",
+  "lastFullValidationAt": "2027-01-02T07:54:24Z",
+  "updatedAt": "2027-01-02T07:54:24Z"
 }

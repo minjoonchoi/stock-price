@@ -2,14 +2,14 @@
   "ticker": "VSH",
   "source": "yahoo",
   "firstDate": "1980-03-17",
-  "lastDate": "2026-12-16",
-  "records": 11655,
+  "lastDate": "2026-12-31",
+  "records": 11697,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-02",
   "lastSplitDate": "2000-06-12",
   "corporateActionHash": "sha256:c885b9b30081e202247358f7b50f647750f935563dd963f38ef62bb7fabdef93",
-  "priceDataHash": "sha256:643dc3c4397b195bd54a83872500a1478712a1acd45731eb35b2957bf31eaa41",
-  "lastFullValidationAt": "2026-12-17T19:48:51Z",
-  "updatedAt": "2026-12-17T19:48:51Z"
+  "priceDataHash": "sha256:fd96fd7416b435829182c3454177d476423db55a97c5dc45b60447c9eee5c522",
+  "lastFullValidationAt": "2027-01-02T07:52:17Z",
+  "updatedAt": "2027-01-02T07:52:17Z"
 }

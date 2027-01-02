@@ -2,14 +2,14 @@
   "ticker": "WMT",
   "source": "yahoo",
   "firstDate": "1972-08-25",
-  "lastDate": "2026-12-16",
-  "records": 13380,
+  "lastDate": "2026-12-31",
+  "records": 13457,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-11",
   "lastSplitDate": "2024-02-26",
   "corporateActionHash": "sha256:5c0ab74bdbb3193a307226ef55341d6f4a58c82f5f0cd463d0253b99fec5efa3",
-  "priceDataHash": "sha256:306a1c1d26ee51a6945da9fc8e01c26f454b9e9fc8c3e130a7cbed1e9f8f5386",
-  "lastFullValidationAt": "2026-12-17T19:51:31Z",
-  "updatedAt": "2026-12-17T19:51:31Z"
+  "priceDataHash": "sha256:2825dcda6ec2c5b695eadfcc1d5c2800adfe4ae4d81b1566b021eeb5a5bc5cd4",
+  "lastFullValidationAt": "2027-01-02T07:54:57Z",
+  "updatedAt": "2027-01-02T07:54:57Z"
 }

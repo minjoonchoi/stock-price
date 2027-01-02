@@ -2,14 +2,14 @@
   "ticker": "USB",
   "source": "yahoo",
   "firstDate": "1973-05-03",
-  "lastDate": "2026-12-16",
-  "records": 13238,
+  "lastDate": "2026-12-31",
+  "records": 13311,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "1999-04-16",
-  "corporateActionHash": "sha256:0c0608f2eb04657b274f92dec9736741f5e1b0cf5a262a7930834ccf87b669e1",
-  "priceDataHash": "sha256:62cd1df5614d71a77c86cf345008e39e60fe30a4783334a9634d0c386d379d5b",
-  "lastFullValidationAt": "2026-12-17T19:45:47Z",
-  "updatedAt": "2026-12-17T19:45:47Z"
+  "corporateActionHash": "sha256:c460eff34e458b12e4695475d163da6a9b1f2595bfe800573543183e8504bcd3",
+  "priceDataHash": "sha256:3a8a806d87041ded449654b3f33dc339d21153c17b765d1d2698838d609f4953",
+  "lastFullValidationAt": "2027-01-02T07:49:13Z",
+  "updatedAt": "2027-01-02T07:49:13Z"
 }

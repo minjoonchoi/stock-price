@@ -2,14 +2,14 @@
   "ticker": "WMB",
   "source": "yahoo",
   "firstDate": "1981-12-31",
-  "lastDate": "2026-12-16",
-  "records": 11284,
+  "lastDate": "2026-12-31",
+  "records": 11297,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-11",
   "lastSplitDate": "2012-01-03",
   "corporateActionHash": "sha256:3edca51f6213bf33ead6bd415188b5a0ae8fcf0938f738f3d4f45b6bf0e1e240",
-  "priceDataHash": "sha256:a6236bf54dba3e0c22973015373d8a93a4cff4419d8e8a081747eba34b51a6bc",
-  "lastFullValidationAt": "2026-12-17T19:51:19Z",
-  "updatedAt": "2026-12-17T19:51:19Z"
+  "priceDataHash": "sha256:1017c5109a89d7cf86522d259b047f32c944065f34851d0ce24a6aa453b8cfa0",
+  "lastFullValidationAt": "2027-01-02T07:54:45Z",
+  "updatedAt": "2027-01-02T07:54:45Z"
 }

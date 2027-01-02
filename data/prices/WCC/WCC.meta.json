@@ -2,14 +2,14 @@
   "ticker": "WCC",
   "source": "yahoo",
   "firstDate": "1999-05-12",
-  "lastDate": "2026-12-16",
-  "records": 6943,
+  "lastDate": "2026-12-31",
+  "records": 6953,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-11",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:9d82a87803c52bd2c32504f8ee088469c63c7372fc547c8fa3d99f9a3eaa4bae",
-  "priceDataHash": "sha256:f16d6f3cefb82ecce60cb294829e096944460509afe135b9d45415b683ecbfd9",
-  "lastFullValidationAt": "2026-12-17T19:49:59Z",
-  "updatedAt": "2026-12-17T19:49:59Z"
+  "priceDataHash": "sha256:f55391ac39a8218bef699d701b4a0ccdcdbc7f4ec0a1e1444afe545a1d37c7dc",
+  "lastFullValidationAt": "2027-01-02T07:53:24Z",
+  "updatedAt": "2027-01-02T07:53:24Z"
 }

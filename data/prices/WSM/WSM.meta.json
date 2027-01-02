@@ -2,14 +2,14 @@
   "ticker": "WSM",
   "source": "yahoo",
   "firstDate": "1983-07-07",
-  "lastDate": "2026-12-16",
-  "records": 10718,
+  "lastDate": "2026-12-31",
+  "records": 10782,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-10-16",
   "lastSplitDate": "2024-07-09",
   "corporateActionHash": "sha256:46ce325d446c4227aa45b4779a7b2bc1ab5f6e8efeb31ccb064f2c5cf8d1a832",
-  "priceDataHash": "sha256:1540e15ab3f859a04417a25292e941f6f95317cd5d34083d1031432e20c2ee6e",
-  "lastFullValidationAt": "2026-12-17T19:52:03Z",
-  "updatedAt": "2026-12-17T19:52:03Z"
+  "priceDataHash": "sha256:771c0e168576fdbd2d4cf30f1c5eaade50c26187e3dbce781ee1da213a0267d5",
+  "lastFullValidationAt": "2027-01-02T07:55:29Z",
+  "updatedAt": "2027-01-02T07:55:29Z"
 }

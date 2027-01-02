@@ -2,14 +2,14 @@
   "ticker": "XEL",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-16",
-  "records": 13356,
+  "lastDate": "2026-12-31",
+  "records": 13337,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-15",
+  "lastCorporateActionDate": "2026-12-28",
   "lastSplitDate": "1998-06-02",
-  "corporateActionHash": "sha256:94e02cfa501f89672ca50d502872582a409eab3f521294cf058cdab19174e46d",
-  "priceDataHash": "sha256:8b8527ad6e7e8ee5867f3362462c1d8a46bd533bfe0ac754ed0e0c61898a4af9",
-  "lastFullValidationAt": "2026-12-17T19:52:59Z",
-  "updatedAt": "2026-12-17T19:52:59Z"
+  "corporateActionHash": "sha256:584a627bf112de19f3f6af5b6d1aadbb5093fb51a09d9528fb6b179d32ad9f63",
+  "priceDataHash": "sha256:55c67c8ec0837a304b1c3f120a9d9529ea2b766220dff9053cd37aa0809f5d5f",
+  "lastFullValidationAt": "2027-01-02T07:56:25Z",
+  "updatedAt": "2027-01-02T07:56:25Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "WPC",
   "source": "yahoo",
   "firstDate": "1998-01-21",
-  "lastDate": "2026-12-16",
-  "records": 7238,
+  "lastDate": "2026-12-31",
+  "records": 7239,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-30",
+  "lastCorporateActionDate": "2026-12-31",
   "lastSplitDate": "2023-11-02",
-  "corporateActionHash": "sha256:8319341cd686e4f320601a533475127db4f3851619aeba2f2f816d407a6f438c",
-  "priceDataHash": "sha256:1969f589d3417025a61b669395c359faa8017983092780d668ae11d3f35b3f03",
-  "lastFullValidationAt": "2026-12-17T19:51:39Z",
-  "updatedAt": "2026-12-17T19:51:39Z"
+  "corporateActionHash": "sha256:aadc243a18d1701e8530ac75c7b7fb597c1392c57dc5d12d094439e229378c3b",
+  "priceDataHash": "sha256:774e0bc62a0925ea1fa48d708915465e6f05691f5c62803fe5306850544bd39f",
+  "lastFullValidationAt": "2027-01-02T07:55:05Z",
+  "updatedAt": "2027-01-02T07:55:05Z"
 }

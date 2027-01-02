@@ -2,14 +2,14 @@
   "ticker": "WHD",
   "source": "yahoo",
   "firstDate": "2018-02-08",
-  "lastDate": "2026-12-16",
-  "records": 2226,
+  "lastDate": "2026-12-31",
+  "records": 2236,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-30",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:cdef0b71cf4973252a62709b10fe697063858f70cd8218465be38e211f8c1e18",
-  "priceDataHash": "sha256:581bfb3d416b719f5c135c836de45123b690163b3e8bcb2cf708db28a6918b88",
-  "lastFullValidationAt": "2026-12-17T19:50:51Z",
-  "updatedAt": "2026-12-17T19:50:51Z"
+  "priceDataHash": "sha256:e9f02ee171564cd24085df588e35c5595f76b30dbd1548495635a638d30a9298",
+  "lastFullValidationAt": "2027-01-02T07:54:16Z",
+  "updatedAt": "2027-01-02T07:54:16Z"
 }

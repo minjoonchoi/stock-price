@@ -2,14 +2,14 @@
   "ticker": "WDC",
   "source": "yahoo",
   "firstDate": "1978-10-31",
-  "lastDate": "2026-12-16",
-  "records": 12064,
+  "lastDate": "2026-12-31",
+  "records": 12123,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-04",
   "lastSplitDate": "2025-02-24",
   "corporateActionHash": "sha256:f5208b5832558205aca20e15c0b2c51a58011ddf813be8884e7ae2f0e73a28fd",
-  "priceDataHash": "sha256:8eba63e8c270eecff4ebf89d1f01a7b8345595fad5906872ac39c37fcd581390",
-  "lastFullValidationAt": "2026-12-17T19:50:07Z",
-  "updatedAt": "2026-12-17T19:50:07Z"
+  "priceDataHash": "sha256:2ba26fe9bc316ff6ec12e6fa6e8a9b1cc3e3be67f80f6155cfb17b6998569f91",
+  "lastFullValidationAt": "2027-01-02T07:53:33Z",
+  "updatedAt": "2027-01-02T07:53:33Z"
 }

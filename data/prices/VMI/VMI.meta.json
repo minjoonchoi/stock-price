@@ -2,14 +2,14 @@
   "ticker": "VMI",
   "source": "yahoo",
   "firstDate": "1973-02-21",
-  "lastDate": "2026-12-16",
-  "records": 13204,
+  "lastDate": "2026-12-31",
+  "records": 13400,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
-  "lastCorporateActionDate": "2026-09-25",
+  "lastCorporateActionDate": "2026-12-24",
   "lastSplitDate": "1997-06-02",
-  "corporateActionHash": "sha256:f09f8c3816b9d844a6a8b4fc21a1fc6bfdcc9f74226d0176438c61ab85e83c05",
-  "priceDataHash": "sha256:a7ec210bcff3256966cebca6756e0ab0b912cb5cb6d6c150c7a7e625f1532a8b",
-  "lastFullValidationAt": "2026-12-17T19:47:51Z",
-  "updatedAt": "2026-12-17T19:47:51Z"
+  "corporateActionHash": "sha256:89752446bb38b6d0e16d9adf19392350c5e440cea890ad2274c8a17495387662",
+  "priceDataHash": "sha256:512c15de1e4978fa980bae2010a96f3caf8f596406664214b46b24bffc245646",
+  "lastFullValidationAt": "2027-01-02T07:51:17Z",
+  "updatedAt": "2027-01-02T07:51:17Z"
 }

@@ -2,14 +2,14 @@
   "ticker": "YUMC",
   "source": "yahoo",
   "firstDate": "2016-10-17",
-  "lastDate": "2026-12-16",
-  "records": 2556,
+  "lastDate": "2026-12-31",
+  "records": 2566,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:16c6893894ec5b2e3548af2c12c9ee0b0880aa34b02bb9a92878274b2750aae2",
-  "priceDataHash": "sha256:282d946703651e8c4637f0730eace4992ffae126e180fd1a1c5b4b42c6ca0d34",
-  "lastFullValidationAt": "2026-12-17T19:53:51Z",
-  "updatedAt": "2026-12-17T19:53:51Z"
+  "priceDataHash": "sha256:993913ce27536401d845a83561c38c13a91528e0919a73d508ba240eba287fa6",
+  "lastFullValidationAt": "2027-01-02T07:57:16Z",
+  "updatedAt": "2027-01-02T07:57:16Z"
 }

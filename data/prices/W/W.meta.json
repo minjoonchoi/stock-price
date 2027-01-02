@@ -2,14 +2,14 @@
   "ticker": "W",
   "source": "yahoo",
   "firstDate": "2014-10-02",
-  "lastDate": "2026-12-16",
-  "records": 3070,
+  "lastDate": "2026-12-31",
+  "records": 3080,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "priceDataHash": "sha256:a9c754a3e25eb88c5d9233cdb97fe25ebc0cd8c1d9e97365fd47e4b256d2125b",
-  "lastFullValidationAt": "2026-12-17T19:49:35Z",
-  "updatedAt": "2026-12-17T19:49:35Z"
+  "priceDataHash": "sha256:9c40942774d4ae100011dfd58da567e72bf99b54443bb402e3d123a34d310305",
+  "lastFullValidationAt": "2027-01-02T07:53:00Z",
+  "updatedAt": "2027-01-02T07:53:00Z"
 }

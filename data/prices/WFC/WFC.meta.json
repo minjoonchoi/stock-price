@@ -2,14 +2,14 @@
   "ticker": "WFC",
   "source": "yahoo",
   "firstDate": "1972-06-01",
-  "lastDate": "2026-12-16",
-  "records": 13620,
+  "lastDate": "2026-12-31",
+  "records": 13592,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-11-06",
   "lastSplitDate": "2006-08-14",
   "corporateActionHash": "sha256:d211aafd5bbe340b2644531e4bc8e514bc2aeb204a4c6fe67d683ed46c1a4ff1",
-  "priceDataHash": "sha256:888211df7e021a8444a623972e6868c945a277dc79d1755ce8dab1cf6329b7d6",
-  "lastFullValidationAt": "2026-12-17T19:50:35Z",
-  "updatedAt": "2026-12-17T19:50:35Z"
+  "priceDataHash": "sha256:a1f5748ac9e999f39e0c2c678b8cf7612d3b97c30fc1dd493fe78c87ef15d5ee",
+  "lastFullValidationAt": "2027-01-02T07:54:01Z",
+  "updatedAt": "2027-01-02T07:54:01Z"
 }

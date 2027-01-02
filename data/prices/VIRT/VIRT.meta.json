@@ -2,14 +2,14 @@
   "ticker": "VIRT",
   "source": "yahoo",
   "firstDate": "2015-04-16",
-  "lastDate": "2026-12-16",
-  "records": 2936,
+  "lastDate": "2026-12-31",
+  "records": 2945,
   "backfillCompleted": true,
   "adjustedSeriesValidated": true,
   "lastCorporateActionDate": "2026-12-01",
   "lastSplitDate": "",
   "corporateActionHash": "sha256:d30815c1660c6162022917d550188eb88397263fb891d15c59dd665edf0d9206",
-  "priceDataHash": "sha256:c8e08b2f42c4bf89c2e9a15ce701a32e83ef123dc380c823053097c14ef68d8f",
-  "lastFullValidationAt": "2026-12-17T19:47:23Z",
-  "updatedAt": "2026-12-17T19:47:23Z"
+  "priceDataHash": "sha256:610cb4231362b3916f35997e1e8592c25313ae26c6a37090b2914f2c353bde14",
+  "lastFullValidationAt": "2027-01-02T07:50:48Z",
+  "updatedAt": "2027-01-02T07:50:48Z"
 }
